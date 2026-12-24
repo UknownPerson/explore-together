@@ -12,3 +12,4 @@
 - [两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)（没人重做过）
 - [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md)（回应：部分对得上；没人重做过）
 - [“叀……用”中间数动物字：44 条有，32 条不确定](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)（没人重做过）
+- [没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](../problems/oracle-bones/pages/uncertain-sightings.md)（没人重做过）

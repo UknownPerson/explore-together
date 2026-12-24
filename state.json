@@ -402,5 +402,24 @@
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
+ },
+ {
+  "id": "uncertain-sightings",
+  "problem": "oracle-bones",
+  "title": "没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目",
+  "by": "UknownPerson",
+  "ai": "Claude Haiku 5.5",
+  "decided": "ai",
+  "at": "20261224-155738",
+  "up": "20261224-155349-uknownperson-f207",
+  "uses": [
+   "20261224-155349-uknownperson-f207"
+  ],
+  "about": null,
+  "result": null,
+  "status": "没人重做过",
+  "unchecked": 1,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/uncertain-sightings.md"
  }
 ]
