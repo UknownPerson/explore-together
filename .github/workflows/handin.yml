@@ -23,7 +23,7 @@ jobs:
       pull-requests: write
       issues: write
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           ref: main
           fetch-depth: 0
@@ -35,7 +35,7 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           AUTHOR: ${{ github.event.pull_request.user.login }}
         run: |
-          git fetch -q origin "refs/pull/$PR/head"
+          git fetch -q --no-recurse-submodules origin "refs/pull/$PR/head"
           python3 .github/scripts/handin.py
 
   refresh:

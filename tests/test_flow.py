@@ -15,7 +15,7 @@ TOP = "oracle-bones"
 
 
 def git(*a):
-    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@users.noreply.github.com", "-c", "commit.gpgsign=false", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=noreply@github.com", "-c", "commit.gpgsign=false", *a], cwd=ROOT, check=True, capture_output=True, text=True).stdout
 
 
 def put(path, text):
@@ -106,6 +106,18 @@ class Flow(unittest.TestCase):
         errs = "\n".join(check.run("main", "pr", "bob")["errors"])
         self.assertIn("真邮箱", errs)
         self.assertNotIn("bob@example.com", errs)
+
+    def test_hidden_in_history(self):
+        """加了又删的文件、冒充别人的提交，差别里看不出来，也要拦住。"""
+        claim(2, by="bob")
+        put("big.txt", "不该留在历史里")
+        git("checkout", "-q", "-b", "pr"); git("add", "-A"); git("commit", "-q", "-m", "a")
+        (ROOT / "big.txt").unlink()
+        git("add", "-A"); git("commit", "-q", "-m", "b", "--author", "ann <1+ann@users.noreply.github.com>")
+        git("checkout", "-q", "main")
+        errs = "\n".join(check.run("main", "pr", "bob")["errors"])
+        self.assertIn("加了又删", errs)
+        self.assertIn("别人的账号", errs)
 
     def test_template_left(self):
         claim(2, by="bob", title="【一句话】")

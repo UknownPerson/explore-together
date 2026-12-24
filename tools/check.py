@@ -33,6 +33,33 @@ def changes(base, head=None):
     return mb, out
 
 
+def history(mb, head, paths, author):
+    """合并会把每一个提交都带进公开历史，所以中间的提交也要查：真邮箱、冒充别人、加了又删的文件、密钥。"""
+    out, again = [], "运行 python3 tools/hub.py submit，它会把改动并成一个干净的提交再交"
+    commits = git("rev-list", f"{mb}..{head}").split()
+    for c in commits:
+        parents, *mails = git("show", "-s", "--format=%P%n%ae%n%ce", c).split("\n")[:3]
+        if len(parents.split()) > 1:
+            out.append(f"提交里有合并。{again}")
+            continue
+        for m in mails:
+            who = re.fullmatch(r"(?:\d+\+)?([^@+]+)@users\.noreply\.github\.com", m)
+            if who and author and who[1].lower() != author.lower():
+                out.append(f"有一个提交写的是别人的账号。{again}")
+            elif not who and not re.fullmatch(r"noreply@[a-z0-9.-]+", m):
+                out.append("提交里带着真邮箱，合并后会公开。先运行 python3 tools/hub.py start，再" + again)
+        for line in git("diff-tree", "-r", "--root", "--no-commit-id", "--no-renames", "--raw", "--no-abbrev", "-z", c).split("\0")[1::2]:
+            if line and line not in paths:
+                out.append(f"有一个文件加了又删或改了又改回去，但会留在公开历史里。{again}")
+                break
+        # 只有一个提交时，内容和最后的文件一样，后面会查，这里只看说明
+        text = git("show", *(["-s"] if len(commits) == 1 else []), "--format=%B%n%an%n%cn", "--no-ext-diff", "--no-textconv", c)
+        for pat, what in SECRETS:
+            if any(not re.search(r"^noreply@|noreply\.github\.com$", m[0]) for m in re.finditer(pat, text)):
+                out.append(f"有一个提交的内容或说明里有{what}，删掉以后还会留在公开历史里。{again}")
+    return list(dict.fromkeys(out))
+
+
 def run_check(problem, name, entry):
     """某一层约定里指定的检查程序，只用主仓库里审过的那一份。"""
     f = ROOT / "problems" / problem / "tools" / name
@@ -41,11 +68,12 @@ def run_check(problem, name, entry):
     spec = importlib.util.spec_from_file_location(f"check_{problem.replace('-', '_')}_{f.stem}", f)
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
-    return m.errors(entry)
+    return m.errors(entry) if hasattr(m, "errors") else [f"check 写的 {name} 不是检查程序"]
 
 
-def run(base, head=None, author=None):
-    """返回 errors（必须改）、human（要人看，不能自动合并）、warns（提醒）、added（新条目）。"""
+def run(base, head=None, author=None, mine=False):
+    """mine：在自己电脑上交之前查，中间的提交还会并成一个，先不查。
+    返回 errors（必须改）、human（要人看，不能自动合并）、warns（提醒）、added（新条目）。"""
     errors, human, warns = [], [], []
     mb, diff = changes(base, head)
     if not diff:
@@ -53,9 +81,8 @@ def run(base, head=None, author=None):
     if len(diff) > MAX_FILES:
         errors.append(f"一次最多 {MAX_FILES} 个文件，这次有 {len(diff)} 个，请分几次交")
         diff = diff[:MAX_FILES]
-    mails = git("log", "--format=%ae%n%ce", f"{mb}..{head or 'HEAD'}").split()
-    if any(not re.search(r"(^|[.@])noreply\.github\.com$|^noreply@", m) for m in mails):
-        errors.append("提交里带着真邮箱，合并后会公开。先运行 python3 tools/hub.py start，再运行 git commit --amend --reset-author --no-edit；有好几个提交的话，就从新分支重新提交一次")
+    for m in [] if mine else history(mb, head or "HEAD", {p for _, p in diff}, author):
+        errors.append(m)
     new = {}
     for st, path in diff:
         back = f"撤回：git checkout {mb[:10]} -- {path}"
@@ -66,10 +93,10 @@ def run(base, head=None, author=None):
         elif ENTRY_PATH.fullmatch(path) and st != "A":
             errors.append(f"{path}：旧条目不能改也不能删。想补充或纠正，就新写一条回应它。{back}")
         elif ENTRY_PATH.fullmatch(path):
-            data = git("cat-file", "blob", f"{head}:{path}", binary=True) if head else (ROOT / path).read_bytes()
-            if len(data) > MAX_BYTES:
+            if (int(git("cat-file", "-s", f"{head}:{path}")) if head else (ROOT / path).stat().st_size) > MAX_BYTES:
                 errors.append(f"{path}：太大了，最多 {MAX_BYTES // 1000} KB")
                 continue
+            data = git("cat-file", "blob", f"{head}:{path}", binary=True) if head else (ROOT / path).read_bytes()
             try:
                 new[path] = data.decode("utf-8")
             except UnicodeDecodeError:

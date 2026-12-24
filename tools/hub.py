@@ -351,7 +351,7 @@ def report(res):
 
 
 def cmd_check(a):
-    res = checker.run(a.base or base(), a.head, a.author or login() or None)
+    res = checker.run(a.base or base(), a.head, a.author or login() or None, mine=not a.head)
     if a.json:
         print(json.dumps(res, ensure_ascii=False))
         return
@@ -368,7 +368,7 @@ def cmd_submit(a):
     me, fork = login(), sh("git", "config", "--local", "hub.fork", ok=True)
     if not me or not fork:
         sys.exit("先运行 python3 tools/hub.py start")
-    res = checker.run(base(), None, me)
+    res = checker.run(base(), None, me, mine=True)
     report(res)
     if res["errors"]:
         sys.exit("\n还没有交。先照上面改好，再运行一次 submit")
@@ -376,10 +376,13 @@ def cmd_submit(a):
     sh("git", "add", "--", *mine)
     w = world()
     title = next((w.entries[x["id"]].title for x in res["added"]), "更新")[:100]
-    if sh("git", "status", "--porcelain"):
-        sh("git", "commit", "-q", "-m", title)
+    # 每次都并成一个提交：改掉的内容不会留在公开历史里
+    sh("git", "reset", "-q", "--soft", sh("git", "merge-base", base(), "HEAD"))
+    sh("git", "commit", "-q", "-m", title)
     branch = sh("git", "branch", "--show-current")
-    sh("git", "push", "-q", "-u", "fork", f"HEAD:refs/heads/{branch}")
+    if branch in ("", "main"):
+        sys.exit("先运行 python3 tools/hub.py start，换到自己的分支")
+    sh("git", "push", "-q", "-u", "--force", "fork", f"HEAD:refs/heads/{branch}")
     old = sh("git", "config", "--local", f"branch.{branch}.hubpr", ok=True)
     if old:
         print(f"已经推送到原来的 PR：https://github.com/{UP}/pull/{old}")

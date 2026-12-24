@@ -3,6 +3,7 @@ name: 测试
 
 on:
   pull_request:
+    paths: ["tools/**", "tests/**", ".github/**", "problems/*/tools/**"]
   push:
     branches: [main]
 
@@ -13,10 +14,10 @@ jobs:
   test:
     runs-on: ubuntu-22.04  # 新系统上装不了 3.9
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
         with:
           fetch-depth: 0
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
         with:
           python-version: "3.9"  # 说明里写的最低版本
       - run: python3 -m compileall -q tools tests problems .github
