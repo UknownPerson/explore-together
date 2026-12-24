@@ -187,12 +187,15 @@ class World:
         """它用到的东西出了问题，而且之后还没有人重看过。"""
         if xid in seen:
             return ""
-        when = max([t for u in self.deps(xid) for t in (self.broken_at(u), self.shaken_at(u, (*seen, xid))) if t], default="")
+        # 回应的那一条出了问题正是它指出来的，不能反过来动摇它
+        seen = (*seen, xid, self.entries[xid].get("about") if xid in self.entries else "")
+        when = max([t for u in self.deps(xid) if u not in seen for t in (self.broken_at(u), self.shaken_at(u, seen)) if t], default="")
         looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not self.broken_at(r.id)]
         return "" if looked else when
 
     def why_shaken(self, xid):
-        return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken_at(u)]
+        seen = (xid, self.entries[xid].get("about"))
+        return [u for u in self.deps(xid) if self.broken_at(u) or self.shaken_at(u, seen)]
 
     def unchecked(self, xid):
         """它靠的说法里（一层层往下找），还没人重做过的有哪些。"""

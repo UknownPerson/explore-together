@@ -197,6 +197,13 @@ class Flow(unittest.TestCase):
         claim(2, about=self.first, result="partly")
         self.assertTrue(lib.world().shaken_at("left"))
 
+    def test_correction_not_shaken_by_what_it_corrects(self):
+        """乙靠甲，丙用了乙去纠正甲：甲错了，乙要重看，丙不用。"""
+        b = claim(2, by="bob", uses=self.first)
+        c = claim(3, by="cat", uses=b, about=self.first, result="fails")
+        w = lib.world()
+        self.assertEqual([bool(w.shaken_at(x)) for x in (b, c)], [True, False])
+
     def test_gap_filled(self):
         self.assertEqual(lib.world().mark("way"), "有人在补")
         done = claim(2, about="way", result="holds")
