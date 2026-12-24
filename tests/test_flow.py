@@ -172,6 +172,14 @@ class Flow(unittest.TestCase):
         claim(8, by="cat", about=no, result="fails")
         self.assertEqual(lib.world().shaken_at("right"), "")
 
+    def test_looked_again(self):
+        """依据有变的问题，有人重看过、说部分对得上，就不再催。"""
+        ask("left", uses=self.first, up="way")
+        claim(2, by="bob", about=self.first, result="fails")
+        self.assertTrue(lib.world().shaken_at("left"))
+        claim(3, by="cat", about="left", result="partly")
+        self.assertEqual(lib.world().shaken_at("left"), "")
+
     def test_unchecked_and_leaning(self):
         """没查过的依据一层层往下提醒；被别人靠得多的排在前面。"""
         b = claim(2, by="bob", uses=self.first)

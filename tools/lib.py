@@ -188,7 +188,7 @@ class World:
         if xid in seen:
             return ""
         when = max([t for u in self.deps(xid) for t in (self.broken_at(u), self.shaken_at(u, (*seen, xid))) if t], default="")
-        looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") == "holds"]
+        looked = [r for r in self.replies.get(xid, []) if r.at > when and r.get("result") in ("holds", "fails", "partly") and not self.broken_at(r.id)]
         return "" if looked else when
 
     def why_shaken(self, xid):

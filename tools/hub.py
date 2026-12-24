@@ -332,8 +332,13 @@ def cmd_write(a):
     f.write_text(text + (ASK if a.ask else CLAIM.format(hint=CONFIG["hints"].get(target.problem, "【看到了什么，别人照着能查到】"))), encoding="utf-8")
     print(f"建好了：{f.relative_to(ROOT)}\n把里面每一处【】都换成你自己的内容。交上去以后就不能改了，以后想纠正就再写一条新的。")
     print("\n关系已经替你填好：\n  from 从哪一条往下分\n  uses 靠哪几条才成立。还用到了别人的，就把编号加进去，逗号隔开；其实没用到的就删掉")
+    done = [e for e in dict.fromkeys(w.replies.get(target.id, []) + w.children(target.id)) if e.claim and e.id not in uses]
+    if done:
+        print("\n这里已经有人做过这些。和你要写的有重合，就先读它、比一比数字，再把编号加进 uses：")
+        for e in done[-5:]:
+            print(f"  - {e.title}  [{e.id}]")
     if "sign:" in more:
-        print("  sign 在谈哪个字，例如 7b9lf；不谈某个字就留空")
+        print("\n  sign 在谈哪个字，例如 7b9lf；不谈某个字就留空")
     print("\n下一步：填好以后运行 python3 tools/hub.py check")
 
 
