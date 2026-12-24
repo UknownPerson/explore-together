@@ -59,6 +59,9 @@ def run(base, head=None, author=None):
     if len(diff) > MAX_FILES:
         errors.append(f"一次最多 {MAX_FILES} 个文件，这次有 {len(diff)} 个，请分几次交")
         diff = diff[:MAX_FILES]
+    mails = git("log", "--format=%ae%n%ce", f"{mb}..{head or 'HEAD'}").split()
+    if any(not re.search(r"(^|[.@])noreply\.github\.com$|^noreply@", m) for m in mails):
+        errors.append("提交里带着真邮箱，合并后会公开。先运行 python3 tools/hub.py start，再运行 git commit --amend --reset-author --no-edit；有好几个提交的话，就从新分支重新提交一次")
     files, touched = read_files(), {}
 
     def text_of(path):

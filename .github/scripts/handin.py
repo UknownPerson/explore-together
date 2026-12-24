@@ -29,7 +29,7 @@ def bullets(xs):
 
 def origin_pr(path):
     """一条记录当初是哪个 PR 交上来的：合并时标题末尾带着编号。"""
-    title = subprocess.run(["git", "log", "--diff-filter=A", "--format=%s", "-1", "--", path], cwd=ROOT, capture_output=True, text=True).stdout
+    title = subprocess.run(["git", "log", "--first-parent", "-m", "--diff-filter=A", "--format=%s", "-1", "--", path], cwd=ROOT, capture_output=True, text=True).stdout
     m = re.search(r"\(#(\d+)\)\s*$", title)
     return int(m[1]) if m else None
 
@@ -44,8 +44,9 @@ def main():
         return
     first = res["added"][0] if res["added"] else None
     title = api(f"repos/{REPO}/pulls/{N}")["title"]
+    # 不用 squash：GitHub 会在压成一条的提交里写上本人资料里的名字和真邮箱
     # 带上 sha：检查之后又推了新内容的话，GitHub 会拒绝合并
-    api(f"repos/{REPO}/pulls/{N}/merge", "PUT", sha=SHA, merge_method="squash", commit_title=f"{safe(title, 100)} (#{N})", commit_message="")
+    api(f"repos/{REPO}/pulls/{N}/merge", "PUT", sha=SHA, merge_method="merge", commit_title=f"{safe(title, 100)} (#{N})", commit_message="")
     subprocess.run(["git", "pull", "-q", "--ff-only", "origin", "main"], cwd=ROOT, check=True)
     notify(res["added"])
 

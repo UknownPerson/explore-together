@@ -95,6 +95,16 @@ class Flow(unittest.TestCase):
         for w in ("像是密钥", "像是邮箱", "路径"):
             self.assertIn(w, errs)
 
+    def test_real_mail_in_commit(self):
+        record(2, by="bob")
+        git("checkout", "-q", "-b", "pr")
+        git("add", "-A")
+        git("commit", "-q", "-m", "y", "--author", "Bob <bob@example.com>")
+        git("checkout", "-q", "main")
+        errs = "\n".join(check.run("main", "pr", "bob")["errors"])
+        self.assertIn("真邮箱", errs)
+        self.assertNotIn("bob@example.com", errs)
+
     def test_template_left(self):
         record(2, by="bob", title="【一句话】")
         self.bad("还有没填的提示")
