@@ -28,7 +28,7 @@
     "by": "demo-a",
     "direction": "human",
     "changed": false,
-    "records": 4,
+    "records": 5,
     "path": "problems/oracle-bones/routes/usage/ROUTE.md"
    },
    {
@@ -106,7 +106,7 @@
     "uses": [],
     "about": null,
     "verdict": null,
-    "status": "没人重做过",
+    "status": "重做过，对得上",
     "path": "problems/oracle-bones/routes/usage/records/20261224-144247-demo-a-7cdf.md"
    },
    {
@@ -138,6 +138,20 @@
     "verdict": "partly",
     "status": "没人重做过",
     "path": "problems/oracle-bones/routes/usage/records/20261224-144300-demo-c-54f6.md"
+   },
+   {
+    "id": "20261224-150822-uknownperson-cdd0",
+    "title": "“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高",
+    "route": "usage",
+    "kind": "redo",
+    "by": "UknownPerson",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": "20261224-144247-demo-a-7cdf",
+    "verdict": "holds",
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-150822-uknownperson-cdd0.md"
    },
    {
     "id": "20261224-144255-demo-b-ceb9",

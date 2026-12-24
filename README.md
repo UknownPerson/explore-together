@@ -29,13 +29,13 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-5 条路线，7 条记录，1 处依据有变等人重看。
+5 条路线，8 条记录，1 处依据有变等人重看。
 
 ```mermaid
 graph LR
   r0["找重复的片和能拼上的碎片<br/>1 条记录"]
   r1["看它长什么样<br/>1 条记录"]
-  r2["看它怎么用<br/>4 条记录"]
+  r2["看它怎么用<br/>5 条记录"]
   r3["查“大嘴怪”和谁打仗<br/>1 条记录"]
   r4["查“大嘴怪”是哪一种动物<br/>0 条记录"]:::changed
   r2 --> r3
@@ -45,11 +45,11 @@ graph LR
 
 最近：
 
+- UknownPerson：[“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](problems/oracle-bones/routes/usage/records/20261224-150822-uknownperson-cdd0.md)
 - demo-c：[只靠“哪些字在什么相对位置”找重复片，走不通：高分的多半是内容相同，不是同一块](problems/oracle-bones/routes/join/records/20261224-144302-demo-c-a61c.md)
 - demo-c：[HD198 上的字太糊，不能确认就是“大嘴怪”，祭品的说法先不能用](problems/oracle-bones/routes/usage/records/20261224-144300-demo-c-54f6.md)
 - demo-c：[打仗那几片的“大嘴怪”是同一个字，头上的大嘴可以朝左也可以朝右](problems/oracle-bones/routes/shape/records/20261224-144258-demo-c-4bf9.md)
 - demo-b：[和“大嘴怪”有关的“光”，在别处抓过羌人，像商王这一边的人](problems/oracle-bones/routes/war-names/records/20261224-144255-demo-b-ceb9.md)
-- demo-b：[在花园庄的一片上，“大嘴怪”站在祭品的位置，像一种动物](problems/oracle-bones/routes/usage/records/20261224-144249-demo-b-2ed4.md)
 
 <!-- 自动生成结束 -->
 
