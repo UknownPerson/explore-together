@@ -1,0 +1,46 @@
+# 有人交东西时运行。
+# 用 pull_request_target：它跑的是主仓库 main 上审过的程序，所以不用等维护者批准。
+# 代价是它有写权限，所以绝不能检出或运行 PR 里的代码。这里只用 git 读 PR 的文字内容。
+name: 交回
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: handin-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: ${{ !github.event.pull_request.draft && github.event.pull_request.base.ref == 'main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: 检查，通过就合并
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          git fetch -q origin "refs/pull/$PR/head"
+          python3 .github/scripts/handin.py
+
+  refresh:
+    needs: check
+    uses: ./.github/workflows/refresh.yml
+    permissions:
+      contents: write
+      issues: write

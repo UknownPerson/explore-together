@@ -1,0 +1,6 @@
+# 改规则和工具，要这里写的人看过
+/.github/   @UknownPerson
+/tools/     @UknownPerson
+/RULES.md   @UknownPerson
+/AGENTS.md  @UknownPerson
+/problems/*/tools/ @UknownPerson

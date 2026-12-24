@@ -1,0 +1,160 @@
+{
+ "oracle-bones": {
+  "routes": [
+   {
+    "id": "join",
+    "title": "找重复的片和能拼上的碎片",
+    "parent": null,
+    "by": "demo-c",
+    "direction": "human",
+    "changed": false,
+    "records": 1,
+    "path": "problems/oracle-bones/routes/join/ROUTE.md"
+   },
+   {
+    "id": "shape",
+    "title": "看它长什么样",
+    "parent": null,
+    "by": "demo-b",
+    "direction": "human",
+    "changed": false,
+    "records": 1,
+    "path": "problems/oracle-bones/routes/shape/ROUTE.md"
+   },
+   {
+    "id": "usage",
+    "title": "看它怎么用",
+    "parent": null,
+    "by": "demo-a",
+    "direction": "human",
+    "changed": false,
+    "records": 4,
+    "path": "problems/oracle-bones/routes/usage/ROUTE.md"
+   },
+   {
+    "id": "war-names",
+    "title": "查“大嘴怪”和谁打仗",
+    "parent": "usage",
+    "by": "demo-b",
+    "direction": "human",
+    "changed": false,
+    "records": 1,
+    "path": "problems/oracle-bones/routes/war-names/ROUTE.md"
+   },
+   {
+    "id": "which-animal",
+    "title": "查“大嘴怪”是哪一种动物",
+    "parent": "usage",
+    "by": "demo-c",
+    "direction": "ai",
+    "changed": true,
+    "records": 0,
+    "path": "problems/oracle-bones/routes/which-animal/ROUTE.md"
+   }
+  ],
+  "records": [
+   {
+    "id": "20261224-144302-demo-c-a61c",
+    "title": "只靠“哪些字在什么相对位置”找重复片，走不通：高分的多半是内容相同，不是同一块",
+    "route": "join",
+    "kind": "deadend",
+    "by": "demo-c",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/join/records/20261224-144302-demo-c-a61c.md"
+   },
+   {
+    "id": "20261224-144258-demo-c-4bf9",
+    "title": "打仗那几片的“大嘴怪”是同一个字，头上的大嘴可以朝左也可以朝右",
+    "route": "shape",
+    "kind": "finding",
+    "by": "demo-c",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/shape/records/20261224-144258-demo-c-4bf9.md"
+   },
+   {
+    "id": "20261224-144245-demo-a-2bb7",
+    "title": "“大嘴怪”在四片讲打仗的甲骨上，像是交战一方的名字",
+    "route": "usage",
+    "kind": "finding",
+    "by": "demo-a",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-144245-demo-a-2bb7.md"
+   },
+   {
+    "id": "20261224-144247-demo-a-7cdf",
+    "title": "“带刺的圆”几乎总跟在“在”“于”“往”后面，像一个地名",
+    "route": "usage",
+    "kind": "finding",
+    "by": "demo-a",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-144247-demo-a-7cdf.md"
+   },
+   {
+    "id": "20261224-144249-demo-b-2ed4",
+    "title": "在花园庄的一片上，“大嘴怪”站在祭品的位置，像一种动物",
+    "route": "usage",
+    "kind": "finding",
+    "by": "demo-b",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [],
+    "about": null,
+    "verdict": null,
+    "status": "重做过，说法不一",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-144249-demo-b-2ed4.md"
+   },
+   {
+    "id": "20261224-144300-demo-c-54f6",
+    "title": "HD198 上的字太糊，不能确认就是“大嘴怪”，祭品的说法先不能用",
+    "route": "usage",
+    "kind": "redo",
+    "by": "demo-c",
+    "ai": "Claude Opus 5.6",
+    "direction": "ai",
+    "uses": [
+     "20261224-144258-demo-c-4bf9"
+    ],
+    "about": "20261224-144249-demo-b-2ed4",
+    "verdict": "partly",
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-144300-demo-c-54f6.md"
+   },
+   {
+    "id": "20261224-144255-demo-b-ceb9",
+    "title": "和“大嘴怪”有关的“光”，在别处抓过羌人，像商王这一边的人",
+    "route": "war-names",
+    "kind": "finding",
+    "by": "demo-b",
+    "ai": "Claude Opus 5.6",
+    "direction": "human",
+    "uses": [
+     "20261224-144245-demo-a-2bb7"
+    ],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/war-names/records/20261224-144255-demo-b-ceb9.md"
+   }
+  ]
+ }
+}
