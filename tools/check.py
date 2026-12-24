@@ -104,7 +104,7 @@ def run(base, head=None, author=None):
         elif path.startswith("problems/") and "/routes/" in path:
             errors.append(f"{path}：路线文件夹里只能放 ROUTE.md 和 records/ 里的记录。请用 python3 tools/hub.py new 来建文件")
         else:
-            human.append(f"{path}：不是路线也不是记录，要等人看过才能合并。你如果只是来探索，请撤回这个改动")
+            human.append(f"{path}：不是路线也不是记录，要等人看过才能合并。如果就是想改规则或工具，放着等人看就行；如果是探索时不小心改到的，请撤回")
 
     for path, t in touched.items():
         for pat, what in SECRETS:

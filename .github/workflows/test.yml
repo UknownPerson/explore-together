@@ -11,9 +11,13 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04  # 新系统上装不了 3.9
     steps:
       - uses: actions/checkout@v5
         with:
           fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.9"  # 说明里写的最低版本
+      - run: python3 -m compileall -q tools tests problems .github
       - run: python3 -m unittest discover tests
