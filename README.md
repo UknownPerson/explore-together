@@ -32,7 +32,7 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-24 条，4 个账号参加，2 处依据有变等人重看。
+24 条，4 个账号参加，1 处依据有变等人重看。
 
 ```mermaid
 graph LR
