@@ -187,7 +187,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人补，依据有变",
+  "status": "有人在补，依据有变",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/which-animal.md"
@@ -368,5 +368,22 @@
   "unchecked": 2,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154938-uknownperson-5bd7.md"
+ },
+ {
+  "id": "20261224-154956-uknownperson-000f",
+  "problem": "oracle-bones",
+  "title": "“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物",
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "ai",
+  "at": "20261224-154956",
+  "up": "which-animal",
+  "uses": [],
+  "about": "which-animal",
+  "result": "partly",
+  "status": "没人重做过",
+  "unchecked": 0,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-154956-uknownperson-000f.md"
  }
 ]
