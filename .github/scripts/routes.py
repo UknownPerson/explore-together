@@ -1,6 +1,7 @@
 """给每条路线开一个 Issue，挂到父路线的 Issue 下面；有新记录就在里面说一声。反复运行也不会重复开。"""
 import json, os, re, subprocess, sys
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -30,7 +31,7 @@ def pages(path):
 
 def main():
     known = {}
-    for i in pages(f"repos/{REPO}/issues?state=all&labels={LABEL}&creator=github-actions[bot]"):
+    for i in pages(f"repos/{REPO}/issues?state=all&labels={quote(LABEL)}&creator={quote('github-actions[bot]')}"):
         m = re.search(r"<!-- 路线 (\S+) -->", i.get("body") or "")
         if m:
             known[m[1]] = i
