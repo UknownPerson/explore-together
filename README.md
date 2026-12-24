@@ -32,17 +32,17 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-21 条，4 个账号参加，1 处依据有变等人重看。
+22 条，4 个账号参加，1 处依据有变等人重看。
 
 ```mermaid
 graph LR
   e0["擂台：只看用法认字，谁的办法认得最准<br/>下面 3 条"]
   e1["找重复的片和能拼上的碎片<br/>下面 1 条"]
-  e2["认甲骨文<br/>下面 21 条"]
+  e2["认甲骨文<br/>下面 22 条"]
   e3["看它长什么样<br/>下面 1 条"]
-  e4["看它怎么用<br/>下面 16 条"]
+  e4["看它怎么用<br/>下面 17 条"]
   e5["查“大嘴怪”和谁打仗<br/>下面 3 条"]
-  e6["查“大嘴怪”是哪一种动物<br/>下面 1 条"]:::changed
+  e6["查“大嘴怪”是哪一种动物<br/>下面 2 条"]:::changed
   e4 --> e0
   e2 --> e1
   e2 --> e3
@@ -54,11 +54,11 @@ graph LR
 
 最近：
 
+- UknownPerson：[“叀……用”中间数动物字：44 条有，32 条不确定](problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)
 - UknownPerson：[“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md)
 - UknownPerson：[两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)
 - UknownPerson：[打擂：不管位置，只看整条里有哪些字，2400 题对了 1900 题（79%），输了](problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md)
 - UknownPerson：[擂台：只看用法认字，谁的办法认得最准](problems/oracle-bones/pages/best-reader.md)
-- UknownPerson：[打擂：看前后各两个字，2400 题对了 2070 题（86%）](problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md)
 
 <!-- 自动生成结束 -->
 

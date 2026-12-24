@@ -385,5 +385,22 @@
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154956-uknownperson-000f.md"
+ },
+ {
+  "id": "20261224-155349-uknownperson-f207",
+  "problem": "oracle-bones",
+  "title": "“叀……用”中间数动物字：44 条有，32 条不确定",
+  "by": "UknownPerson",
+  "ai": "Claude Haiku 5.5",
+  "decided": "ai",
+  "at": "20261224-155349",
+  "up": "which-animal",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "没人重做过",
+  "unchecked": 0,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
  }
 ]

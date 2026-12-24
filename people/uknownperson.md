@@ -11,3 +11,4 @@
 - [打擂：不管位置，只看整条里有哪些字，2400 题对了 1900 题（79%），输了](../problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md)（没人重做过）
 - [两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](../problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)（没人重做过）
 - [“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](../problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md)（回应：部分对得上；没人重做过）
+- [“叀……用”中间数动物字：44 条有，32 条不确定](../problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)（没人重做过）
