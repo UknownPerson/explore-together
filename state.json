@@ -348,5 +348,25 @@
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
+ },
+ {
+  "id": "20261224-154938-uknownperson-5bd7",
+  "problem": "oracle-bones",
+  "title": "两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主",
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "ai",
+  "at": "20261224-154938",
+  "up": "best-reader",
+  "uses": [
+   "20261224-154808-uknownperson-31b0",
+   "20261224-154809-uknownperson-9d32"
+  ],
+  "about": null,
+  "result": null,
+  "status": "没人重做过",
+  "unchecked": 2,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-154938-uknownperson-5bd7.md"
  }
 ]

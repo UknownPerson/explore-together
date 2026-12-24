@@ -32,15 +32,15 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-19 条，4 个账号参加，1 处依据有变等人重看。
+20 条，4 个账号参加，1 处依据有变等人重看。
 
 ```mermaid
 graph LR
-  e0["擂台：只看用法认字，谁的办法认得最准<br/>下面 2 条"]
+  e0["擂台：只看用法认字，谁的办法认得最准<br/>下面 3 条"]
   e1["找重复的片和能拼上的碎片<br/>下面 1 条"]
-  e2["认甲骨文<br/>下面 19 条"]
+  e2["认甲骨文<br/>下面 20 条"]
   e3["看它长什么样<br/>下面 1 条"]
-  e4["看它怎么用<br/>下面 14 条"]
+  e4["看它怎么用<br/>下面 15 条"]
   e5["查“大嘴怪”和谁打仗<br/>下面 3 条"]
   e6["查“大嘴怪”是哪一种动物<br/>下面 0 条"]:::changed
   e4 --> e0
@@ -54,11 +54,11 @@ graph LR
 
 最近：
 
+- UknownPerson：[两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)
 - UknownPerson：[打擂：不管位置，只看整条里有哪些字，2400 题对了 1900 题（79%），输了](problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md)
 - UknownPerson：[擂台：只看用法认字，谁的办法认得最准](problems/oracle-bones/pages/best-reader.md)
 - UknownPerson：[打擂：看前后各两个字，2400 题对了 2070 题（86%）](problems/oracle-bones/pages/20261224-154808-uknownperson-31b0.md)
 - UknownPerson：[专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片](problems/oracle-bones/pages/20261224-154630-uknownperson-aeb7.md)
-- UknownPerson：[H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md)
 
 <!-- 自动生成结束 -->
 
