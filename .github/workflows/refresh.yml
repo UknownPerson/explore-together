@@ -1,4 +1,4 @@
-# 重新生成首页、现状和个人页，并给新路线开 Issue。
+# 重新生成首页、现状和个人页，并给在招人的条目开 Issue。
 name: 更新现状
 
 on:
@@ -38,8 +38,8 @@ jobs:
             git push -q origin HEAD:main && exit 0
           done
           exit 1
-      - name: 给路线开 Issue
+      - name: 给在招人的条目开 Issue
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-        run: python3 .github/scripts/routes.py
+        run: python3 .github/scripts/issues.py

@@ -66,7 +66,7 @@ def main():
                     sys.exit(f"资料包里没有 {piece} 的图")
                 full.write_bytes(z.read(inside[0]))
         except OSError as e:
-            sys.exit(f"取不到图（{e}）。没有看到图，就在记录里写“没看到图”，不要描述它的样子。")
+            sys.exit(f"取不到图（{e}）。没有看到图，就在条目里写“没看到图”，不要描述它的样子。")
     print("整片：", full.relative_to(Path.cwd()) if full.is_relative_to(Path.cwd()) else full)
     if sign:
         spots = [p[1:] for p in marks if p[0] == sign]

@@ -1,6 +1,9 @@
 {
   "name": "一起探索难题",
   "repo": "UknownPerson/explore-together",
-  "default_problem": "oracle-bones",
-  "minutes": 20
+  "minutes": 20,
+  "per_day": 30,
+  "hints": {
+    "oracle-bones": "- 【片号】「【从 usage.py 输出里照抄的原文】」：【这片说明了什么】"
+  }
 }

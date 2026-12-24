@@ -17,10 +17,8 @@ def pieces():
 
 
 def errors(rec):
-    if rec.get("kind") in ("note", "partial"):
-        return []
     out, good, on_sign = [], 0, 0
-    sign = rec.get("sign").strip("[]") if isinstance(rec.get("sign"), str) else "".join(rec.get("sign"))
+    sign = rec.get("sign").strip("[]")
     text = rec.parts.get("依据", "")
     for piece, quote in re.findall(r"\b((?:HD|H)\d+)\s*[「“\"]([^」”\"\n]+)[」”\"]", text):
         if piece not in pieces():
@@ -32,8 +30,12 @@ def errors(rec):
             on_sign += f"[{sign}]" in quote
     if sign and not any(f"[{sign}]" in l for ls in pieces().values() for l in ls):
         out.append(f"资料里没有 [{sign}] 这个字")
-    need = 3 if sign and sum(f"[{sign}]" in l for ls in pieces().values() for l in ls) >= 3 else 1
-    if not out and rec.get("kind") in ("finding", "redo") and good < need:
+    if not sign and rec.claim and re.search(r"\[?\b(?=\w*\d)[a-z0-9]{5}\b\]?", rec.title):
+        out.append("标题在谈某个字，sign 就要写上它的编号，例如 7b9lf")
+    total = sum(f"[{sign}]" in l for ls in pieces().values() for l in ls) if sign else 0
+    # 谈某个字的说法要三条；讲办法、讲解别人结果的，不谈具体的字，不要求
+    need = 0 if not rec.claim or not sign else 3 if total >= 3 and not rec.get("about") else 1
+    if not out and good < need:
         out.append(f"“依据”里至少要有 {need} 条这样的证据，现在有 {good} 条：- H7008「□王貞[7b9lf]弗戎于光」：这片说明了什么")
     if sign and good and not on_sign:
         out.append(f"没有一条证据的原文里有 [{sign}]")

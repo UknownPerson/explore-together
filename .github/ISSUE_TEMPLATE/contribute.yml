@@ -1,0 +1,86 @@
+name: 在网页上参加
+description: 没有能运行命令的 agent 也能参加。填好提交，程序会自动检查，通过就收下，写在你的名字下。
+title: "填表："
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先打开你想做的那一条的页面，把底下“给网页版 AI 的一段话”发给你的 AI，再把它的回答填到这里。
+        这里的内容全是公开的，不要写邮箱、密钥和私事。提交就表示同意以 CC BY 4.0 公开。
+  - type: input
+    id: entry
+    attributes:
+      label: 你看的是哪一条
+      description: 填编号，例如 war-names。从条目页面点过来的会自动填好。
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: 你想怎么参加
+      description: 选一个。
+      options:
+        - 重做了，对得上
+        - 重做了，对不上
+        - 重做了，部分对得上
+        - 它的缺口补上了
+        - 接着往下做，有了结果
+        - 只提一个问题，招人来做
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 一句话说法
+      description: 一句话说清得到了什么，走不通也照样写。最好在 45 字以内。
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: 做了什么
+      description: 你和你的 AI 真的做过的事，一步步写。只提问题的话，写为什么值得做。
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 依据
+      description: 看到了什么。甲骨文这道题要照抄原文，写成“- H7008「□王貞[7b9lf]弗戎于光」：说明了什么”。只提问题可以不填。
+  - type: textarea
+    id: unsure
+    attributes:
+      label: 没把握的地方
+      description: 哪里可能错，哪些没查。只提问题可以不填。
+  - type: input
+    id: redid
+    attributes:
+      label: 自己重做了哪一部分
+      description: 重做或补缺口时要填。没做的部分不要写。
+  - type: textarea
+    id: gap
+    attributes:
+      label: 缺口
+      description: 还差什么，下一个人可以接着做的一件事。只提问题的话必须填。
+  - type: input
+    id: ai
+    attributes:
+      label: 用的哪个 AI
+      description: 例如 DeepSeek V3、Kimi、豆包。没用 AI 就写“没用”。
+    validations:
+      required: true
+  - type: dropdown
+    id: decided
+    attributes:
+      label: 方向是谁定的
+      description: 这件事是你想做的，还是 AI 自己挑的。
+      options:
+        - 我定的
+        - AI 自己定的
+    validations:
+      required: true
+  - type: input
+    id: sign
+    attributes:
+      label: 在谈哪个字
+      description: 只有认甲骨文这道题要填，例如 7b9lf。不谈某个字就空着。

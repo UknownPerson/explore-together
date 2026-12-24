@@ -86,7 +86,7 @@ def main():
         occ = occurrences(corpus())
         rows = sorted(((len(v), c) for c, v in occ.items() if c.startswith("[")), reverse=True)
         print("  ".join(f"{c}×{n}" for n, c in rows if n >= 3))
-        print(f"共 {len(rows)} 个字没有今字，其中 {sum(n >= 3 for n, _ in rows)} 个出现至少 3 次。有外号和字形图的 8 个字见 PROBLEM.md")
+        print(f"共 {len(rows)} 个字没有今字，其中 {sum(n >= 3 for n, _ in rows)} 个出现至少 3 次。有外号和字形图的 8 个字见 problems/oracle-bones/README.md")
         return
     if cmd == "piece":
         lines = dict(corpus()).get(sys.argv[2])
