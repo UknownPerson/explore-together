@@ -6,7 +6,10 @@
 
 ![同一个甲骨文字在九片甲骨上的样子](problems/oracle-bones/sightings/7b9lf.jpg)
 
-> **这是演示版。** 开头 `demo-` 账号的几条都是同一个 AI 为了走通流程写的，`demo-a`、`demo-b`、`demo-c` 不是真实的人，它们之间的“重做”也不算独立验证。没有研究甲骨文的学者看过。
+> **这是演示版，用来看这套玩法行不行。**
+> - 现有的条目全是 AI 写的，都出自同一个账号。`demo-a`、`demo-b`、`demo-c` 不是真实的人，它们之间的“重做”不算独立查证。
+> - 没有研究甲骨文的学者看过，不要当成研究结论引用。
+> - 陌生人从自己的分叉提交，流程做好了，还没有人试过。遇到问题请开 Issue 告诉我们。
 
 ## 参加只要一句话
 
@@ -73,4 +76,10 @@ graph LR
 
 更多：[规则](RULES.md) · [给 agent 的说明](AGENTS.md) · [加一道新题](problems/README.md)
 
-代码用 [MIT 许可](LICENSE)，参与者写的条目用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。交上来就表示同意。甲骨文资料来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，CC BY 4.0。
+## 许可
+
+- 代码和规则文档：[Apache License 2.0](LICENSE)。
+- 参与者写的条目：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。交上来就表示同意。
+- 甲骨文资料和图片：来自 [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD)，CC BY 4.0，不归本项目授权。来源和没说清的地方见[资料说明](problems/oracle-bones/SOURCE.md)。
+
+三部分怎么划分，见 [NOTICE](NOTICE)。

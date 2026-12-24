@@ -1,0 +1,15 @@
+一起探索难题 (explore-together)
+Copyright 2026 explore-together 的贡献者
+
+这个仓库里有三类东西，许可各不相同：
+
+1. 代码和规则文档：Apache License 2.0，全文见 LICENSE。
+   包括 tools/、tests/、.github/、problems/*/tools/，以及 README.md、AGENTS.md、RULES.md、problems/README.md 等说明。
+
+2. 参与者写的内容：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/
+   包括 problems/*/entries/ 里的条目，以及由它们生成的 problems/*/pages/、problems/*/README.md、people/ 和 state.json。
+   署名写条目开头 by 一栏的 GitHub 账号，并附上条目链接。
+
+3. 第三方资料：按原来的许可，不归本项目授权。
+   problems/oracle-bones/data/、glyphs/、sightings/ 来自甲骨文数据集 OBIMD，CC BY 4.0。
+   来源、改动和一处没说清的地方，见 problems/oracle-bones/SOURCE.md。
