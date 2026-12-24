@@ -158,8 +158,8 @@ class Flow(unittest.TestCase):
         w = lib.world()
         self.assertEqual([x.id for x in w.inherited("deep")], [self.first, second, c])
         self.assertEqual(w.shaken_at("right"), "")
-        claim(5, about=second, result="fails")  # 自己重做自己的，不算
-        self.assertEqual(lib.world().shaken_at("right"), "")
+        claim(5, about=second, result="holds")  # 自己说自己对得上，不算
+        self.assertEqual(lib.world().mark(second), "没人重做过")
         no = claim(6, by="bob", about=second, result="fails")
         w = lib.world()
         self.assertEqual([bool(w.shaken_at(x)) for x in ("left", "right", c, d)], [False, True, True, True])
@@ -190,6 +190,12 @@ class Flow(unittest.TestCase):
         self.assertEqual([x.id for _, x in build.most_needed(w, TOP)], [self.first, b])
         claim(4, by="cat", about=self.first, result="holds")
         self.assertEqual(lib.world().unchecked(c), [b])
+
+    def test_admit_own_mistake(self):
+        """自己发现自己错了，要算数，靠它的也要标出来。"""
+        ask("left", uses=self.first, up="way")
+        claim(2, about=self.first, result="partly")
+        self.assertTrue(lib.world().shaken_at("left"))
 
     def test_gap_filled(self):
         self.assertEqual(lib.world().mark("way"), "有人在补")

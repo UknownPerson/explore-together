@@ -187,7 +187,7 @@ def check_entry(w, x, say, human, warn, author, system):
         elif res != "replaces":
             if len(x.get("redid")) < 6:
                 say("redid 要写清你自己做了哪一部分。没做的部分不能算对得上")
-            if w.entries[a].claim and w.entries[a].get("by").lower() == by.lower():
+            if res == "holds" and w.entries[a].claim and w.entries[a].get("by").lower() == by.lower():
                 warn("这是在重做自己的，可以交，但不会算成“别人重做过”")
     if x.get("until") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get("until")):
         say("until 写成 2026-12-31 这样的日期")

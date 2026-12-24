@@ -153,10 +153,10 @@ class World:
         return xid
 
     def valid_replies(self, xid):
-        """别人的回应，而且回应本身没有被推翻。补上自己提的问题也算。"""
+        """算数的回应：回应本身没有被推翻。自己说自己对得上不算，自己承认不对、补上自己提的问题都算。"""
         e = self.entries.get(xid)
         return [r for r in self.replies.get(xid, []) if r.get("result") in ("holds", "fails", "partly")
-                and (r.get("by").lower() != (e.get("by").lower() if e else "") or e and not e.claim) and not self.broken_at(r.id)]
+                and (r.get("by").lower() != (e.get("by").lower() if e else "") or r.get("result") != "holds" or e and not e.claim) and not self.broken_at(r.id)]
 
     def broken_at(self, xid):
         """被对不上的回应动摇的时间；没有就是空。"""
