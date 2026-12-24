@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04  # 新系统上装不了 3.9
     steps:
       - uses: actions/checkout@v5
         with:
