@@ -151,7 +151,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "重做过，对得上",
   "unchecked": 0,
   "leaning": 1,
   "path": "problems/oracle-bones/entries/20261224-144255-demo-b-ceb9.md"
@@ -277,8 +277,25 @@
   "about": null,
   "result": null,
   "status": "没人重做过",
-  "unchecked": 1,
+  "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md"
+ },
+ {
+  "id": "20261224-154630-uknownperson-aeb7",
+  "problem": "oracle-bones",
+  "title": "专门来拆“光像商王这边的人”，没拆动，还找到“大嘴怪”和“光”同在一条的第二片",
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "human",
+  "at": "20261224-154630",
+  "up": "war-names",
+  "uses": [],
+  "about": "20261224-144255-demo-b-ceb9",
+  "result": "holds",
+  "status": "没人重做过",
+  "unchecked": 0,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-154630-uknownperson-aeb7.md"
  }
 ]
