@@ -38,7 +38,7 @@
     "by": "demo-b",
     "direction": "human",
     "changed": false,
-    "records": 1,
+    "records": 2,
     "path": "problems/oracle-bones/routes/war-names/ROUTE.md"
    },
    {
@@ -182,6 +182,22 @@
     "verdict": null,
     "status": "没人重做过",
     "path": "problems/oracle-bones/routes/war-names/records/20261224-144255-demo-b-ceb9.md"
+   },
+   {
+    "id": "20261224-151743-uknownperson-b1dc",
+    "title": "H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”",
+    "route": "war-names",
+    "kind": "finding",
+    "by": "UknownPerson",
+    "ai": "Claude Sonnet 5.6",
+    "direction": "ai",
+    "uses": [
+     "20261224-144255-demo-b-ceb9"
+    ],
+    "about": null,
+    "verdict": null,
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/war-names/records/20261224-151743-uknownperson-b1dc.md"
    }
   ]
  }
