@@ -32,18 +32,18 @@
 <!-- 自动生成开始 -->
 ### [认甲骨文](problems/oracle-bones/README.md)
 
-23 条，4 个账号参加。
+24 条，4 个账号参加，2 处依据有变等人重看。
 
 ```mermaid
 graph LR
   e0["“叀……用”中间数动物字：44 条有，32 条不确定<br/>下面 1 条"]
   e1["擂台：只看用法认字，谁的办法认得最准<br/>下面 3 条"]
   e2["找重复的片和能拼上的碎片<br/>下面 1 条"]
-  e3["认甲骨文<br/>下面 23 条"]
+  e3["认甲骨文<br/>下面 24 条"]
   e4["看它长什么样<br/>下面 1 条"]
-  e5["看它怎么用<br/>下面 18 条"]
+  e5["看它怎么用<br/>下面 19 条"]
   e6["查“大嘴怪”和谁打仗<br/>下面 3 条"]
-  e7["查“大嘴怪”是哪一种动物<br/>下面 3 条"]
+  e7["查“大嘴怪”是哪一种动物<br/>下面 4 条"]
   e7 --> e0
   e5 --> e1
   e3 --> e2
@@ -56,11 +56,11 @@ graph LR
 
 最近：
 
+- UknownPerson：[“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多](problems/oracle-bones/pages/20261224-160032-uknownperson-5d2f.md)
 - UknownPerson：[没做完：32 处中间有不确定字的“叀……用”，还没逐条看图，只查了几处的字形和数目](problems/oracle-bones/pages/uncertain-sightings.md)
 - UknownPerson：[“叀……用”中间数动物字：44 条有，32 条不确定](problems/oracle-bones/pages/20261224-155349-uknownperson-f207.md)
 - UknownPerson：[“叀……用”中间放的不都是动物，单凭这个位置不能说“大嘴怪”是动物](problems/oracle-bones/pages/20261224-154956-uknownperson-000f.md)
 - UknownPerson：[两种打法拼起来，2400 题对了 2148 题（89.5%），是现在的擂主](problems/oracle-bones/pages/20261224-154938-uknownperson-5bd7.md)
-- UknownPerson：[打擂：不管位置，只看整条里有哪些字，2400 题对了 1900 题（79%），输了](problems/oracle-bones/pages/20261224-154809-uknownperson-9d32.md)
 
 <!-- 自动生成结束 -->
 

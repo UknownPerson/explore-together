@@ -398,7 +398,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "没人重做过",
+  "status": "重做过，说法不一",
   "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/20261224-155349-uknownperson-f207.md"
@@ -417,9 +417,28 @@
   ],
   "about": null,
   "result": null,
-  "status": "没人重做过",
-  "unchecked": 1,
+  "status": "没人重做过，依据有变",
+  "unchecked": 0,
   "leaning": 0,
   "path": "problems/oracle-bones/entries/uncertain-sightings.md"
+ },
+ {
+  "id": "20261224-160032-uknownperson-5d2f",
+  "problem": "oracle-bones",
+  "title": "“叀……用”重数一遍：带动物字的 46 处，看不清的 26 处，原来写的 32 处偏多",
+  "by": "UknownPerson",
+  "ai": "Claude Opus 5.6",
+  "decided": "ai",
+  "at": "20261224-160032",
+  "up": "which-animal",
+  "uses": [
+   "uncertain-sightings"
+  ],
+  "about": "20261224-155349-uknownperson-f207",
+  "result": "partly",
+  "status": "没人重做过，依据有变",
+  "unchecked": 1,
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261224-160032-uknownperson-5d2f.md"
  }
 ]
