@@ -27,8 +27,8 @@ def read_form(body):
 
 
 def one(text, n=200):
-    """放进开头的单行内容：不能换行，不能带有特别意思的符号。"""
-    return re.sub(r"[\[\]#]", "", re.sub(r"\s+", " ", text)).strip()[:n]
+    """放进开头的单行内容：只取第一行，不能带有特别意思的符号。"""
+    return re.sub(r"[\[\]#]", "", " ".join(text.strip().split("\n")[0].split()))[:n]
 
 
 def para(text):
@@ -60,7 +60,7 @@ def to_entry(form, issue, w):
         head.append(("call", "yes"))
     head += [("sign", one(form.get("sign", "") or x.get("sign"), 20)), ("issue", issue["number"])]
     parts = [("背景", form.get("did", "")), ("缺口", form.get("gap", ""))] if how == "ask" else [("做了什么", form.get("did", "")), ("依据", form.get("proof", "")), ("没把握的地方", form.get("unsure", "")), ("缺口", form.get("gap", ""))]
-    text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split()))}\n"
+    text = "---\n" + "".join(f"{k}: {v}".rstrip() + "\n" for k, v in head) + f"---\n\n# {re.sub(r'^#+ *', '', ' '.join(form.get('title', '').split(chr(10))[0].split()))}\n"
     text += "".join(f"\n## {k}\n{para(v)}\n" for k, v in parts if v.strip())
     return f"problems/{x.problem}/entries/{xid}.md", text, []
 
