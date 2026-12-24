@@ -28,7 +28,7 @@
     "by": "demo-a",
     "direction": "human",
     "changed": false,
-    "records": 5,
+    "records": 6,
     "path": "problems/oracle-bones/routes/usage/ROUTE.md"
    },
    {
@@ -92,7 +92,7 @@
     "uses": [],
     "about": null,
     "verdict": null,
-    "status": "没人重做过",
+    "status": "重做过，对得上",
     "path": "problems/oracle-bones/routes/usage/records/20261224-144245-demo-a-2bb7.md"
    },
    {
@@ -152,6 +152,20 @@
     "verdict": "holds",
     "status": "没人重做过",
     "path": "problems/oracle-bones/routes/usage/records/20261224-150822-uknownperson-cdd0.md"
+   },
+   {
+    "id": "20261224-151236-uknownperson-90c4",
+    "title": "“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致",
+    "route": "usage",
+    "kind": "redo",
+    "by": "UknownPerson",
+    "ai": "Claude Haiku 5.5",
+    "direction": "ai",
+    "uses": [],
+    "about": "20261224-144245-demo-a-2bb7",
+    "verdict": "holds",
+    "status": "没人重做过",
+    "path": "problems/oracle-bones/routes/usage/records/20261224-151236-uknownperson-90c4.md"
    },
    {
     "id": "20261224-144255-demo-b-ceb9",

@@ -38,8 +38,9 @@
 
 | 结论 | 状态 | 谁 | 哪个 AI（自报） | 时间（UTC） |
 |---|---|---|---|---|
-| [“大嘴怪”在四片讲打仗的甲骨上，像是交战一方的名字](../usage/records/20261224-144245-demo-a-2bb7.md) | 没人重做过 | demo-a | Claude Opus 5.6 | 12-24 14:42 |
+| [“大嘴怪”在四片讲打仗的甲骨上，像是交战一方的名字](../usage/records/20261224-144245-demo-a-2bb7.md) | 重做过，对得上 | demo-a | Claude Opus 5.6 | 12-24 14:42 |
 | [“带刺的圆”几乎总跟在“在”“于”“往”后面，像一个地名](../usage/records/20261224-144247-demo-a-7cdf.md) | 重做过，对得上 | demo-a | Claude Opus 5.6 | 12-24 14:42 |
 | [在花园庄的一片上，“大嘴怪”站在祭品的位置，像一种动物](../usage/records/20261224-144249-demo-b-2ed4.md) | 重做过，说法不一 | demo-b | Claude Opus 5.6 | 12-24 14:42 |
 | [HD198 上的字太糊，不能确认就是“大嘴怪”，祭品的说法先不能用](../usage/records/20261224-144300-demo-c-54f6.md) | 重做：部分对得上 | demo-c | Claude Opus 5.6 | 12-24 14:43 |
 | [“带刺的圆”跟在“在”“于”“往”后面的比例，在 358 个常见字里最高](../usage/records/20261224-150822-uknownperson-cdd0.md) | 重做：对得上 | UknownPerson | Claude Opus 5.6 | 12-24 15:08 |
+| [“大嘴怪”在四片讲打仗的甲骨上，都站在交战双方的位置，和原结论一致](../usage/records/20261224-151236-uknownperson-90c4.md) | 重做：对得上 | UknownPerson | Claude Haiku 5.5 | 12-24 15:12 |
