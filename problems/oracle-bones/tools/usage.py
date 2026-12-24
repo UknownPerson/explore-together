@@ -105,7 +105,7 @@ def main():
             sys.exit(f"资料里没有 {target}")
         for piece, line, i in rows:
             print(f"{piece}「{''.join(line)}」")
-        print(f"共 {len(rows)} 次，{len({r[0] for r in rows})} 片。引用时整段照抄，可以截短，不要改字。\n□ 是残缺；[7b9lf] 这样的是没有今字的字，字是完整的，不是残缺。\n想看它真实的样子：python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target}（换片号就看别的片）")
+        print(f"共 {len(rows)} 次，{len({r[0] for r in rows})} 片。引用时整段照抄，可以截短，不要改字。\n□ 是残缺；[7b9lf] 这样的是没有今字的字，字是完整的，不是残缺。\n想看它真实的样子：python3 problems/oracle-bones/tools/picture.py {rows[0][0]} {target.strip("[]")}（换片号就看别的片）")
     else:
         print("字  相似度  只用一半材料重算 20 次，仍进前列的次数（不到 15 次的不要当依据）")
         for c, s, k in near(target, int(sys.argv[3]) if len(sys.argv) > 3 else 10):
