@@ -6111,7 +6111,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "original.json"
@@ -19378,5 +19378,46 @@
   ],
   "leaning": 0,
   "path": "problems/ai-collaboration/entries/20261226-143646-gavinnull-7af1.md"
+ },
+ {
+  "id": "bowdoin-timing",
+  "problem": "pool",
+  "title": "Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-145725",
+  "up": "pool-earth",
+  "uses": [],
+  "about": "legacy-931117952019",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "accuracy.csv",
+   "bow.py",
+   "claim.json",
+   "compare.py",
+   "continuous.csv",
+   "continuous.py",
+   "controls.csv",
+   "crosscheck.py",
+   "days.csv",
+   "envelopes.csv",
+   "events.csv",
+   "fits.csv",
+   "frozen.sha256",
+   "methods.md",
+   "rainbins.csv",
+   "registration.csv",
+   "registration.py",
+   "sweep.py",
+   "tail.csv",
+   "timing.svg",
+   "verification.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/pool/entries/bowdoin-timing.md"
  }
 ]

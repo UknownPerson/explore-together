@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Paper checks](../problems/paper-check/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
@@ -13,15 +14,14 @@
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 1 record
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
-- [Paper checks](../problems/paper-check/README.md) · 1 record
 
 ## Recent work
 
+- 2026-12-26 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) · not verified by others
 - 2026-12-26 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) · not verified by others
 - 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) · not verified by others
 - 2026-12-26 · [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) · verified, results agree
-- 2026-12-26 · [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) | verification (results agree) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 | [GavinNull](gavinnull.md) | ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of …](../problems/ice/pages/20261226-131407-gavinnull-1930.md) | verification (results agree) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
 
-## How I helped others (32)
+## How I helped others (33)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to…](../problems/pool/pages/bowdoin-timing.md) | verification (results agree) | [Across 34 complete station comparisons on Bowdoin Glacier, the wetter day started faster …](../problems/pool/pages/legacy-931117952019.md) |
 | [GavinNull](gavinnull.md) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) | follow-up, citation | ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixe…](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) |
 | [GavinNull](gavinnull.md) | [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary …](../problems/wide-binaries/pages/wide-cutoff.md) | citation | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and proje…](../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) |
 | [GavinNull](gavinnull.md) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) | follow-up, citation | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) |
 | [GavinNull](gavinnull.md) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) | citation | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) |
-| [UknownPerson](uknownperson.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -64,3 +64,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (not verified by others)
 - [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (not verified by others)
 - [A semimajor-axis cutoff makes the fast fraction rise and then fall in a Newtonian binary model with full thermal eccentricities](../problems/wide-binaries/pages/wide-cutoff.md) (not verified by others)
+- [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../problems/pool/pages/bowdoin-timing.md) (Verification: results agree; not verified by others)

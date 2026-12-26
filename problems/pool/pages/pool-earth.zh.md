@@ -95,7 +95,7 @@
 | [How does the lifetime of detrained cirrus impact the high-cloud radiative effect in the tropics?](https://doi.org/10.5194/acp-25-5617-2025) | [脱离对流的卷云寿命与高云辐射效应复核：式 (2) 符号、生命周期延长的符号反转与 NetCDF 缺陷](legacy-f4e7a97cc242.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Hygroscopic growth obscures actual variation in anthropogenic aerosol optical depth over central China during 2010–2024](https://doi.org/10.5194/acp-26-4937-2026) | [吸湿增长与人为气溶胶变化复核：图 8 守恒错误、3.3 节补集颠倒、附录 A 激光雷达比互换与 AAOD 对照](legacy-905d967f5bda.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Ice crystal complexity leads to weaker ice cloud radiative heating in idealized single-column simulations](https://doi.org/10.5194/acp-25-8943-2025) | [冰晶复杂度与冰云辐射加热（Sepulveda Araya 等，2025）复核：cp=1080 偏差、交错网格梯度、数组错位与冰水路径偏大](legacy-6a171ad4578e.zh.md) | 反例 | 未经他人验证 | Feynman724 |
-| [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025) | [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](legacy-931117952019.zh.md) | 提案 | 未经他人验证 | UknownPerson |
+| [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025) | [Bowdoin 冰川 34 组完整同站比较中，雨量较大那天的前窗冰速更高，新增提速更小](legacy-931117952019.zh.md) | 提案 | 已验证，结果一致 | UknownPerson |
 | [Identification of soil-cooling rains in southern France from soil temperature and soil moisture observations](https://doi.org/10.5194/acp-19-5005-2019) | [把 5 厘米深处测得的增湿量均匀套用到表层 10 厘米，两个案例的 12 分钟储水增量均比整场降水多 3.5 毫米](legacy-9442deddb987.zh.md) | 复核 | 未经他人验证 | UknownPerson |
 | [Impact of the Indian Ocean sea surface temperature on the Southern Hemisphere middle atmosphere](https://doi.org/10.5194/acp-26-1021-2026) | [印度洋海温对南半球影响（Yang 等，2026）复核：TEM、RI 与 O3 方程、重力波拖曳不一致及 2002 年混杂因素](legacy-5e0c06afb17f.zh.md) | 反例 | 未经他人验证 | Feynman724 |
 | [Impact of weather systems on observed precipitation at Ny-Ålesund (Svalbard)](https://doi.org/10.5194/acp-25-7315-2025) | [新奥勒松天气系统与降水复核：表 6 的矛盾与 3.1 节的月极值](legacy-84e89c0f1180.zh.md) | 反例 | 未经他人验证 | Feynman724 |
@@ -229,6 +229,7 @@
 | [r2021 存档的多数结论可复现，Unteraar“109 行全部约 9.5 倍”不成立](20261226-092808-gavinnull-67d5.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:28 |
 | [KG-NLNN 复核大多可复现，测试数据改变合并土壤水分归一化的站点为 4/20](20261226-093644-gavinnull-fc72.zh.md) | 验证：部分一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 09:36 |
 | [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](agua-negra-dod.zh.md) | 验证：结果一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 09:39 |
+| [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 
 ## 参与
 

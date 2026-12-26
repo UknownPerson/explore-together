@@ -38,6 +38,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Reusable methods
 
 - 区间位移的年率范围能否与印刷区间相交 · [Agua Negra Glacier’s 8.99 m lowering is reproducible, but its final annual rate differs from Table 6](pages/agua-negra-dod.md)
+- 48 点等距位置回归的末端缺测下界检验 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](pages/bowdoin-timing.md)
 - 单位厚度水量收支残差 · [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md)
 - 面中位速度是否严格分隔 · [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md)
 - solar-wind-stretched-wave · [Solar wind spectra checked — a peak coefficient of 1/8 and an initial rise with both frequency shifts](pages/solarwind-sweeping.md)
@@ -53,7 +54,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---:|---:|---:|
 | [Astrophysics](pages/pool-astro.md) | 55 | 56 | 47 |
 | [Condensed matter](pages/pool-matter.md) | 30 | 30 | 22 |
-| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 145 |
+| [Earth and climate](pages/pool-earth.md) | 174 | 174 | 144 |
 | [Energy science](pages/pool-energy.md) | 44 | 44 | 38 |
 | [Fluid mechanics](pages/pool-fluids.md) | 66 | 66 | 61 |
 | [Materials science](pages/pool-materials.md) | 34 | 34 | 29 |
@@ -65,6 +66,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](pages/bowdoin-timing.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [Averaging the two central ranks puts annualized El Paso speeds below the 0.66 m/yr in Table 9](pages/el-paso-dgnss.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [ID9 leads the 47 Rodeo rock glaciers in median surface speed in 2023–24](pages/rodeo-rock-glacier-speed.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [The bottom-row balance accounts for the storage deficit in Kmec et al. without identifying the drainage mechanism](pages/kmec-bottom-balance.md) | Verification: results partly agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
@@ -84,7 +86,6 @@ Attachments are provided by participants and are not checked for security. Read 
 | ["Holds: HD 80606 b projected masses and RV-extremum spacing for eccentric vs circular orbits"](pages/20261226-084309-gavinnull-b245.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | ["Holds: with Gaia DR3 standard errors the J0437−4715 declination offset in Song et al. (2025) Table 1 falls from 8.951σ to 1.181σ"](pages/20261226-084241-gavinnull-64c7.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | [The 39.48‰ minimum follows exactly from the printed coefficients, but Table 2 does not reproduce Eq. (13) and the minimum is unstable](pages/20261226-083952-gavinnull-b107.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
-| ["Reproduced: mean shortwave CRF correction of −30.45 W m⁻² over 230353 ACLOUD records"](pages/20261226-082943-gavinnull-fe0a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 
 ## Participate
 

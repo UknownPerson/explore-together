@@ -32,7 +32,6 @@
 | 2026 | [Towards Bedmap Himalayas: a new airborne glacier thickness survey in Khumbu Himal, Nepal](https://doi.org/10.5194/essd-18-199-2026)  | `glacier-3445f9b19206` | [1](../../../pool/pages/legacy-43ac205dabf7.zh.md) |
 | 2026 | [Towards the Bayesian calibration of a glacier surface energy balance model for unmonitored glaciers](https://doi.org/10.5194/tc-20-7397-2026)  | `glacier-7d759dd5fb62` | [1](../../../pool/pages/legacy-0bd2ce30f052.zh.md) |
 | 2026 | [Understanding slow glacier flow under climate change: A case study on Vernagtferner, Austria](https://doi.org/10.5194/tc-20-2531-2026)  | `glacier-08d91912fc21` | [1](../../../pool/pages/legacy-42b158233fbc.zh.md) |
-| 2025 | [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025)  | `glacier-097745300b6e` | [1](../../../pool/pages/legacy-931117952019.zh.md) |
 | 2025 | [Numerical modeling of ice detachment tipping processes: insights from the Sedongpu Glacier, southeastern Tibetan Plateau](https://doi.org/10.5194/tc-19-4487-2025)  | `glacier-c1ee43101df4` | [1](../../../pool/pages/legacy-1b1afc9850d8.zh.md) |
 | 2025 | [Physics-aware machine learning for glacier ice thickness estimation: a case study for Svalbard](https://doi.org/10.5194/tc-19-645-2025)  | `glacier-8814e1e0c5c9` | [1](../../../pool/pages/legacy-406113f254d9.zh.md) |
 | 2023 | [Basal conditions of Denman Glacier from glacier hydrology and ice dynamics modeling](https://doi.org/10.5194/tc-17-4705-2023)  | `glacier-2fb14347318d` | [1](../../../pool/pages/legacy-e5676b67a67b.zh.md) |
@@ -87,6 +86,7 @@
 | 2025 | [Glacier damage evolution over ice flow timescales](https://doi.org/10.5194/tc-19-1599-2025)  | `glacier-c6fcb566484a` | — |
 | 2025 | [Glacier retreat in Cordillera Huaytapallana, Peru](https://doi.org/10.1088/1742-6596/3088/1/012003)  | `glacier-5940acd2a292` | — |
 | 2025 | [Ice Avalanche-Triggered Glacier Lake Outburst Flood: Hazard Assessment at Jiongpuco, Southeastern Tibet](https://doi.org/10.3390/w17142102)  | `glacier-059edffe9bca` | — |
+| 2025 | [Ice speed of a Greenlandic tidewater glacier modulated by tide, melt, and rain](https://doi.org/10.5194/tc-19-525-2025)  | `glacier-097745300b6e` | [1](../../../pool/pages/legacy-931117952019.zh.md) |
 | 2025 | [Integrating Satellite and Field Data for Glacier Melt Modeling in High-Mountain Asia: A Case Study on Passu Glacier](https://doi.org/10.3390/rs17233907)  | `glacier-8143359e734c` | — |
 | 2025 | [Inter-model differences in 21st century glacier runoff for the world's major river basins](https://doi.org/10.5194/tc-19-1491-2025)  | `glacier-2f8a372abb00` | — |
 | 2025 | [Larger lake outbursts despite glacier thinning at ice-dammed Desolation Lake, Alaska](https://doi.org/10.5194/tc-19-1085-2025)  | `glacier-a75759aec2b7` | — |

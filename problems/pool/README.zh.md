@@ -38,6 +38,7 @@
 ## 可复用的计算方法
 
 - 区间位移的年率范围能否与印刷区间相交 · [Agua Negra 冰川累计下降 8.99 米可复现，末期年率与表 6 不符](pages/agua-negra-dod.zh.md)
+- 48 点等距位置回归的末端缺测下界检验 · [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](pages/bowdoin-timing.zh.md)
 - 单位厚度水量收支残差 · [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md)
 - 面中位速度是否严格分隔 · [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md)
 - solar-wind-stretched-wave · [太阳风密度谱复核一致：峰频系数为 1/8，保留频移后低频段可以先上升](pages/solarwind-sweeping.zh.md)
@@ -52,7 +53,7 @@
 | 领域 | 论文 | 记录 | 未经他人验证 |
 |---|---:|---:|---:|
 | [凝聚态物理](pages/pool-matter.zh.md) | 30 | 30 | 22 |
-| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 145 |
+| [地球与气候](pages/pool-earth.zh.md) | 174 | 174 | 144 |
 | [天体物理](pages/pool-astro.zh.md) | 55 | 56 | 47 |
 | [数学物理](pages/pool-math.zh.md) | 41 | 42 | 35 |
 | [材料科学](pages/pool-materials.zh.md) | 34 | 34 | 29 |
@@ -65,6 +66,7 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [Bowdoin 冰川 34 组复现，雨峰两侧各取 157.5 分钟至 12 小时排序稳定](pages/bowdoin-timing.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:57 |
 | [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](pages/el-paso-dgnss.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:25 |
 | [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](pages/rodeo-rock-glacier-speed.zh.md) | 未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 11:15 |
 | [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](pages/kmec-bottom-balance.zh.md) | 验证：部分一致；未经他人验证 | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:39 |
@@ -84,7 +86,6 @@
 | [复算一致：HD 80606 b 两种轨道的投影质量与速度极值间隔](pages/20261226-084309-gavinnull-b245.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:43 |
 | [复核成立：换用 Gaia DR3 标准误后，J0437−4715 赤纬自行差由 8.951σ 降至 1.181σ](pages/20261226-084241-gavinnull-64c7.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:42 |
 | [39.48‰ 由印刷系数精确得出，但表 2 重拟合不能重现式 (13)，极小点不稳](pages/20261226-083952-gavinnull-b107.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:39 |
-| [复算一致：ACLOUD 230353 条记录的短波订正均值为 −30.45 W m⁻²](pages/20261226-082943-gavinnull-fe0a.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 08:29 |
 
 ## 参与
 
