@@ -1,0 +1,99 @@
+logarithmic derivatives at trial endpoints [2.04645521409e-26 +/- 2.05e-38] [-3.17353813660e-26 +/- 4.96e-38]
+side, rise, energy enclosing any root [0.97127385936012007941 +/- 6.19e-22] [0.79293015830421643722 +/- 6.73e-22] [-8.6110704593713856049 +/- 1.66e-20]
+central shape interval [1.45, 1.84] fits 1/16 after common rescaling
+shape range 1/2 29/20 excluded intervals 28 max depth 6
+shape range 46/25 5/2 excluded intervals 5 max depth 4
+PASS stationary point and exterior shapes; use waves.py for the middle
+upper bound for the reference inverse twelfth moment [17.22214091877 +/- 4.66e-13]
+reference intervals included
+13% far monotonicity ratio [0.9953649199 +/- 3.57e-11]
+free-boundary constants pass
+scale at 1/16: 0.935 < multiplier < 1.07, both branches pass
+fixed tail coefficients [0.031600552294 +/- 4.25e-13] [0.018891817053 +/- 3.34e-14]
+expanded tail coefficients [0.031600552294 +/- 4.25e-13] [0.018891817053 +/- 3.34e-14]
+harmonic tail coefficients [0.017778228189 +/- 4.57e-13] [0.010628391281 +/- 2.52e-13]
+fixed bonds 26606 edge counts 6 6
+old 12% shear [-0.087549428777 +/- 1.53e-13]
+moments [522.2290556 +/- 4.30e-8] [682.0392854 +/- 4.69e-8] [1188.219817 +/- 4.43e-7]
+interpolation diagonal [196.9532961 +/- 2.23e-8] [196.9532961 +/- 2.23e-8] [196.8098910 +/- 1.89e-8]
+BFS matches all retained bonds and lengths
+unrestricted gradient at (4,2,2) [-48.572936333 +/- 4.77e-10]
+skew direction before rank-one correction [-2.32686482338 +/- 3.48e-12]
+affine and long-wave matrices pass
+depth 0 vertices 1457 pass
+depth 1 vertices 3032 pass
+depth 2 vertices 3032 pass
+depth 3 vertices 3032 pass
+depth 4 vertices 3032 pass
+depth 5 vertices 3032 pass
+depth 6 vertices 3032 pass
+coarse grid rejected, value [-1.00854253e-5 +/- 6.67e-14]
+depth 7 vertices 3032 pass
+depth 8 vertices 3032 pass
+depth 9 vertices 3032 pass
+depth 10 vertices 3032 pass
+fixed divisions 14 vertices checked 31777
+expanded bonds 26606 edge counts 6 6
+moments [476.5909560 +/- 3.75e-8] [608.9246114 +/- 3.61e-9] [1024.792897 +/- 1.14e-7]
+interpolation diagonal [177.9050806 +/- 2.10e-8] [177.9050806 +/- 2.10e-8] [178.1007282 +/- 2.26e-8]
+affine and long-wave matrices pass
+depth 0 vertices 1457 pass
+depth 1 vertices 3032 pass
+depth 2 vertices 3032 pass
+depth 3 vertices 3032 pass
+depth 4 vertices 3032 pass
+depth 5 vertices 3032 pass
+depth 6 vertices 3032 pass
+depth 7 vertices 3032 pass
+depth 8 vertices 3032 pass
+depth 9 vertices 3032 pass
+depth 10 vertices 3032 pass
+expanded divisions 14 vertices checked 31777
+harmonic bonds 26606 edge counts 6 6
+moments [774.5195006 +/- 3.89e-8] [865.4361516 +/- 4.02e-8] [1174.813609 +/- 4.90e-8]
+interpolation diagonal [321.1631807 +/- 3.11e-8] [321.1631807 +/- 3.11e-8] [321.4719060 +/- 2.09e-8]
+affine and long-wave matrices pass
+shear trial upper expression [5.46992741678 +/- 1.58e-12]
+depth 0 vertices 4954 pass
+depth 1 vertices 12454 pass
+depth 2 vertices 12454 pass
+depth 3 vertices 12454 pass
+depth 4 vertices 12454 pass
+depth 5 vertices 12454 pass
+depth 6 vertices 12454 pass
+depth 7 vertices 12454 pass
+depth 8 vertices 12454 pass
+depth 9 vertices 12454 pass
+depth 10 vertices 12454 pass
+harmonic divisions 24 vertices checked 129494
+depth 0 vertices 54571 pass
+depth 1 vertices 54571 pass
+depth 2 vertices 54571 pass
+depth 3 vertices 54571 pass
+depth 4 vertices 54571 pass
+depth 5 vertices 54571 pass
+depth 6 vertices 54571 pass
+depth 7 vertices 54571 pass
+depth 8 vertices 54571 pass
+depth 9 vertices 54571 pass
+depth 10 vertices 54571 pass
+harmonic divisions 80 vertices checked 600281
+direct complex sums agree at 12 vertices, all phase flips detected
+PASS
+directed edges 168 max relative change <= [0.0413816278971 +/- 2.42e-14]
+one tenth of minimum gradient sum per atom [0.000264298417832 +/- 4.05e-17]
+harmonic bonds 26606 edge counts 6 6
+moments [774.5195006 +/- 3.89e-8] [865.4361516 +/- 4.02e-8] [1174.813609 +/- 4.90e-8]
+interpolation diagonal [321.1631807 +/- 3.11e-8] [321.1631807 +/- 3.11e-8] [321.4719060 +/- 2.09e-8]
+original finite harmonic coefficient [0.05439949295987 +/- 2.46e-15] seven modes minus direct [+/- 1.60e-16]
+flipped finite harmonic coefficient [0.04554218704114 +/- 4.60e-15] seven modes minus direct [+/- 1.60e-16]
+phase flip: delta G = 3/62500 delta Q = [-0.00885730591872 +/- 3.00e-15] delta (Q-5.46 G) = [-0.00911938591872 +/- 3.00e-15]
+c/a = 1.632763 (ideal: 1.632993)
+energy per atom = -8.611070459 at scale 0.971273861 (floating point, not a proof)
+energy per atom = -8.556022735 at scale 0.999552336 (floating point, not a proof)
+energy per atom <= -8.555157370 (rigorous)
+fixed 14 divisions: 31777 vertices, all integer minors positive
+expanded 14 divisions: 31777 vertices, all integer minors positive
+harmonic 24 divisions: 129494 vertices, all integer minors positive
+harmonic 80 divisions: 600281 vertices, all integer minors positive
+PASS all 793329 vertices, with extra diagonal deduction 1/1000000000
