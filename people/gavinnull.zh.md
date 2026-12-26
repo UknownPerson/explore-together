@@ -7,7 +7,7 @@
 
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 4 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 4 条
-- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 4 条
+- [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 5 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 17 条
@@ -21,9 +21,9 @@
 
 - 2026-12-26 · [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) · 未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,15 +37,15 @@
 | [dainuofei](dainuofei.zh.md) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) | 引用 | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) | 验证 (结果一致) | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 
-## 我帮到了谁 (99)
+## 我帮到了谁 (100)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
 | [UknownPerson](uknownperson.zh.md) | [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) | 验证 (结果一致) | [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md) | 验证 (结果一致) | [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../problems/wide-binaries/pages/wide-continuous.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) | 验证 (结果一致) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md) | 验证 (结果一致) | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../problems/deep-mantle/pages/stoneley-depth.zh.md) |
-| [UknownPerson](uknownperson.zh.md) | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -222,5 +222,6 @@
 - [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)（未经他人验证）
 - [独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.zh.md)（验证：结果一致；未经他人验证）
 - [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md)（未经他人验证）
+- [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md)（验证：结果一致；未经他人验证）
 - [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md)（验证：结果一致；未经他人验证）

@@ -18571,7 +18571,7 @@
   ],
   "about": "qsl-ed-2x2-4x4-open",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "audit.py",
@@ -19106,6 +19106,36 @@
   ],
   "leaning": 0,
   "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing-4x6.md"
+ },
+ {
+  "id": "20261226-135133-gavinnull-6c5f",
+  "problem": "quantum-spin-liquid",
+  "title": "自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-135133",
+  "up": "quantum-spin-liquid",
+  "uses": [
+   "qsl-ed-2x2-4x4-open"
+  ],
+  "about": "qsl-open-audit",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "core.py",
+   "cross.py",
+   "out_core.txt",
+   "out_cross.txt",
+   "out_twobytwo.txt",
+   "out_wit.txt",
+   "twobytwo.py",
+   "wit.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261226-135133-gavinnull-6c5f.md"
  },
  {
   "id": "rong-pairs",

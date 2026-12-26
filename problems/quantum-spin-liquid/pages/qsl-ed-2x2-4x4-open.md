@@ -117,7 +117,11 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
+| [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md) | Verification: results agree; verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
+
+## Cited by
+
+- ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](20261226-135133-gavinnull-6c5f.md)
 
 ## Participate
 

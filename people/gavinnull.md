@@ -7,7 +7,7 @@
 
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 4 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 17 records
@@ -21,9 +21,9 @@
 
 - 2026-12-26 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · not verified by others
 - 2026-12-26 · ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [UknownPerson](uknownperson.md) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) | verification (results agree) | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (99)
+## How I helped others (100)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
 | [UknownPerson](uknownperson.md) | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) | verification (results agree) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) |
 | [dainuofei](dainuofei.md) | [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 5…](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) | verification (results agree) | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining …](../problems/wide-binaries/pages/wide-continuous.md) |
+| [dainuofei](dainuofei.md) | ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41…](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) | verification (results agree) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) |
 | [UknownPerson](uknownperson.md) | ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less th…](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
 | [dainuofei](dainuofei.md) | ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-o…](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) | verification (results agree) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) |
-| [UknownPerson](uknownperson.md) | ["Matching each distractor's catalogue-stratum composition to the correct group (not a sin…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -222,5 +222,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) (not verified by others)
 - ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) (Verification: results agree; not verified by others)
 - ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) (not verified by others)
+- ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) (Verification: results agree; not verified by others)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) (Verification: results agree; not verified by others)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) (Verification: results agree; not verified by others)
