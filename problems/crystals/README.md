@@ -96,16 +96,16 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 2"]
-  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 17"]
+  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 18"]
   e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 3"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 1"]
-  e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 1"]
+  e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 2"]
   e5["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e6["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 5"]
   e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 9"]
-  e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 6"]
+  e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 7"]
   e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 33"]
+  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 34"]
   e11["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
   e12["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
   e13["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
@@ -150,9 +150,10 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](pages/20261226-130252-gavinnull-1721.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:02 |
 | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](pages/20261226-124538-uknownperson-4080.md) | Verification: results agree; not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:45 |
 | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](pages/20261226-124457-gavinnull-fbb2.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
-| ["The two-point method cannot give a lower bound above −8.941643 (proved)"](pages/20261226-123952-uknownperson-7813.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-26 12:39 |
+| ["The two-point method cannot give a lower bound above −8.941643 (proved)"](pages/20261226-123952-uknownperson-7813.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 12:39 |
 | [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](pages/20261226-121853-gavinnull-395a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:18 |
 | [Independent check holds - a fixed configuration with minimum spacing 0.981 gives centre half-sum below -8.617, and HCP energy is at least -8.616 for all axial ratios (proved)](pages/20261226-120643-gavinnull-052a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 12:06 |
 | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:59 |
@@ -169,7 +170,6 @@ The following results are cited by other records but have not been verified by o
 | [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 | ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](pages/20261226-100502-gavinnull-4590.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:05 |
 | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
-| [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](pages/lj-neighbor-shell.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 08:50 |
 
 ## Participate
 

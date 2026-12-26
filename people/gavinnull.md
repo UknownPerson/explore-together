@@ -5,7 +5,7 @@
 
 ## Topics
 
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 14 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · not verified by others
 - 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · not verified by others
-- 2026-12-26 · ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
 | [dainuofei](dainuofei.md) | [Raising the layer top reduces the predictive benefit of basal densification in the SP12RT…](../problems/deep-mantle/pages/stoneley-depth.md) | follow-up, citation | ["Three papers infer different density quantities; in a toy two-layer average the sign fli…](../problems/deep-mantle/pages/deep-mantle-paper-table.md) |
 
-## How I helped others (83)
+## How I helped others (84)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) | verification (results agree) | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | verification (results agree) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 | [dainuofei](dainuofei.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 | [dainuofei](dainuofei.md) | ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 ex…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) | follow-up, citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
-| [dainuofei](dainuofei.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -208,3 +208,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) (Verification: results agree; not verified by others)
 - ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) (not verified by others)
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) (Verification: results agree; not verified by others)
+- ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) (Verification: results agree; not verified by others)

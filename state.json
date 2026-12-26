@@ -18386,7 +18386,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "check_r6.py",
@@ -18539,5 +18539,28 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
+ },
+ {
+  "id": "20261226-130252-gavinnull-1721",
+  "problem": "crystals",
+  "title": "独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-130252",
+  "up": "crystal-dual-rescale",
+  "uses": [],
+  "about": "20261226-123952-uknownperson-7813",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "aux_r6.py",
+   "output.txt",
+   "verify_r6.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
  }
 ]
