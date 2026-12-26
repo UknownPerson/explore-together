@@ -1,0 +1,216 @@
+﻿g=0: 600 variants; correct model witness R=-1.265e-13 (must be <=1e-8: True)
+{
+ "omit": {
+  "n": 24,
+  "minR": 0.0037307224906338666,
+  "argR": [
+   [
+    5,
+    6
+   ]
+  ],
+  "minDev": 0.07600673069424282,
+  "argDev": [
+   [
+    6,
+    10
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.4049122030908663
+ },
+ "repeat": {
+  "n": 24,
+  "minR": 0.0030296301567179964,
+  "argR": [
+   [
+    1,
+    5
+   ]
+  ],
+  "minDev": 0.1415724477184077,
+  "argDev": [
+   [
+    2,
+    6
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.46486626809686626
+ },
+ "redirect": {
+  "n": 552,
+  "minR": 0.0036117319144281976,
+  "argR": [
+   [
+    0,
+    1
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "minDev": 0.10124150531209952,
+  "argDev": [
+   [
+    7,
+    11
+   ],
+   [
+    6,
+    10
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.3055838788429881
+ }
+}
+all 600 excluded at 1e-8: True  (83s)
+g=0.50: 942 variants; correct model witness R=9.304e-14 (must be <=1e-8: True)
+{
+ "omit": {
+  "n": 42,
+  "minR": 0.00011402508596308564,
+  "argR": [
+   [
+    1,
+    4
+   ]
+  ],
+  "minDev": 0.02073012339544289,
+  "argDev": [
+   [
+    10,
+    15
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.4238897193027009
+ },
+ "repeat": {
+  "n": 42,
+  "minR": 0.00018150502457552352,
+  "argR": [
+   [
+    1,
+    4
+   ]
+  ],
+  "minDev": 0.03308965947629666,
+  "argDev": [
+   [
+    2,
+    7
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.3725522830955139
+ },
+ "redirect": {
+  "n": 858,
+  "minR": 0.00019731204402951148,
+  "argR": [
+   [
+    0,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "minDev": 0.020407602737080727,
+  "argDev": [
+   [
+    10,
+    15
+   ],
+   [
+    11,
+    14
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.18378416625369454
+ }
+}
+all 942 excluded at 1e-8: True  (192s)
+g=0.55: 942 variants; correct model witness R=-5.444e-14 (must be <=1e-8: True)
+{
+ "omit": {
+  "n": 42,
+  "minR": 0.00015414340348731,
+  "argR": [
+   [
+    1,
+    4
+   ]
+  ],
+  "minDev": 0.026072270288858612,
+  "argDev": [
+   [
+    1,
+    4
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.3693926650300403
+ },
+ "repeat": {
+  "n": 42,
+  "minR": 0.0002735519775453482,
+  "argR": [
+   [
+    1,
+    4
+   ]
+  ],
+  "minDev": 0.043984773951036116,
+  "argDev": [
+   [
+    1,
+    4
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.24144341880458953
+ },
+ "redirect": {
+  "n": 858,
+  "minR": 0.00029108330803421156,
+  "argR": [
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    7
+   ]
+  ],
+  "minDev": 0.02611915597015735,
+  "argDev": [
+   [
+    9,
+    12
+   ],
+   [
+    8,
+    13
+   ]
+  ],
+  "allok": true,
+  "Rle_dev": true,
+  "mingap": 0.1596247875504755
+ }
+}
+all 942 excluded at 1e-8: True  (161s)
