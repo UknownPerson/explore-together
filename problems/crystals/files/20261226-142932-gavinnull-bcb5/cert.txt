@@ -1,0 +1,96 @@
+### python cert.py (section log out_const)
+== const
+decay: e^{7L} = [51.042009 +/- 2.32e-8] > 50: True ; c_min = 4pi/(sqrt3*0.99) = [7.32848 +/- 2.28e-6]
+C8 G(2l)>0, l in [L,U] (min lower)           0.000138162524056  ok
+C1 G(1.2)-G(2l) (min lower)                  0.00713441169283  ok
+C2 F4(3L)-F7(3L) (min lower)                 0.000141826375233  ok
+C3 G(3U)-G(1.2+L)-3sum(k-2)T(kL) (min lower) 0.000143109013376  ok
+C5 G(1.2)-rho*T(1.2) (min lower)             0.00788160471870  ok
+C5' G(1.2)/T(1.2) (min lower)                0.233341387007  ok
+rho = [0.041232820 +/- 3.42e-10]  2.4-L < 1.84: True
+ALL CONST ok
+   (532.3s)
+### python cert.py (section log out_c4)
+== c4
+C4 min -G_z on [3L,1.84]                     0.000719126348931  ok
+C4 max 12U F4(4L) S4 (loss/unit delta)       0.000154492772128  ok
+C4 gain-loss                                 0.000564633576802  ok
+ALL C4 BOXES ok
+   (191.3s)
+### python cert.py (section log out_deriv)
+== deriv
+dB/dl min over box                           0.554877565793  ok
+dB/da min over box                           0.147670096457  ok
+   (558.9s)
+### python cert.py (section log out_rest)
+== endpoints
+B(0.96,561807e-6)                            -1.46445525039e-7  ok
+B(0.96,561808e-6)                            4.81917868813e-7  ok
+B(0.96,561807233054251e-15)                  -2.81461510313e-16  ok
+B(0.96,561807233054252e-15)                  3.46910141434e-16  ok
+  control B(0.96,561807233054250e-15) = [-9.0983e-16 +/- 3.17e-21]
+  control B(0.96,561807233054253e-15) = [9.7528e-16 +/- 1.80e-21]
+  bisection width 8.67e-34; l0 in [0.561807233054251447922037110461, 0.561807233054251447922037110462] (outward-rounded)
+   (265.6s)
+   [endpoints rerun with outward-rounded bracket print (log out_fix); the other lines are unchanged from the first run]
+== uneven
+  nonzero window groups (height, net coefficient): [('1.12380', 1), ('3.04380', 2), ('4.96380', 3), ('6.88380', 4), ('8.80380', 5), ('10.7238', 6), ('12.6438', 7), ('14.5638', 8)]
+u                                            4.34457774386e-5  ok
+v                                            8.65009591445e-5  ok
+X=M6(alt)                                    6.53042154  ok
+Y=M12(alt)                                   5.91656051600  ok
+y0 in (1.10,1.11)                            1.10375302  ok
+fixed-scale delta (orig-alt) > 0             3.90595732683e-7  ok
+common alt-optimum delta < 0                 -9.474770e-6  ok
+separately optimized delta < 0               -9.475228e-6  ok
+separately optimized (direct formula)        -9.5e-6  ok
+   (3.1s)
+== avg
+G(2*0.5618) > 0 (a=0.96)                     0.000329127247358  ok
+B(0.96,0.5618)                               -4.54585553817e-6  ok
+sparse tall-step example delta (N=1e5)       -4.54245438909e-6  ok
+  generic correction bound N*|corr| <=       0.179675921443  ok
+three-step example delta upper bound (all a, all b) -0.0211312676206  ok
+  (uses G>0 above 1.6857 > 2*l0 and e^{-7*0.5} < e^{-3.5})
+  direct delta a=0.96 b=[0.68570000000000000000000000000000000000 +/- 4.06e-39]: [-0.055842582 +/- 1.13e-10]
+  direct delta a=0.96 b=1.0000000000000000000000000000000000000: [-0.060693592 +/- 2.90e-10]
+  direct delta a=0.96 b=10.000000000000000000000000000000000000: [-0.061732490 +/- 4.81e-10]
+   (57.0s)
+== controls
+  C3 with cross-boundary height 1.2 instead of 1.2+L: [-0.00933173 +/- 4.23e-9] -> fails
+  C3 with edge sum started at k=3 (T(3L)): [-0.00116106 +/- 2.57e-9] -> fails
+  threshold claimed 0.5618: B(0.96,0.5618) = [-4.54586e-6 +/- 4.47e-12] -> fails
+  (for comparison B(0.99,0.5618) = [0.00578821 +/- 7.95e-10] )
+   (0.8s)
+   [controls rerun (log out_fix) with geometric factor 3/(1-t)^2 for the k>=3 control]
+== realspace
+  real-space disk sum R=400: F3 = 0.0204883052102114
+  reciprocal ball:            F3 = [0.0204883052102164 +/- 2.91e-17]
+   (0.5s)
+### python cert.py (section log out_hundred)
+== hundred
+B(0.96, 100-digit left) * 1e112              -5e+11  ok
+B(0.96, 100-digit right) * 1e112             2e+11  ok
+  control left-1e-100 negative: True  right+1e-100 positive: True
+  control shifted bracket [lo+d, hi+d]: left value positive -> True (bracket fails)
+  control shifted bracket [lo-d, hi-d]: right value negative -> True (bracket fails)
+   (302.8s)
+### python cert.py (section log out_thm2)
+== thm2
+L(3,chi) check: [+/- 5.93e-38]
+M6 envelope (a=0.96, b=0.54) < 22            21.4223443957  ok
+  n=54 q bound [0.6937418296 +/- 4.50e-11]
+  n=71 q bound [0.9237625893 +/- 2.72e-11]
+  n=96 q bound [0.5711930806 +/- 3.12e-11]
+max q bound (n=71)                           0.923762589273  ok
+1 - q_max - ((40/39)^2-1) > 0                0.0242978972492  ok
+  e^{7*0.54} > 40: True
+  control ratio 1.71, b in [0.56,0.57]: q bound [3.92580 +/- 3.50e-6] -> criterion fails
+   (3.6s)
+== examples
+  word (1, -1): fixed E = [17.8428 +/- 6.10e-5]  optimised E = [-6.6998 +/- 1.36e-5]
+  word (1, -1, 1): fixed E = [17.8429 +/- 5.98e-5]  optimised E = [-6.6932 +/- 4.08e-5]
+  word (1,): fixed E = [17.8427 +/- 6.41e-5]  optimised E = [-6.6802 +/- 4.57e-5]
+  fixed delta word (1, -1, 1) heights ['0.561750']: [0.0001011243126 +/- 3.36e-14]
+  fixed delta word (1,) heights ['0.561750', '0.561800']: [-2.027042204e-5 +/- 2.73e-15]
+   (5.8s)
