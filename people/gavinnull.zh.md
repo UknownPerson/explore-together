@@ -6,6 +6,7 @@
 ## 参与的课题
 
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 6 条
 - [冷到绝对零度，方格上的磁矩还能像液体一样无序吗？](../problems/quantum-spin-liquid/README.zh.md) · 3 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 15 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 2 条
@@ -13,17 +14,16 @@
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 9 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 5 条
 - [论文复核](../problems/paper-check/README.zh.md) · 85 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
 ## 最近工作
 
 - 2026-12-26 · [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 未经他人验证
-- 2026-12-26 · [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -213,4 +213,5 @@
 - [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md)（未经他人验证）
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)（验证：结果一致；未经他人验证）
+- [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md)（未经他人验证）
 - [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)（验证：结果一致；未经他人验证）

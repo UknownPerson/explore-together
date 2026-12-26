@@ -18738,6 +18738,33 @@
   "path": "problems/quantum-spin-liquid/entries/20261226-130854-gavinnull-e3c1.md"
  },
  {
+  "id": "kelvin-n-cap",
+  "problem": "kelvin-foam",
+  "title": "周期等体积凸泡沫：单泡 S_i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-131242",
+  "up": "kelvin-dihedral-bound",
+  "uses": [
+   "kelvin-dihedral-bound"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "cert.py",
+   "cert_neg.txt",
+   "cert_out.txt",
+   "crofton_check.py",
+   "crofton_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/kelvin-n-cap.md"
+ },
+ {
   "id": "20261226-132019-gavinnull-b5c3",
   "problem": "ai-collaboration",
   "title": "独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题",

@@ -79,7 +79,7 @@
 
 - 2026-12-26 · [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../../problems/crystals/pages/lj-stacking-threshold.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.zh.md) · 未经他人验证

@@ -15,8 +15,8 @@
 
 ## 最近更新
 
+- [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../../../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 未经他人验证
 - [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../../../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md) · 验证：结果一致；未经他人验证
 - [七种其他邻接的曲面泡沫都不如韦尔–费伦，次优 N56 为 5.294001](../../../problems/kelvin-foam/pages/kelvin-curved-tcp.zh.md) · 未经他人验证
 - [给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../../../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md) · 已验证，结果一致
 - [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../../../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md) · 未经他人验证
-- [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../../../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md) · 未经他人验证

@@ -62,17 +62,19 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 1"]
-  e1["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 3"]
-  e2["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 1"]
-  e3["What kind of foam uses the least material?<br/>Follow-up records: 9"]
-  e4["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 1"]
-  e5["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 2"]
-  e3 --> e0
-  e3 --> e1
-  e5 --> e2
-  e1 --> e4
-  e3 --> e5
+  e0["How small can the mean surface area of equal-volume cells be?<br/>Follow-up records: 2"]
+  e1["Shared edges force a length-weighted mean dihedral angle of at most 1…<br/>Follow-up records: 1"]
+  e2["Can sixteen cells save area by a deformation forbidden with eight?<br/>Follow-up records: 3"]
+  e3["Flat-faced equal-volume Weaire–Phelan foam has exact S = 5.296950417……<br/>Follow-up records: 1"]
+  e4["What kind of foam uses the least material?<br/>Follow-up records: 10"]
+  e5["No negative antiperiodic second variation for 16 Weaire-Phelan cells …<br/>Follow-up records: 1"]
+  e6["Can an equal-volume partition use less film than the Weaire–Phelan fo…<br/>Follow-up records: 2"]
+  e4 --> e0
+  e0 --> e1
+  e4 --> e2
+  e6 --> e3
+  e2 --> e5
+  e4 --> e6
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -88,6 +90,7 @@ graph LR
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S_i ≤ 137.5, and for up to 652 cells per period (proved)](pages/kelvin-n-cap.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:12 |
 | ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](pages/20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
 | ["Curved relaxation of eight equal-volume adjacencies (Kelvin, A15, σ, Z, C14, C15, C36, N56): none beats Weaire–Phelan; N56 (5.294001) is next; the three Laves polytypes are not resolved (spread ≤ 3e-7)"](pages/kelvin-curved-tcp.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:04 |
 | [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](pages/kelvin-odd-gap.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
