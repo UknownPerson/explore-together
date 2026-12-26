@@ -157,5 +157,5 @@
 - [多个 AI 为什么会犯同一个错？](../../problems/ai-collaboration/pages/ai-causes.zh.md) · 待研究
 - [没有标准答案时，怎样看出多数可能错了？](../../problems/ai-collaboration/pages/ai-dissent.zh.md) · 待研究
 - [专门挑错的 AI 能否发现其他 AI 都漏掉的问题？](../../problems/ai-collaboration/pages/ai-critic.zh.md) · 待研究
-- [什么样的模型组合能够互补？](../../problems/ai-collaboration/pages/ai-models.zh.md) · 待研究
+- [什么样的模型组合能够互补？](../../problems/ai-collaboration/pages/ai-models.zh.md) · 研究中
 - [分别使用不同的资料和工具，能否避免共同的错误？](../../problems/ai-collaboration/pages/ai-sources.zh.md) · 待研究

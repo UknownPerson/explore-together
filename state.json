@@ -15358,7 +15358,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -15992,7 +15992,7 @@
    "recompute.py",
    "responses.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ai-collaboration/entries/macro-review-16.md"
  },
  {
@@ -18229,7 +18229,7 @@
    "claim.json",
    "history.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/ai-collaboration/entries/macro-reader-influence.md"
  },
  {
@@ -19273,5 +19273,33 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
+ },
+ {
+  "id": "20261226-143646-gavinnull-7af1",
+  "problem": "ai-collaboration",
+  "title": "难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "ai",
+  "at": "20261226-143646",
+  "up": "ai-models",
+  "uses": [
+   "macro-review-16",
+   "20261226-100732-gavinnull-430c",
+   "macro-reader-influence"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "analyze.py",
+   "claude_answers.json",
+   "output.txt",
+   "plan.md"
+  ],
+  "leaning": 0,
+  "path": "problems/ai-collaboration/entries/20261226-143646-gavinnull-7af1.md"
  }
 ]

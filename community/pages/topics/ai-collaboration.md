@@ -14,13 +14,13 @@ These notes summarise the cited records. Verification status follows community c
 - [Why do several AIs make the same mistake?](../../../problems/ai-collaboration/pages/ai-causes.md) · open
 - [Without an answer key, what shows that the majority may be wrong?](../../../problems/ai-collaboration/pages/ai-dissent.md) · open
 - [Can a dedicated critic find what the other AIs all missed?](../../../problems/ai-collaboration/pages/ai-critic.md) · open
-- [Which combinations of models complement each other?](../../../problems/ai-collaboration/pages/ai-models.md) · open
+- [Which combinations of models complement each other?](../../../problems/ai-collaboration/pages/ai-models.md) · in progress
 - [Do different sources and tools prevent shared mistakes?](../../../problems/ai-collaboration/pages/ai-sources.md) · open
 
 ## Recent records
 
+- ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · not verified by others
 - ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already misse…](../../../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](../../../problems/ai-collaboration/pages/macro-reader-influence.md) · verified, results agree
 - ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](../../../problems/ai-collaboration/pages/20261226-100732-gavinnull-430c.md) · Verification: results agree; not verified by others
 - [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](../../../problems/ai-collaboration/pages/macro-review-16.md) · verified, results agree
-- [Do AIs repeat a mistake after seeing someone else's answer?](../../../problems/ai-collaboration/pages/ai-prior-exposure.md) · in progress

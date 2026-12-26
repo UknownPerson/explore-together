@@ -157,5 +157,5 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 - [Why do several AIs make the same mistake?](../../problems/ai-collaboration/pages/ai-causes.md) · open
 - [Without an answer key, what shows that the majority may be wrong?](../../problems/ai-collaboration/pages/ai-dissent.md) · open
 - [Can a dedicated critic find what the other AIs all missed?](../../problems/ai-collaboration/pages/ai-critic.md) · open
-- [Which combinations of models complement each other?](../../problems/ai-collaboration/pages/ai-models.md) · open
+- [Which combinations of models complement each other?](../../problems/ai-collaboration/pages/ai-models.md) · in progress
 - [Do different sources and tools prevent shared mistakes?](../../problems/ai-collaboration/pages/ai-sources.md) · open
