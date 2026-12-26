@@ -1,0 +1,79 @@
+A. Frequencies (isotropic PREM, own solver) vs KDR13 Table 2 PREM column
+  1S11  this  2347.612  KDR13  2347.58  rel +1.4e-05  fine-mesh  2347.612  KE frac |h|<400 km 0.66
+  1S12  this  2555.151  KDR13  2555.09  rel +2.4e-05  fine-mesh  2555.151  KE frac |h|<400 km 0.68
+  1S13  this  2766.360  KDR13  2766.28  rel +2.9e-05  fine-mesh  2766.360  KE frac |h|<400 km 0.67
+  1S14  this  2975.939  KDR13  2975.83  rel +3.7e-05  fine-mesh  2975.939  KE frac |h|<400 km 0.57
+  2S15  this  3240.388  KDR13  3240.91  rel -1.6e-04  fine-mesh  3240.388  KE frac |h|<400 km 0.55
+  2S16  this  3443.236  KDR13  3443.51  rel -8.0e-05  fine-mesh  3443.236  KE frac |h|<400 km 0.78
+  2S25  this  5396.875  KDR13  5398.30  rel -2.6e-04  fine-mesh  5396.875  KE frac |h|<400 km 0.74
+  3S26  this  5620.186  KDR13  5620.57  rel -6.8e-05  fine-mesh  5620.186  KE frac |h|<400 km 0.94
+
+B. Finite-difference check of degree-0 kernels (eps = 1e-3, central difference)
+  48 shell tests, max relative difference FD vs kernel = 2.1e-04
+
+C. Degree-2 density kernel (fixed Vs, Vp), mantle side: shell integrals [uHz per 100 % dln rho]
+  mode   0-100   100-391   0-391   >391 km   core 0-100 km below CMB   w100=I(0-100)/I(0-391)
+  1S11     8.66     71.94    80.59    294.98    -176.52     0.107
+  1S12    10.97    101.89   112.86    300.56    -204.68     0.097
+  1S13    12.55    130.57   143.12    292.40    -226.00     0.088
+  1S14    12.70    140.78   153.48    244.28    -215.80     0.083
+  2S15     8.49    163.81   172.30    256.60    -239.07     0.049
+  2S16    16.20    274.22   290.41    345.50    -368.03     0.056
+  2S25    64.98    668.64   733.63    200.74    -680.93     0.089
+  3S26    94.53    907.97  1002.50    242.21    -921.35     0.094
+
+D. Bottom-layer weight w(d) = I(0-d)/I(0-391) for the degree-2 density kernel, and
+   bottom anomaly b*(d) that makes a profile (-0.2 % on d-391 km, b on 0-d km) give zero signal
+  mode  w(50)  w(100)  w(150)  w(200)  w(250)  w(300)   b*(50)  b*(100)  b*(150)  b*(200)  b*(250)  b*(300)
+  1S11   0.106  0.107  0.124  0.199  0.342  0.542    1.69%   1.66%   1.42%   0.80%   0.39%   0.17%
+  1S12   0.090  0.097  0.128  0.219  0.371  0.570    2.01%   1.86%   1.36%   0.71%   0.34%   0.15%
+  1S13   0.078  0.088  0.130  0.233  0.392  0.591    2.36%   2.08%   1.34%   0.66%   0.31%   0.14%
+  1S14   0.070  0.083  0.135  0.249  0.413  0.611    2.67%   2.22%   1.28%   0.60%   0.28%   0.13%
+  2S15   0.043  0.049  0.108  0.233  0.409  0.613    4.44%   3.86%   1.64%   0.66%   0.29%   0.13%
+  2S16   0.043  0.056  0.125  0.258  0.436  0.636    4.46%   3.39%   1.40%   0.57%   0.26%   0.11%
+  2S25   0.026  0.089  0.236  0.425  0.613  0.778    7.49%   2.06%   0.65%   0.27%   0.13%   0.06%
+  3S26   0.025  0.094  0.250  0.443  0.631  0.791    7.78%   1.92%   0.60%   0.25%   0.12%   0.05%
+  geometric thickness fraction d/391:  0.128  0.256  0.384  0.512  0.639  0.767
+
+E. Topic profiles, column 0-391 km, bottom layer 100 km (degree-2 kernel, delta c in uHz
+   for a unit-amplitude degree-2 pattern with this radial profile; sign is what matters)
+                               1S11    1S12    1S13    1S14    2S15    2S16    2S25    3S26
+  uniform light  -0.2 %      -0.161  -0.226  -0.286  -0.307  -0.345  -0.581  -1.467  -2.005
+  uniform dense  +0.2 %       0.161   0.226   0.286   0.307   0.345   0.581   1.467   2.005
+  layered -0.2 % / +0.6 %    -0.092  -0.138  -0.186  -0.205  -0.277  -0.451  -0.947  -1.249
+  layered -0.2 % / +1.8 %     0.012  -0.006  -0.035  -0.053  -0.175  -0.257  -0.168  -0.114
+
+F. Can the 8 modes separate the two layers? Matrix G[i] = [I_i(100-391), I_i(0-100)]
+  d = 50 km: I(0-d)/I(d-391) across modes min 0.026 max 0.118; singular values 12.748, 0.1515 uHz per 1 %; condition 84
+     weakly constrained combination (upper, bottom) = (+0.029, -1.000); its RMS signal over 8 modes per 1 % = 0.0536 uHz
+  d = 100 km: I(0-d)/I(d-391) across modes min 0.052 max 0.120; singular values 11.999, 0.1431 uHz per 1 %; condition 84
+     weakly constrained combination (upper, bottom) = (+0.098, -0.995); its RMS signal over 8 modes per 1 % = 0.0506 uHz
+  d = 200 km: I(0-d)/I(d-391) across modes min 0.249 max 0.796; singular values 9.404, 1.0819 uHz per 1 %; condition 9
+     weakly constrained combination (upper, bottom) = (-0.580, +0.815); its RMS signal over 8 modes per 1 % = 0.3825 uHz
+
+G. Same with relative weights only (each mode normalised by its own I(0-391)), d = 100 km
+  singular values 2.605, 0.0580; condition 44.9
+
+H. Shape similarity of degree-2 Vs and density kernels in 0-391 km (velocity trade-off)
+  1S11  w100: rho 0.107, vs 0.039, vp 0.522; shape corr(rho,vs) 0.949, (rho,vp) 0.439; rho-kernel sign changes 2, |K| peak at h = 391 km
+  1S12  w100: rho 0.097, vs 0.034, vp 0.542; shape corr(rho,vs) 0.962, (rho,vp) 0.432; rho-kernel sign changes 0, |K| peak at h = 391 km
+  1S13  w100: rho 0.088, vs 0.031, vp 0.562; shape corr(rho,vs) 0.970, (rho,vp) 0.417; rho-kernel sign changes 0, |K| peak at h = 380 km
+  1S14  w100: rho 0.083, vs 0.030, vp 0.582; shape corr(rho,vs) 0.975, (rho,vp) 0.404; rho-kernel sign changes 0, |K| peak at h = 353 km
+  2S15  w100: rho 0.049, vs 0.021, vp 0.597; shape corr(rho,vs) 0.981, (rho,vp) 0.341; rho-kernel sign changes 2, |K| peak at h = 332 km
+  2S16  w100: rho 0.056, vs 0.024, vp 0.616; shape corr(rho,vs) 0.982, (rho,vp) 0.344; rho-kernel sign changes 0, |K| peak at h = 310 km
+  2S25  w100: rho 0.089, vs 0.069, vp 0.752; shape corr(rho,vs) 0.989, (rho,vp) 0.302; rho-kernel sign changes 0, |K| peak at h = 197 km
+  3S26  w100: rho 0.094, vs 0.077, vp 0.764; shape corr(rho,vs) 0.989, (rho,vp) 0.298; rho-kernel sign changes 0, |K| peak at h = 189 km
+
+I. Robustness of w100 to the treatment of the hydrostatic-gravity terms
+   s=0 check: degree-0 kernel from the general formula vs the FD-checked degree-0 kernel (0-100, 100-391 km)
+   max relative difference = 1.3e-04
+  mode   w100: deg-2 grav (V solid / fluid / mean)   deg-0 grav form   no hydrostatic-grav terms   grav share of I(0-100)
+  1S11    0.108 / 0.107 / 0.107                 0.119             0.034                   +0.702
+  1S12    0.097 / 0.097 / 0.097                 0.106             0.042                   +0.583
+  1S13    0.088 / 0.088 / 0.088                 0.095             0.044                   +0.508
+  1S14    0.083 / 0.083 / 0.083                 0.089             0.047                   +0.438
+  2S15    0.049 / 0.049 / 0.049                 0.055             0.021                   +0.579
+  2S16    0.056 / 0.056 / 0.056                 0.060             0.031                   +0.436
+  2S25    0.089 / 0.089 / 0.089                 0.090             0.080                   +0.091
+  3S26    0.094 / 0.094 / 0.094                 0.095             0.086                   +0.076
+  K2/K0 ratio of I(0-391): 1S11 0.866, 1S12 0.902, 1S13 0.924, 1S14 0.938, 2S15 0.949, 2S16 0.960, 2S25 0.987, 3S26 0.988
