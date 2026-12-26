@@ -1,0 +1,324 @@
+{
+  "version": 1,
+  "statement": "Bowdoin GPS2 的 2014 年 7 月 21 日正午后两格各缺末尾 1 或 2 个位置。固定原窗投影、等间距和误差模型时，若未知每步至多 0.055657 m、已测位置各可偏离 0.005 m，两种时基的 19 日减 21 日增量差下界均严格高于 0.24 m/d。这是本记录推导的条件界。",
+  "source": {
+    "url": "https://doi.org/10.17632/nd39zk6fhh.1",
+    "version": "Sugiyama et al., GPS, AWS and glacier front position data from Bowdoin Glacier, Mendeley Data V1, 2024-12-02",
+    "locator": "GPS/2014/B1402_15min.dat，7 月 19 日至 22 日 01:30。窗口来自 UknownPerson 的 legacy-931117952019 原稿，计算步骤见本记录 compare.py 的 tail_bounds 和 methods.md。"
+  },
+  "assumptions": [
+    "前后各 12 h，4 个窗口各 48 个间距 15 min 的位置，唯第 4 窗最后 k 个未观测。按同一站同一分界比较，固定各窗投影，二维最小二乘斜率取模。",
+    "g0 为 19 日增量加 21 日前窗速率，再减仅由已知步长贡献的 21 日后窗速度向量的模。示例把 g0 向下取到 1e-6 m/d，将两倍观测最大步长向上取到 1e-6 m。",
+    "每个缺失步长、每个已测位置误差均为独立允许任意方向的水平向量。step 限定自最后一个可能有误差的实测位置起的每步长度。"
+  ],
+  "falsifier": "给出满足这些限制而使示例增量差不大于 0.24 m/d 的完整轨迹，或找出等距回归投影权重超出本界的情形。",
+  "limitations": [
+    "布尔输出只表示下界是否严格超过指定值。返回假不能认定实际观测翻号。",
+    "回放不验证数据下载、选站、完整性或真实缺失位移的上限。"
+  ],
+  "method": {
+    "name": "48 点等距位置回归的末端缺测下界检验",
+    "description": "12 小时窗内，每步长度上限的系数为末 k 个回归尾权之和，误差项为四窗绝对权重和。将不等式同乘正数 2303 后精确比较。",
+    "variables": {
+      "g0": {
+        "type": "rational",
+        "unit": "m/d",
+        "description": "已知部分的增量差"
+      },
+      "goal": {
+        "type": "rational",
+        "unit": "m/d",
+        "description": "要求严格超过的值"
+      },
+      "k": {
+        "type": "integer",
+        "unit": "1",
+        "description": "末窗缺失的末尾位置数"
+      },
+      "step": {
+        "type": "rational",
+        "unit": "m",
+        "description": "每个未知 15 分钟段的位移模上限"
+      },
+      "eps": {
+        "type": "rational",
+        "unit": "m",
+        "description": "每个实测位置的水平误差模上限"
+      }
+    },
+    "domain": "0 <= k <= 2 and step >= 0 and eps >= 0",
+    "expression": "(g0 - goal) * 2303 - eps * 55296 > 0 and (k == 0 or (g0 - goal) * 2303 - eps * 55296 > step * k * 2 * (k + 1) * (143 - k * 2))",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "utc",
+      "kind": "example",
+      "inputs": {
+        "g0": "0.451887",
+        "goal": "0.24",
+        "k": 1,
+        "step": "0.055657",
+        "eps": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "gpst",
+      "kind": "example",
+      "inputs": {
+        "g0": "0.460826",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.055657",
+        "eps": "0.005"
+      },
+      "expected": true
+    },
+    {
+      "name": "utc-more-motion",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.451887",
+        "goal": "0.24",
+        "k": 1,
+        "step": "0.5",
+        "eps": "0"
+      },
+      "expected": true
+    },
+    {
+      "name": "gpst-more-motion",
+      "kind": "negative",
+      "inputs": {
+        "g0": "0.460826",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.5",
+        "eps": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "complete",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.241",
+        "goal": "0.24",
+        "k": 0,
+        "step": "1",
+        "eps": "0"
+      },
+      "expected": true
+    },
+    {
+      "name": "complete-tie",
+      "kind": "boundary",
+      "inputs": {
+        "g0": "0.24",
+        "goal": "0.24",
+        "k": 0,
+        "step": "0",
+        "eps": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "one-step-tie",
+      "kind": "boundary",
+      "inputs": {
+        "g0": "0.2964",
+        "goal": "0.24",
+        "k": 1,
+        "step": "0.2303",
+        "eps": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "one-step-pass",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.296401",
+        "goal": "0.24",
+        "k": 1,
+        "step": "0.2303",
+        "eps": "0"
+      },
+      "expected": true
+    },
+    {
+      "name": "two-step-tie",
+      "kind": "boundary",
+      "inputs": {
+        "g0": "0.4068",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "two-step-pass",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.406801",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0"
+      },
+      "expected": true
+    },
+    {
+      "name": "two-step-fail",
+      "kind": "negative",
+      "inputs": {
+        "g0": "0.406799",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0"
+      },
+      "expected": false
+    },
+    {
+      "name": "error-tie",
+      "kind": "boundary",
+      "inputs": {
+        "g0": "0.295296",
+        "goal": "0.24",
+        "k": 0,
+        "step": "0",
+        "eps": "0.002303"
+      },
+      "expected": false
+    },
+    {
+      "name": "error-pass",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.295297",
+        "goal": "0.24",
+        "k": 0,
+        "step": "0",
+        "eps": "0.002303"
+      },
+      "expected": true
+    },
+    {
+      "name": "error-fail",
+      "kind": "negative",
+      "inputs": {
+        "g0": "0.295295",
+        "goal": "0.24",
+        "k": 0,
+        "step": "0",
+        "eps": "0.002303"
+      },
+      "expected": false
+    },
+    {
+      "name": "joint-tie",
+      "kind": "boundary",
+      "inputs": {
+        "g0": "0.462096",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0.002303"
+      },
+      "expected": false
+    },
+    {
+      "name": "joint-pass",
+      "kind": "positive",
+      "inputs": {
+        "g0": "0.462097",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0.002303"
+      },
+      "expected": true
+    },
+    {
+      "name": "joint-fail",
+      "kind": "negative",
+      "inputs": {
+        "g0": "0.462095",
+        "goal": "0.24",
+        "k": 2,
+        "step": "0.2303",
+        "eps": "0.002303"
+      },
+      "expected": false
+    },
+    {
+      "name": "negative-error",
+      "kind": "invalid",
+      "inputs": {
+        "g0": "0.3",
+        "goal": "0.24",
+        "k": 0,
+        "step": "0",
+        "eps": "-0.1"
+      }
+    },
+    {
+      "name": "negative-step",
+      "kind": "invalid",
+      "inputs": {
+        "g0": "0.3",
+        "goal": "0.24",
+        "k": 2,
+        "step": "-0.05",
+        "eps": "0"
+      }
+    },
+    {
+      "name": "too-many-missing",
+      "kind": "invalid",
+      "inputs": {
+        "g0": "0.3",
+        "goal": "0.24",
+        "k": 3,
+        "step": "0",
+        "eps": "0"
+      }
+    },
+    {
+      "name": "negative-count",
+      "kind": "invalid",
+      "inputs": {
+        "g0": "0.3",
+        "goal": "0.24",
+        "k": -1,
+        "step": "0",
+        "eps": "0"
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "omit-last-steps",
+      "expression": "2303 * (g0 - goal) > 55296 * eps"
+    },
+    {
+      "name": "count-only-one-window",
+      "expression": "(g0 - goal) * 2303 - eps * 13824 > 0 and (k == 0 or (g0 - goal) * 2303 - eps * 13824 > step * k * 2 * (k + 1) * (143 - k * 2))"
+    },
+    {
+      "name": "treat-tie-as-pass",
+      "expression": "(g0 - goal) * 2303 - eps * 55296 >= 0 and (k == 0 or (g0 - goal) * 2303 - eps * 55296 >= step * k * 2 * (k + 1) * (143 - k * 2))"
+    },
+    {
+      "name": "use-single-position-weight",
+      "expression": "2303 * (g0 - goal) > 564 * k * step + 55296 * eps"
+    }
+  ]
+}
