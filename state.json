@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 10,
+  "leaning": 11,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -19162,6 +19162,62 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/rong-pairs.md"
+ },
+ {
+  "id": "20261226-142502-gavinnull-19fa",
+  "problem": "crystals",
+  "title": "Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-142502",
+  "up": "lj-fixed-80",
+  "uses": [
+   "lj-fixed-80"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "LICENSE-LJStability.txt",
+   "LJ80.lean",
+   "LJ80/Audit.lean",
+   "LJ80/BigQ.lean",
+   "LJ80/Bound.lean",
+   "LJ80/Cert.lean",
+   "LJ80/CheckP0.lean",
+   "LJ80/CheckP1.lean",
+   "LJ80/CheckP2.lean",
+   "LJ80/CheckP3.lean",
+   "LJ80/CheckQ0.lean",
+   "LJ80/CheckQ1.lean",
+   "LJ80/CheckQ10.lean",
+   "LJ80/CheckQ11.lean",
+   "LJ80/CheckQ2.lean",
+   "LJ80/CheckQ3.lean",
+   "LJ80/CheckQ4.lean",
+   "LJ80/CheckQ5.lean",
+   "LJ80/CheckQ6.lean",
+   "LJ80/CheckQ7.lean",
+   "LJ80/CheckQ8.lean",
+   "LJ80/CheckQ9.lean",
+   "LJ80/Control.lean",
+   "LJ80/Cuts.lean",
+   "LJ80/Data.lean",
+   "LJ80/Seg.lean",
+   "LJ80/Stability.lean",
+   "build-log.txt",
+   "ctrl-output.txt",
+   "ctrl.py",
+   "gen.py",
+   "lake-manifest.json",
+   "lakefile.toml",
+   "lean-toolchain"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-142502-gavinnull-19fa.md"
  },
  {
   "id": "20261226-142551-gavinnull-a8ee",

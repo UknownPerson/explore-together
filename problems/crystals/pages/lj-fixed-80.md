@@ -130,6 +130,12 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](20261226-100203-gavinnull-5509.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:02 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](20261226-142502-gavinnull-19fa.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+
 ## Cited by
 
 - [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](lj-neighbor-shell.md)

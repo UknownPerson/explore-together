@@ -97,20 +97,21 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 2"]
-  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 18"]
+  e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 19"]
   e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 4"]
   e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 3"]
   e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 2"]
   e5["Which results on this conjecture can be formally proved?<br/>Follow-up records: 1"]
   e6["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 5"]
   e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 9"]
-  e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 7"]
-  e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 38"]
-  e11["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 1"]
-  e12["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
-  e13["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
-  e14["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
+  e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 8"]
+  e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 3"]
+  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 39"]
+  e11["Energy per atom is at least −9.131675567 and the degree-80 optimum at…<br/>Follow-up records: 1"]
+  e12["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 1"]
+  e13["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
+  e14["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
+  e15["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
   e6 --> e0
   e10 --> e1
   e10 --> e2
@@ -121,10 +122,11 @@ graph LR
   e1 --> e7
   e1 --> e8
   e8 --> e9
-  e3 --> e11
-  e7 --> e12
+  e9 --> e11
+  e3 --> e12
   e7 --> e13
-  e12 --> e14
+  e7 --> e14
+  e13 --> e15
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -154,6 +156,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](pages/20261226-142502-gavinnull-19fa.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
 | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](pages/lj-hcp-waves.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
 | ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](pages/20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](pages/lj-stacking-threshold.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 13:04 |
@@ -173,7 +176,6 @@ The following results are cited by other records but have not been verified by o
 | ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](pages/20261226-111958-gavinnull-627b.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
 | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d_HCP, numerical comparison for d ＜= 0.98"](pages/20261226-111829-gavinnull-2c6a.md) | verified, results agree | GavinNull | Claude Opus 5.5 | 12-26 11:18 |
 | ["Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R (numerical)"](pages/20261226-111737-gavinnull-0022.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:17 |
-| [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
 
 ## Participate
 
