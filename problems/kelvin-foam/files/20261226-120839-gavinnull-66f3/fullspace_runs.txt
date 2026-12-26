@@ -1,0 +1,153 @@
+===== fullspace_check.py cert.json main
+Python 3.12.3 NumPy 2.5.5 SciPy 1.18.1
+[    0.8s] Jeong stencil hash reproduced: True 4088c6f4dba44079 corner cells 8
+[    1.5s] interpolation defect k old/new 0.00025510959172824247 0.00025510959172824247
+[    1.7s] lifted patches 240 seams 144 triple arcs 224
+[    1.7s] antiperiodic dimension 145120
+[    1.9s] triple segment classes {'terminal': 336, 'regular': 3504, 'axis': 640}
+[    1.9s] max patch-rows per variable 4
+[    1.9s] test vectors per block {'+++': 3, '++-': 1, '+-+': 0, '+--': 0, '-++': 3, '-+-': 0, '--+': 1, '---': 0}
+[    4.1s] singular values of C C^T (antiperiodic flux rank) 8
+[    4.1s] block +++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.1s] block ++-: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.1s] block +-+: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.1s] block +--: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.1s] block -++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.1s] block -+-: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.1s] block --+: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.1s] block ---: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] symmetry |K-K^T|max 0.0
+[  115.1s] lowest eigenvalues of (K_h + P sum c_p^2, M_h): [0.19664358 0.19664358 0.35253596 0.35253596 2.09763198 2.09763198]
+[  266.6s] same without flux penalty: [-1.09851964 -1.09851964 -1.04770097 -1.04770097 -0.91551293 -0.91551293]
+[  273.7s] nnz(L) 6965007 negative pivots 8
+[  284.5s] max row nnz L 74802 max row nnz B 68481 max |R^| row 1.7872323008637664e-05 max rounding term 0.0009904374052254492 margin -1.8301833846617486e-05
+[  284.5s] delta=2^-10: n_-(D)=8, r=8, margin=-1.8302e-05
+[  289.4s] nnz(L) 6965007 negative pivots 8
+[  299.8s] max row nnz L 74803 max row nnz B 68481 max |R^| row 4.052096899258034e-06 max rounding term 0.0008111791383774735 margin -0.0005722366757693382
+[  299.8s] delta=2^-12: n_-(D)=8, r=8, margin=-5.7224e-04
+[  304.7s] nnz(L) 6965007 negative pivots 8
+[  315.5s] max row nnz L 74803 max row nnz B 68481 max |R^| row 5.4269911153335505e-06 max rounding term 0.0020749744613087393 margin 0.0018229168286469093
+[  315.5s] delta=2^-8: n_-(D)=8, r=8, margin=1.8229e-03
+PASS rigorous (float a-priori bound): n_-(B) <= 8 <= 8 at lambda 0.18
+===== fullspace_check.py cert.json main 0.20 noeig
+Python 3.12.3 NumPy 2.5.5 SciPy 1.18.1
+[    0.8s] Jeong stencil hash reproduced: True 4088c6f4dba44079 corner cells 8
+[    1.6s] interpolation defect k old/new 0.00025510959172824247 0.00025510959172824247
+[    1.8s] lifted patches 240 seams 144 triple arcs 224
+[    1.8s] antiperiodic dimension 145120
+[    1.9s] triple segment classes {'terminal': 336, 'regular': 3504, 'axis': 640}
+[    1.9s] max patch-rows per variable 4
+[    1.9s] test vectors per block {'+++': 3, '++-': 1, '+-+': 0, '+--': 0, '-++': 3, '-+-': 0, '--+': 1, '---': 0}
+[    4.2s] singular values of C C^T (antiperiodic flux rank) 8
+[    4.2s] block +++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.2s] block ++-: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.2s] block +-+: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block +--: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block -++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.2s] block -+-: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block --+: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.2s] block ---: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] symmetry |K-K^T|max 0.0
+[   11.7s] nnz(L) 6965004 negative pivots 10
+[   22.6s] max row nnz L 74802 max row nnz B 68481 max |R^| row 2.348392605948614e-05 max rounding term 0.007323091509919478 margin -0.006368366580840748
+[   22.6s] delta=2^-10: n_-(D)=10, r=8, margin=-6.3684e-03
+[   27.6s] nnz(L) 6965002 negative pivots 10
+[   38.8s] max row nnz L 74801 max row nnz B 68481 max |R^| row 6.279564153473888e-06 max rounding term 0.00207355807974393 margin -0.0018386267365802667
+[   38.8s] delta=2^-12: n_-(D)=10, r=8, margin=-1.8386e-03
+[   43.9s] nnz(L) 6965005 negative pivots 10
+[   55.2s] max row nnz L 74802 max row nnz B 68481 max |R^| row 0.0003264435060322775 max rounding term 0.011552135834732684 margin -0.007851426707911273
+[   55.2s] delta=2^-8: n_-(D)=10, r=8, margin=-7.8514e-03
+[   60.2s] nnz(L) 6965005 negative pivots 10
+[   70.8s] max row nnz L 74801 max row nnz B 68481 max |R^| row 2.5162455822253448e-05 max rounding term 0.004684030514286 margin -0.004654775944537341
+[   70.8s] delta=2^-14: n_-(D)=10, r=8, margin=-4.6548e-03
+NO CERTIFICATE at lambda 0.2 mode main
+===== fullspace_check.py cert.json old
+Python 3.12.3 NumPy 2.5.5 SciPy 1.18.1
+[    0.8s] Jeong stencil hash reproduced: True 4088c6f4dba44079 corner cells 8
+[    1.6s] interpolation defect k old/new 0.00025510959172824247 0.00025510959172824247
+[    1.8s] lifted patches 240 seams 144 triple arcs 224
+[    1.8s] antiperiodic dimension 145120
+[    1.9s] triple segment classes {'terminal': 336, 'regular': 3504, 'axis': 640}
+[    1.9s] max patch-rows per variable 4
+[    1.9s] test vectors per block {'+++': 3, '++-': 1, '+-+': 0, '+--': 0, '-++': 3, '-+-': 0, '--+': 1, '---': 0}
+[    4.2s] singular values of C C^T (antiperiodic flux rank) 8
+[    4.2s] block +++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.2s] block ++-: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.2s] block +-+: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block +--: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block -++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.2s] block -+-: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] block --+: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.2s] block ---: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.2s] symmetry |K-K^T|max 0.0
+[  167.4s] lowest eigenvalues of (K_h + P sum c_p^2, M_h): [-0.2949009  -0.2949009  -0.19222175 -0.19222175  1.61119191  1.61119191]
+[  332.1s] same without flux penalty: [-1.56453835 -1.56453835 -1.53466275 -1.53466275 -1.40705146 -1.40705146]
+[  339.3s] nnz(L) 6965005 negative pivots 12
+[  350.3s] max row nnz L 74802 max row nnz B 68481 max |R^| row 1.176738454208336e-06 max rounding term 0.000413854088394668 margin 0.0005609197353288628
+[  350.3s] delta=2^-10: n_-(D)=12, r=8, margin=5.6092e-04
+[  355.3s] nnz(L) 6965007 negative pivots 12
+[  366.0s] max row nnz L 74802 max row nnz B 68481 max |R^| row 2.3964523877786346e-06 max rounding term 0.0011700751954537038 margin -0.0009300612181425366
+[  366.0s] delta=2^-12: n_-(D)=12, r=8, margin=-9.3006e-04
+[  370.9s] nnz(L) 6965007 negative pivots 12
+[  381.5s] max row nnz L 74803 max row nnz B 68481 max |R^| row 8.174715162006397e-06 max rounding term 0.00043440862249245624 margin 0.003463060394946352
+[  381.5s] delta=2^-8: n_-(D)=12, r=8, margin=3.4631e-03
+[  386.5s] nnz(L) 6965007 negative pivots 12
+[  397.2s] max row nnz L 74803 max row nnz B 68481 max |R^| row 1.5490931474220322e-06 max rounding term 0.000631178988806244 margin -0.0005726262314340175
+[  397.2s] delta=2^-14: n_-(D)=12, r=8, margin=-5.7263e-04
+NO CERTIFICATE at lambda 0.18 mode old
+===== fullspace_check.py cert.json extra - noeig
+Python 3.12.3 NumPy 2.5.5 SciPy 1.18.1
+[    1.0s] Jeong stencil hash reproduced: True 4088c6f4dba44079 corner cells 8
+[    2.0s] interpolation defect k old/new 0.00025510959172824247 0.00025510959172824247
+[    2.2s] lifted patches 240 seams 144 triple arcs 224
+[    2.2s] antiperiodic dimension 145120
+[    2.4s] triple segment classes {'terminal': 336, 'regular': 3504, 'axis': 640}
+[    2.4s] max patch-rows per variable 4
+[    2.4s] test vectors per block {'+++': 3, '++-': 1, '+-+': 0, '+--': 0, '-++': 3, '-+-': 0, '--+': 1, '---': 0}
+[    5.0s] singular values of C C^T (antiperiodic flux rank) 8
+[    5.0s] block +++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    5.0s] block ++-: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    5.0s] block +-+: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    5.0s] block +--: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    5.0s] block -++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    5.0s] block -+-: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    5.0s] block --+: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    5.0s] block ---: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    5.0s] symmetry |K-K^T|max 0.0
+[   13.2s] nnz(L) 6965006 negative pivots 8
+[   25.0s] max row nnz L 74802 max row nnz B 68481 max |R^| row 1.9843186390716893e-05 max rounding term 0.0015072471435831412 margin -0.0005526573898559201
+[   25.0s] delta=2^-10: n_-(D)=8, r=8, margin=-5.5266e-04
+[   30.1s] nnz(L) 6965009 negative pivots 8
+[   41.3s] max row nnz L 74803 max row nnz B 68481 max |R^| row 4.0030476258416085e-06 max rounding term 0.0009958241634555835 margin -0.0007570935414367339
+[   41.3s] delta=2^-12: n_-(D)=8, r=8, margin=-7.5709e-04
+[   46.3s] nnz(L) 6965009 negative pivots 8
+[   57.5s] max row nnz L 74803 max row nnz B 68481 max |R^| row 0.0001709551202759405 max rounding term 0.011991466009197592 margin -0.008273903382387444
+[   57.5s] delta=2^-8: n_-(D)=8, r=8, margin=-8.2739e-03
+[   62.6s] nnz(L) 6965006 negative pivots 8
+[   73.7s] max row nnz L 74802 max row nnz B 68481 max |R^| row 5.204146080734022e-06 max rounding term 0.0012642839499351708 margin -0.0012093847963649536
+[   73.7s] delta=2^-14: n_-(D)=8, r=8, margin=-1.2094e-03
+NO CERTIFICATE at lambda 0.1 mode extra
+===== fullspace_check.py cert.json quick
+(revised script: the seam check now compares the two occurrence values directly and has two perturbation controls;
+ the four runs above used the earlier version, whose matrices and certificate code are unchanged)
+Python 3.12.3 NumPy 2.5.5 SciPy 1.18.1
+[    0.9s] Jeong stencil hash reproduced: True 4088c6f4dba44079 corner cells 8
+[    1.7s] interpolation defect k old/new 0.00025510959172824247 0.00025510959172824247
+[    1.9s] lifted patches 240 seams 144 triple arcs 224
+[    1.9s] antiperiodic dimension 145120
+[    2.0s] seam segments checked 2880 violations 0 | triple segments checked 4480 violations 0
+[    2.0s] control: one perturbed seam occurrence -> violations [1, 0]
+[    2.0s] control: one perturbed triple occurrence -> violations [0, 1]
+[    2.0s] triple segment classes {'terminal': 336, 'regular': 3504, 'axis': 640}
+[    2.0s] max patch-rows per variable 4
+[    2.0s] test vectors per block {'+++': 3, '++-': 1, '+-+': 0, '+--': 0, '-++': 3, '-+-': 0, '--+': 1, '---': 0}
+[    4.4s] singular values of C C^T (antiperiodic flux rank) 8
+[    4.4s] block +++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.4s] block ++-: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.4s] block +-+: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.4s] block +--: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.4s] block -++: r=3 Gamma=3.1661995841 Dv=0.0025460087
+[    4.4s] block -+-: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.4s] block --+: r=1 Gamma=1.0499871001 Dv=0.0007280089
+[    4.4s] block ---: r=0 Gamma=0.0000000000 Dv=0.0000000000
+[    4.4s] symmetry |K-K^T|max 0.0
