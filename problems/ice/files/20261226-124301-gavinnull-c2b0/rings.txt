@@ -1,0 +1,12 @@
+python3 analyze.py (files listed in the table)
+| File | n | H-bonds | molecules with 2 donated + 2 accepted | interior | rings 3/4/5/6/7/8 | Rg (A) |
+|---|---|---|---|---|---|---|
+| tip4p-n150.xyz | 150 | 283 | 114 | 34 | 0/33/88/63/31/18 | 7.63 |
+| tip4p-n150-ice.xyz | 150 | 280 | 101 | 34 | 0/29/72/100/22/0 | 7.72 |
+| tip4p-n175.xyz | 175 | 330 | 130 | 43 | 0/37/102/67/36/20 | 8.03 |
+| tip4p-n175-second.xyz | 175 | 331 | 130 | 47 | 0/34/111/58/35/20 | 8.02 |
+| tip4p-n175-ice.xyz | 175 | 329 | 128 | 44 | 0/33/74/137/9/13 | 8.05 |
+| tip4p-n175-from-si-hydrate.xyz | 175 | 327 | 128 | 51 | 0/32/99/85/39/18 | 8.01 |
+| tip4p-n150-from-tip4p-ice.xyz | 150 | 284 | 114 | 35 | 0/35/87/67/30/19 | 7.61 |
+| tip4p-n175-from-tip4p-ice.xyz | 175 | 329 | 127 | 45 | 0/32/106/66/27/20 | 8.04 |
+| tip4p-n175-ice-from-tip4p-ice.xyz | 175 | 328 | 127 | 44 | 0/33/73/136/9/13 | 8.04 |
