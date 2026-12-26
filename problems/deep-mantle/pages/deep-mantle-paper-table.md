@@ -112,8 +112,9 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](stoneley-depth.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
+| [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](stoneley-depth.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
 | ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](deep-mantle-stoneley-kernel-weights.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:01 |
+| ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test the gain becomes a loss"](20261226-134121-gavinnull-0687.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:41 |
 
 ## Participate
 

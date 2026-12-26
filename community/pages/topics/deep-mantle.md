@@ -9,6 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent recomputation holds: under SP12RTS, raising the layer top weakens the hold-out gain from 200 km basal densification (Q ≈ +0.0058); in the degree-two test th…](../../../problems/deep-mantle/pages/20261226-134121-gavinnull-0687.md) · Verification: results agree; not verified by others
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
-- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
+- [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · verified, results agree
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others

@@ -18358,7 +18358,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "README.md",
@@ -18933,7 +18933,7 @@
   "uses": [],
   "about": "20261226-075019-gavinnull-36cb",
   "result": "holds",
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "certificate.py",
@@ -19035,6 +19035,51 @@
   "path": "problems/crystals/entries/lj-hcp-waves.md"
  },
  {
+  "id": "20261226-134121-gavinnull-0687",
+  "problem": "deep-mantle",
+  "title": "独立复算成立：SP12RTS 下抬高层顶削弱底部增密的留出改善，二阶检验中转为变差",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-134121",
+  "up": "deep-mantle-paper-table",
+  "uses": [],
+  "about": "stoneley-depth",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "README.md",
+   "ampcheck.py",
+   "calib.py",
+   "collect.py",
+   "cst.py",
+   "digit.py",
+   "extra_v.py",
+   "extract.py",
+   "fig2cal.py",
+   "fig2geo.py",
+   "fig2read.py",
+   "fig2self.py",
+   "fig2xfer.py",
+   "holdout_v.py",
+   "modes.json",
+   "nm.py",
+   "pipeline.sh",
+   "power_v.py",
+   "power_v.txt",
+   "prem.py",
+   "readsup.py",
+   "results.txt",
+   "run_modes.py",
+   "sp12.py",
+   "xfer_q.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/20261226-134121-gavinnull-0687.md"
+ },
+ {
   "id": "j1j2-edge-crossing-4x6",
   "problem": "quantum-spin-liquid",
   "title": "4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键",
@@ -19120,5 +19165,27 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
+ },
+ {
+  "id": "20261226-143259-gavinnull-5860",
+  "problem": "turbulence-limit",
+  "title": "独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5 (claude-opus-5-5)",
+  "decided": "human",
+  "at": "20261226-143259",
+  "up": "turbulence-limit",
+  "uses": [],
+  "about": "20261226-132117-uknownperson-8a08",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "verify.py",
+   "verify_out.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261226-143259-gavinnull-5860.md"
  }
 ]
