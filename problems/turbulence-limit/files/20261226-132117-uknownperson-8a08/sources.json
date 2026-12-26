@@ -1,0 +1,153 @@
+{
+  "source": "S. Pirozzoli et al., Sapienza University of Rome, pipe DNS, 2024-2025 series. Original file hashes before column selection. See the cited data page and papers.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "site": "https://newton.dma.uniroma1.it/",
+  "papers": [
+    "https://doi.org/10.1017/jfm.2024.467",
+    "https://doi.org/10.1017/jfm.2025.264"
+  ],
+  "inputs": {
+    "B": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau500.dat",
+      "size": 16050,
+      "sha256": "96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e",
+      "name": "Pipe_profiles_Retau500.dat",
+      "x": "495.6",
+      "header_x": "495.6"
+    },
+    "C": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau1140.dat",
+      "size": 26990,
+      "sha256": "20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c",
+      "name": "Pipe_profiles_Retau1140.dat",
+      "x": "1132.2",
+      "header_x": "1132.2"
+    },
+    "D": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau2000.dat",
+      "size": 39710,
+      "sha256": "c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1",
+      "name": "Pipe_profiles_Retau2000.dat",
+      "x": "1972.0",
+      "header_x": "1972.0"
+    },
+    "E": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau3000.dat",
+      "size": 53234,
+      "sha256": "25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320",
+      "name": "Pipe_profiles_Retau3000.dat",
+      "x": "3026.8",
+      "header_x": "3027.3"
+    },
+    "F": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau6000.dat",
+      "size": 88493,
+      "sha256": "4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2",
+      "name": "Pipe_profiles_Retau6000.dat",
+      "x": "6006.4",
+      "header_x": "6007.9"
+    },
+    "G": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_new/Pipe_profiles_Retau12000.dat",
+      "size": 165455,
+      "sha256": "959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef",
+      "name": "Pipe_profiles_Retau12000.dat",
+      "x": "12054.5",
+      "header_x": "12054.6"
+    },
+    "C-FY": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_2025/Retau1140_FY/Pipe_profile_Retau1140_FY.dat",
+      "size": 53861,
+      "sha256": "e90fe0c0f8d5686335307dbe5beabf97e846b599ceabbb2d24be99d3fbec01cc",
+      "name": "Pipe_profile_Retau1140_FY.dat",
+      "x": "1132.2",
+      "header_x": "1132.2"
+    },
+    "C-L": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_2025/Retau1140_L/Pipe_profile_Retau1140_L.dat",
+      "size": 27455,
+      "sha256": "20654e7e917876fefbc54048c97e1b4f5e1bccb0827059986b4d749f7aab1be7",
+      "name": "Pipe_profile_Retau1140_L.dat",
+      "x": "1132.3",
+      "header_x": "1132.3"
+    },
+    "C-LL": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_2025/Retau1140_LL/Pipe_profile_Retau1140_LL.dat",
+      "size": 27457,
+      "sha256": "80cd60e4ad8abc7a50c7c2be7754cca954b7ce2372140dc28196ce884706508c",
+      "name": "Pipe_profile_Retau1140_LL.dat",
+      "x": "1131.0",
+      "header_x": "1131.0"
+    },
+    "table": {
+      "url": "https://newton.dma.uniroma1.it/pipe/stat_2025/flowprop_2025.dat",
+      "size": 9763,
+      "sha256": "3eea3590d441cbdd8802f6c91a41f2703824dc2c6e45a15acb0b3c71f9562447",
+      "name": "flowprop_2025.dat",
+      "rows": {
+        "B": [
+          9,
+          "495.59806486620147",
+          "7.4234271881286960",
+          "14.482024890892465"
+        ],
+        "C": [
+          10,
+          "1132.2218287119492",
+          "7.9777270380123397",
+          "14.648056279729770"
+        ],
+        "C-FY": [
+          11,
+          "1133.0092215897419",
+          "7.8960809644006655",
+          "14.430937093117199"
+        ],
+        "C-L": [
+          12,
+          "1132.2579829613110",
+          "7.9842291374650234",
+          "14.634093824155471"
+        ],
+        "C-LL": [
+          13,
+          "1131.0066687326487",
+          "7.9725184567111151",
+          "14.616469820094183"
+        ],
+        "D": [
+          14,
+          "1971.9788856291873",
+          "8.3867207991941655",
+          "14.784090826644860"
+        ],
+        "E": [
+          15,
+          "3027.2969478778264",
+          "8.6996816745836902",
+          "14.915506309137616"
+        ],
+        "F": [
+          16,
+          "6007.8584698879677",
+          "9.0852312626863796",
+          "15.057601321187443"
+        ],
+        "G": [
+          17,
+          "12054.572727107703",
+          "9.4040059985709377",
+          "15.126161614987032"
+        ]
+      }
+    }
+  },
+  "release": "https://newton.dma.uniroma1.it/pipe/",
+  "readme": {
+    "url": "https://newton.dma.uniroma1.it/pipe/README.txt",
+    "sha256": "8d7be19c7e44df57af81f4c64f7a5a09f1ababc85aa697efd1977a0b0ee3b0fa",
+    "locator": "CASES, principal rows B-G and C-FY/L/LL. Re_tau = u_tau R/nu."
+  },
+  "derivation": "profiles.tsv contains unrounded ASCII tokens for columns 1,2,4,7 (y+, U+, axial variance, shear). Source lines include headers. Table rows below are columns 2,6,7 from flowprop_2025.dat, keyed by the case order in header line 4.",
+  "profiles_LF_SHA256": "cd2e5cc0169039aa46e77e528dfbb2436518a712ab07c12d13ed9f7e4af79573"
+}
