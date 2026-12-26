@@ -1,0 +1,10 @@
+### python search.py 0.561807233054252 6 1
+a=0.96 running min ratio*1e3 = 3.769254e-12 at (0.96, (1,), [0.561807])
+a=0.975 running min ratio*1e3 = 3.769254e-12 at (0.96, (1,), [0.561807])
+a=0.99 running min ratio*1e3 = 3.769254e-12 at (0.96, (1,), [0.561807])
+FINAL min delta/sum T(defects) = 3.769253813186132e-15 (0.96, (1,), [0.561807])
+### python search.py 0.5618 4 2   (negative control: heights allowed below the threshold)
+a=0.96 running min ratio*1e3 = -5.216014e-02 at (0.96, (1, 1, 1, 1), [0.5618, 0.5618, 0.5618, 0.5618])
+a=0.975 running min ratio*1e3 = -5.216014e-02 at (0.96, (1, 1, 1, 1), [0.5618, 0.5618, 0.5618, 0.5618])
+a=0.99 running min ratio*1e3 = -5.216014e-02 at (0.96, (1, 1, 1, 1), [0.5618, 0.5618, 0.5618, 0.5618])
+FINAL min delta/sum T(defects) = -5.216014480237599e-05 (0.96, (1, 1, 1, 1), [0.5618, 0.5618, 0.5618, 0.5618])
