@@ -1,0 +1,33 @@
+== P1 witness: nine-point configuration, theorem window
+cos table: max width 8.68e-10
+graph 0 edges 13 WITNESS-RETAINED boxes=179 stn_nodes=17619
+summary graphs=1 excluded=0 open=1
+(exit 0)
+== P2 witness: A10, widened window [cos63,cos57] U [-1,-0.1045]
+cos table: max width 8.68e-10
+graph 0 edges 21 WITNESS-RETAINED boxes=201 stn_nodes=11434
+summary graphs=1 excluded=0 open=1
+(exit 0)
+== N1 witness, near upper end B=0.52 (nine-point example violates it): expected WITNESS LOST
+cos table: max width 8.68e-10
+WITNESS LOST: z
+(exit 3)
+== N2 witness A10 under the theorem window: expected WITNESS LOST
+cos table: max width 8.68e-10
+WITNESS LOST: z
+(exit 3)
+== N3 graph 214 (A10/B10 graph) under widened window [cos63,cos57] U [-1,cos96]: expected OPEN
+cos table: max width 8.68e-10
+graph 0 edges 21 OPEN boxes=200001 stn_nodes=9525621
+summary graphs=1 excluded=0 open=1
+(exit 0)
+== N4 graph 211 (C10/E10 graph) with far end C=-0.0906 (E10 window, cos 95.2 deg): expected OPEN
+cos table: max width 8.68e-10
+graph 0 edges 19 OPEN boxes=200001 stn_nodes=9467515
+summary graphs=1 excluded=0 open=1
+(exit 0)
+== E1 graph 211 under the theorem window
+cos table: max width 8.68e-10
+graph 0 edges 19 EXCLUDED boxes=71393 stn_nodes=3215871
+summary graphs=1 excluded=1 open=0
+(exit 0)

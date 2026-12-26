@@ -1,0 +1,7 @@
+graph 348 best min-slack (dot units) over 300 starts: -0.01386
+graph 361 best min-slack (dot units) over 300 starts: -0.00122
+graph 364 best min-slack (dot units) over 300 starts: -0.00706
+graph 0 best min-slack (dot units) over 300 starts: -0.22534
+graph 100 best min-slack (dot units) over 300 starts: -0.14954
+graph 200 best min-slack (dot units) over 300 starts: -0.09519
+graph 300 best min-slack (dot units) over 300 starts: -0.15889
