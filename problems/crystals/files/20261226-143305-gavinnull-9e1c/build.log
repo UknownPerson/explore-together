@@ -1,0 +1,145 @@
+== lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+== lake build LJCeiling (clean)
+Sat 26 Dec 14:32:52 UTC 2026
+✔ [1/24] Built LJCeiling.Data (708ms)
+✔ [3/25] Built LJCeiling.Comp (730ms)
+✔ [4/25] Built LJCeiling.Chunk_240_256 (27s)
+✔ [5/25] Built LJCeiling.Chunk_224_240 (25s)
+✔ [6/25] Built LJCeiling.Chunk_208_224 (19s)
+✔ [7/25] Built LJCeiling.Chunk_192_208 (52s)
+✔ [8/25] Built LJCeiling.Chunk_176_192 (35s)
+✔ [9/25] Built LJCeiling.Chunk_160_176 (30s)
+✔ [10/25] Built LJCeiling.Chunk_144_160 (27s)
+✔ [11/25] Built LJCeiling.Chunk_128_144 (21s)
+✔ [12/25] Built LJCeiling.Chunk_112_128 (21s)
+✔ [13/25] Built LJCeiling.Chunk_096_112 (18s)
+✔ [14/25] Built LJCeiling.Chunk_080_096 (26s)
+✔ [15/25] Built LJCeiling.Chunk_064_080 (25s)
+✔ [16/25] Built LJCeiling.Chunk_048_064 (40s)
+✔ [17/25] Built LJCeiling.Chunk_032_048 (48s)
+✔ [18/25] Built LJCeiling.Chunk_016_032 (61s)
+✔ [19/25] Built LJCeiling.Chunk_012_016 (16s)
+✔ [20/25] Built LJCeiling.Chunk_008_012 (38s)
+✔ [21/25] Built LJCeiling.Chunk_004_008 (76s)
+✔ [22/25] Built LJCeiling.Chunk_000_004 (83s)
+✔ [24/27] Built LJCeiling.Chunks (336ms)
+⚠ [9069/9076] Built LJCeiling.Defs (5.5s)
+warning: LJCeiling/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9076] Built LJCeiling.BallSound (10s)
+warning: LJCeiling/BallSound.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9071/9076] Replayed LJStability.Radial
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Constructions.HaarToSphere` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Function.JacobianOneDim` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.MeasureTheory.Integral.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Analysis.InnerProductSpace.Projection.Reflection` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Radial.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9072/9076] Built LJCeiling.Interp (9.8s)
+⚠ [9074/9091] Built LJCeiling.Sound (11s)
+warning: LJCeiling/Sound.lean:172:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LJCeiling/Sound.lean:183:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [9075/9091] Built LJCeiling.Checks (6.5s)
+⚠ [9076/9091] Replayed LJStability.Poly
+warning: LJStability/Poly.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Poly.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [9077/9091] Built LJCeiling.Control (13s)
+⚠ [9078/9091] Built LJCeiling.Main1 (6.4s)
+warning: LJCeiling/Main1.lean:103:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: LJCeiling/Main1.lean:117:0: 'LJC.Fhat_ge_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9080/9091] Replayed LJStability.Cert
+info: LJStability/Cert.lean:43:0: 'LJ.Q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9081/9091] Replayed LJStability.Moments
+warning: LJStability/Moments.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LJStability/Moments.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [9082/9091] Replayed LJStability.Stability
+info: LJStability/Stability.lean:234:0: 'LJ.lennardJones_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9083/9091] Built LJCeiling.Scale (6.1s)
+warning: LJCeiling/Scale.lean:19:36: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9084/9091] Built LJCeiling.AnalyticA (8.6s)
+✔ [9085/9091] Built LJCeiling.Energy (5.0s)
+⚠ [9086/9091] Built LJCeiling.AnalyticB (7.1s)
+warning: LJCeiling/AnalyticB.lean:55:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:84:30: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, indicator, h, hiff.2 h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:86:30: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, indicator, h, h']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: LJCeiling/AnalyticB.lean:89:10: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:113:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:131:6: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: LJCeiling/AnalyticB.lean:138:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator, hφ, not_lt]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [9087/9091] Built LJCeiling.AnalyticC (9.4s)
+warning: LJCeiling/AnalyticC.lean:48:34: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LJCeiling/AnalyticC.lean:116:31: This simp argument is unused:
+  mem_ball_zero_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [indicator]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [9088/9091] Built LJCeiling.Analytic (7.8s)
+info: LJCeiling/Analytic.lean:108:0: 'LJC.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9089/9091] Built LJCeiling.Main (6.6s)
+info: LJCeiling/Main.lean:82:0: 'LJC.Fhat_ge_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCeiling/Main.lean:83:0: 'LJC.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCeiling/Main.lean:84:0: 'LJC.two_point_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9090/9091] Built LJCeiling (5.4s)
+Build completed successfully (9091 jobs).
+real 827.64
+user 749.13
+sys 108.58
+EXIT 0
+Sat 26 Dec 14:46:39 UTC 2026
