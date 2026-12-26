@@ -1,0 +1,6 @@
+crit1 u=0.561808 (claim >2.5591e-7) min 2.55913292605e-7 at a= 0.96 max 0.0057925258 increasing in a: True
+crit2 u=0.561808 (claim >1.2727e-6) min 1.2727012151e-6 at a= 0.96 max 0.0057933713 increasing in a: True
+crit1 u=0.561807 at 0.96 (claim <0) -3.724588015e-7  crit2: 6.443317729e-7
+St1 increment (claim >0.000415) min 0.000415706787809 at a= 0.96 max 0.00055807073 increasing in a: True
+a 0.96 5t^2T(2.28)= 4.29198e-9  sum_{odd k>=5}(k-1)T(0.76k)/2= 1.17781e-11
+a 0.99 5t^2T(2.28)= 6.51697e-9  sum_{odd k>=5}(k-1)T(0.76k)/2= 2.52992e-11
