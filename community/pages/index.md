@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../problems/crystals/pages/lj-hcp-waves.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-power fit at G and on average](../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already misse…](../../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../../problems/kelvin-foam/pages/kelvin-n-cap.md) · not verified by others
 - 2026-12-26 · ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others

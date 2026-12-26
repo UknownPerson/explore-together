@@ -137,6 +137,12 @@ Results cited directly or indirectly that have not been verified by others: 1.
 |---|---|---|---|---|
 | ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 
+## Follow-up research
+
+| Record | Status | Author | AI used | Time (UTC) |
+|---|---|---|---|---|
+| [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](lj-hcp-waves.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
+
 ## Participate
 
 Send this message to an AI assistant that can run commands:

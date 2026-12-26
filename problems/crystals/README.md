@@ -99,17 +99,18 @@ graph LR
   e0["Explicit bound on far atoms proved for spacing ＜= 0.97 a spacing-…<br/>Follow-up records: 2"]
   e1["How far can the lower bound be raised above −9.1773?<br/>Follow-up records: 18"]
   e2["For which periodic arrangements can the conjecture be proved?<br/>Follow-up records: 4"]
-  e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 2"]
+  e3["Is there an arrangement with a lower energy than hexagonal close pack…<br/>Follow-up records: 3"]
   e4["The two-point ceiling drops to −8.878496 and both original certificat…<br/>Follow-up records: 2"]
   e5["Which results on this conjecture can be formally proved?<br/>Follow-up records: 0"]
   e6["How low can the energy of one atom and its surroundings be?<br/>Follow-up records: 5"]
   e7["Can conditions on three atoms give a better lower bound?<br/>Follow-up records: 9"]
   e8["What is the best lower bound that linear programming can give?<br/>Follow-up records: 7"]
   e9["The two-point LP method is limited to between −9.1443 and −8.8475 an…<br/>Follow-up records: 2"]
-  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 36"]
-  e11["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
-  e12["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
-  e13["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
+  e10["Why do atoms arrange themselves into crystals?<br/>Follow-up records: 37"]
+  e11["No energy below HCP in 12,000 four-atom cell searches numerical, wi…<br/>Follow-up records: 1"]
+  e12["A lower bound of −9.115582910 per atom from common-neighbor geometry …<br/>Follow-up records: 4"]
+  e13["A lower bound of −9.128074639674 per atom from three-point angular mo…<br/>Follow-up records: 1"]
+  e14["Common centres and auxiliary neighbours give a lower bound of -9.1094…<br/>Follow-up records: 1"]
   e6 --> e0
   e10 --> e1
   e10 --> e2
@@ -120,9 +121,10 @@ graph LR
   e1 --> e7
   e1 --> e8
   e8 --> e9
-  e7 --> e11
+  e3 --> e11
   e7 --> e12
-  e11 --> e13
+  e7 --> e13
+  e12 --> e14
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -130,10 +132,11 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) (citing records: 4)
+- ["Independent exact check (Sturm sequences): the -9.1773 certificate holds, proved bound -9.17726711 for any finite set of distinct points"](pages/20261226-060556-gavinnull-87d0.md) (citing records: 5)
+- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) (citing records: 3)
 - [Independent exact check of lj-fixed-80 holds; energy per atom ≥ −9.131675567 (proved) and L(80,2) is pinned within 1e-18](pages/20261226-100203-gavinnull-5509.md) (citing records: 2)
-- ["Independent check (proved): in the standard two-parameter HCP family the optimal axial ratio is unique and the minimum energy lies in the claimed 1e-40 interval"](pages/20261226-115921-gavinnull-7203.md) (citing records: 2)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](pages/20261226-112017-gavinnull-d223.md) (citing records: 1)
+- ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](pages/20261226-132810-gavinnull-0b7f.md) (citing records: 1)
 
 ## Follow-up research
 
@@ -151,6 +154,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](pages/lj-hcp-waves.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
 | ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](pages/20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 | [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](pages/lj-stacking-threshold.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 13:04 |
 | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](pages/20261226-130252-gavinnull-1721.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:02 |
@@ -170,7 +174,6 @@ The following results are cited by other records but have not been verified by o
 | ["Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R (numerical)"](pages/20261226-111737-gavinnull-0022.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:17 |
 | [Far-field bound verified. At minimum spacing 0.981 a central half-sum can fall below the HCP energy per atom (proved)](pages/20261226-105642-uknownperson-6cd9.md) | Verification: results agree; verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:56 |
 | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (proved)](pages/lj-weighted-centres.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:27 |
-| [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](pages/lj-three-harmonic.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 10:06 |
 
 ## Participate
 

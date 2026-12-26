@@ -63,8 +63,8 @@
 
 ## 最近更新
 
+- [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../../problems/crystals/pages/lj-hcp-waves.zh.md) · 未经他人验证
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md) · 验证：结果一致；未经他人验证
 - [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../../../problems/crystals/pages/lj-stacking-threshold.zh.md) · 未经他人验证
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md) · 验证：结果一致；未经他人验证
 - [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../../../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) · 验证：结果一致；未经他人验证
-- [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) · 验证：结果一致；未经他人验证

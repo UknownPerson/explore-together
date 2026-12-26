@@ -135,6 +135,12 @@ python3 problems/crystals/tools/crystal.py upper "$d/hcp.json" --radius 40
 |---|---|---|---|---|
 | [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](20261226-132810-gavinnull-0b7f.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](lj-hcp-waves.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:37 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

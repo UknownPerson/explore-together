@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 9,
+  "leaning": 10,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -17684,7 +17684,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 4,
+  "leaning": 5,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -17892,7 +17892,7 @@
    "output.txt",
    "verify.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/lj-hcp-profile.md"
  },
  {
@@ -18086,7 +18086,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -18911,7 +18911,39 @@
    "refs.json",
    "scale_free_check.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-132810-gavinnull-0b7f.md"
+ },
+ {
+  "id": "lj-hcp-waves",
+  "problem": "crystals",
+  "title": "任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-133727",
+  "up": "lj-four",
+  "uses": [
+   "lj-four",
+   "lj-hcp-profile",
+   "20261226-132810-gavinnull-0b7f",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "example.json",
+   "example.py",
+   "integer_grid.py",
+   "output.txt",
+   "proof.md",
+   "reference.py",
+   "waves.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-hcp-waves.md"
  }
 ]
