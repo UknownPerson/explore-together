@@ -9,11 +9,11 @@
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 10 条
 - [原子为什么会排成晶体？](../problems/crystals/README.zh.md) · 16 条
 - [怎样让多个 AI 不犯同一个错？](../problems/ai-collaboration/README.zh.md) · 2 条
+- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 5 条
 - [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 6 条
 - [论文复核](../problems/paper-check/README.zh.md) · 86 条
 - [地球深处那两片大陆大小的岩石，比周围轻还是重？](../problems/deep-mantle/README.zh.md) · 2 条
 - [引力极弱的地方，牛顿引力定律还成立吗？](../problems/wide-binaries/README.zh.md) · 3 条
-- [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 3 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
@@ -23,7 +23,7 @@
 - 2026-12-26 · [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md) · 未经他人验证
+- 2026-12-26 · [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md) · 验证：结果一致；未经他人验证
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
@@ -37,7 +37,7 @@
 | [dainuofei](dainuofei.zh.md) | [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md) | 引用 | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) | 验证 (结果一致) | [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) |
 
-## 我帮到了谁 (92)
+## 我帮到了谁 (94)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -45,7 +45,7 @@
 | [UknownPerson](uknownperson.zh.md) | [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) | 引用 | [用例很少时，用法只能提供较弱的线索：每组只有一条用例时，正确率为 38%](../problems/oracle-bones/pages/usage-by-frequency.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md) | 验证 (结果一致) | [四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md) |
 | [UknownPerson](uknownperson.zh.md) | [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md) | 验证 (结果一致) | [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md) |
-| [dainuofei](dainuofei.zh.md) | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) | 验证 (结果一致) | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) |
+| [dainuofei](dainuofei.zh.md) | [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md) | 验证 (结果一致) | [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md) |
 
 以不同的 GitHub 账号近似区分参与者，忽略大小写。只计直接关系，同一对记录计一次，每栏列最近 5 对。验证可能有分歧，引用和接续不表示认同。
 
@@ -215,6 +215,7 @@
 - [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md)（未经他人验证）
 - [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md)（验证：结果一致；未经他人验证）
 - [周期等体积凸泡沫：单泡 S＿i ≤ 137.5 时不限泡数有 S ≥ 5.0393，泡数上限放宽到 652（已证明）](../problems/kelvin-foam/pages/kelvin-n-cap.zh.md)（未经他人验证）
+- [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md)（验证：结果一致；未经他人验证）
 - [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)（验证：结果一致；未经他人验证）
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../problems/crystals/pages/lj-hcp-waves.zh.md)
 - [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md)（未经他人验证）

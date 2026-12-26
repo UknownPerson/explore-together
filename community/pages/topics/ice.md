@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of the ice/no-ice gap of the 50 fixed frames never changes, and the critical charge…](../../../problems/ice/pages/20261226-131407-gavinnull-1930.md) · Verification: results agree; not verified by others
 - ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the …](../../../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) · not verified by others
-- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../../problems/ice/pages/ice-charge-window.md) · not verified by others
+- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../../problems/ice/pages/ice-charge-window.md) · verified, results agree
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
-- ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../../../problems/ice/pages/ice-baseline-tip4p-check.md) · Verification: results agree; not verified by others

@@ -21,8 +21,8 @@
 
 ## 最近更新
 
+- [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](../../../problems/ice/pages/20261226-131407-gavinnull-1930.zh.md) · 验证：结果一致；未经他人验证
 - [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../../../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) · 未经他人验证
-- [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../../../problems/ice/pages/ice-charge-window.zh.md) · 未经他人验证
+- [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../../../problems/ice/pages/ice-charge-window.zh.md) · 已验证，结果一致
 - [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../../../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) · 未经他人验证
 - [已发表的水团簇最低结构：TIP4P 类系统搜索到 55 个分子，更大的只有个别尺寸且未找到文献公开坐标](../../../problems/ice/pages/20261226-082525-gavinnull-4894.zh.md) · 未经他人验证
-- [TIP4P 类能量和冰核可重现；换模型松弛使 150 分子差值增大 11–13 kJ/mol](../../../problems/ice/pages/ice-baseline-tip4p-check.zh.md) · 验证：结果一致；未经他人验证

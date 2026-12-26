@@ -25,15 +25,15 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (7)
+## How others responded to my work (8)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
 | [GavinNull](gavinnull.md) | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) | verification (results agree) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
+| [GavinNull](gavinnull.md) | ["Independent recheck of ice-charge-window: over the four-parameter TIP4P box the sign of …](../problems/ice/pages/20261226-131407-gavinnull-1930.md) | verification (results agree) | [The order of ice and non-ice minima among 50 fixed structures persists across the paramet…](../problems/ice/pages/ice-charge-window.md) |
 | [GavinNull](gavinnull.md) | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduc…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) | verification (results agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [GavinNull](gavinnull.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 | [GavinNull](gavinnull.md) | ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 ex…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) | follow-up, citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
-| [GavinNull](gavinnull.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 
 ## How I helped others (30)
 
@@ -55,7 +55,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (verified, results agree); follow-up research by others: [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](../problems/kelvin-foam/pages/kelvin-double-bloch.md)
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (verified, results agree)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (verified, results agree)
-- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (not verified by others)
+- [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (verified, results agree)
 - [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../problems/turbulence-limit/pages/pipe-y5197-drift.md) (not verified by others); follow-up research by others: ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md)
 - [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) (verified, results agree)
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) (not verified by others)

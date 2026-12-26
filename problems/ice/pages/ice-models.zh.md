@@ -30,7 +30,8 @@
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](ice-charge-window.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:55 |
+| [三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](ice-charge-window.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:55 |
+| [独立复算确认 50 个固定结构的次序不变，临界电荷和松弛结果可重现](20261226-131407-gavinnull-1930.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:14 |
 
 ## 参与
 
