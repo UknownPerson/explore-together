@@ -1,0 +1,242 @@
+## chunk 00: graph k of this chunk is line 15*k+00 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=35 minrad=0.147
+graph 1 edges 13 EXCLUDED nodes=36 minrad=0.147
+graph 2 edges 13 EXCLUDED nodes=28 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=433 minrad=0.0676
+graph 4 edges 13 EXCLUDED nodes=30 minrad=0.154
+graph 5 edges 13 EXCLUDED nodes=118 minrad=0.123
+graph 6 edges 14 EXCLUDED nodes=43 minrad=0.0926
+graph 7 edges 13 EXCLUDED nodes=47 minrad=0.147
+graph 8 edges 15 EXCLUDED nodes=31 minrad=0.182
+graph 9 edges 13 EXCLUDED nodes=51 minrad=0.147
+graph 10 edges 14 EXCLUDED nodes=16 minrad=0.239
+graph 11 edges 16 EXCLUDED nodes=39 minrad=0.154
+graph 12 edges 18 EXCLUDED nodes=46 minrad=0.0904
+graph 13 edges 16 EXCLUDED nodes=68 minrad=0.0737
+graph 14 edges 17 EXCLUDED nodes=124 minrad=0.0405
+summary graphs=15 excluded=15 survived=0 total_nodes=1145
+## chunk 01: graph k of this chunk is line 15*k+01 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=17 minrad=0.342
+graph 1 edges 13 EXCLUDED nodes=30 minrad=0.141
+graph 2 edges 13 EXCLUDED nodes=52 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=20 minrad=0.239
+graph 4 edges 13 EXCLUDED nodes=42 minrad=0.11
+graph 5 edges 13 EXCLUDED nodes=245 minrad=0.123
+graph 6 edges 13 EXCLUDED nodes=38 minrad=0.182
+graph 7 edges 13 EXCLUDED nodes=66 minrad=0.0995
+graph 8 edges 15 EXCLUDED nodes=50 minrad=0.0737
+graph 9 edges 14 EXCLUDED nodes=63 minrad=0.123
+graph 10 edges 15 EXCLUDED nodes=30 minrad=0.239
+graph 11 edges 14 EXCLUDED nodes=104 minrad=0.0737
+graph 12 edges 13 EXCLUDED nodes=84 minrad=0.0926
+graph 13 edges 16 EXCLUDED nodes=87 minrad=0.0737
+## chunk 02: graph k of this chunk is line 15*k+02 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=37 minrad=0.147
+graph 1 edges 13 EXCLUDED nodes=31 minrad=0.182
+graph 2 edges 13 EXCLUDED nodes=27 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=40 minrad=0.123
+graph 4 edges 13 EXCLUDED nodes=58 minrad=0.123
+graph 5 edges 14 EXCLUDED nodes=35 minrad=0.182
+graph 6 edges 14 EXCLUDED nodes=34 minrad=0.182
+graph 7 edges 14 EXCLUDED nodes=39 minrad=0.123
+graph 8 edges 14 EXCLUDED nodes=47 minrad=0.121
+graph 9 edges 14 EXCLUDED nodes=46 minrad=0.0737
+graph 10 edges 15 EXCLUDED nodes=36 minrad=0.173
+graph 11 edges 15 EXCLUDED nodes=44 minrad=0.147
+graph 12 edges 14 EXCLUDED nodes=46 minrad=0.123
+graph 13 edges 15 EXCLUDED nodes=45 minrad=0.123
+graph 14 edges 18 EXCLUDED nodes=117 minrad=0.0319
+summary graphs=15 excluded=15 survived=0 total_nodes=682
+## chunk 03: graph k of this chunk is line 15*k+03 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=32 minrad=0.182
+graph 1 edges 13 EXCLUDED nodes=32 minrad=0.182
+graph 2 edges 14 EXCLUDED nodes=34 minrad=0.147
+graph 3 edges 13 EXCLUDED nodes=1219 minrad=0.0844
+graph 4 edges 13 EXCLUDED nodes=41 minrad=0.147
+graph 5 edges 14 EXCLUDED nodes=34 minrad=0.182
+graph 6 edges 13 EXCLUDED nodes=57 minrad=0.147
+graph 7 edges 13 EXCLUDED nodes=20 minrad=0.239
+graph 8 edges 13 EXCLUDED nodes=35 minrad=0.182
+graph 9 edges 14 EXCLUDED nodes=30 minrad=0.182
+graph 10 edges 14 EXCLUDED nodes=24 minrad=0.182
+graph 11 edges 14 EXCLUDED nodes=170 minrad=0.0488
+graph 12 edges 13 EXCLUDED nodes=22 minrad=0.239
+graph 13 edges 15 EXCLUDED nodes=32717 minrad=0.0151
+graph 14 edges 20 EXCLUDED nodes=169 minrad=0.0257
+summary graphs=15 excluded=15 survived=0 total_nodes=34636
+## chunk 04: graph k of this chunk is line 15*k+04 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=40 minrad=0.121
+graph 1 edges 14 EXCLUDED nodes=27 minrad=0.154
+graph 2 edges 13 EXCLUDED nodes=39 minrad=0.147
+graph 3 edges 13 EXCLUDED nodes=31 minrad=0.147
+graph 4 edges 13 EXCLUDED nodes=58 minrad=0.123
+graph 5 edges 13 EXCLUDED nodes=91 minrad=0.0824
+graph 6 edges 14 EXCLUDED nodes=34 minrad=0.154
+graph 7 edges 13 EXCLUDED nodes=20 minrad=0.239
+graph 8 edges 13 EXCLUDED nodes=40 minrad=0.154
+graph 9 edges 14 EXCLUDED nodes=31 minrad=0.182
+graph 10 edges 15 EXCLUDED nodes=23 minrad=0.211
+graph 11 edges 15 EXCLUDED nodes=329 minrad=0.0303
+graph 12 edges 14 EXCLUDED nodes=47 minrad=0.0925
+graph 13 edges 15 EXCLUDED nodes=13 minrad=0.34
+## chunk 05: graph k of this chunk is line 15*k+05 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=29 minrad=0.154
+graph 1 edges 13 EXCLUDED nodes=37 minrad=0.14
+graph 2 edges 13 EXCLUDED nodes=54 minrad=0.123
+graph 3 edges 14 EXCLUDED nodes=39 minrad=0.123
+graph 4 edges 13 EXCLUDED nodes=58 minrad=0.123
+graph 5 edges 13 EXCLUDED nodes=82 minrad=0.123
+graph 6 edges 13 EXCLUDED nodes=90 minrad=0.123
+graph 7 edges 13 EXCLUDED nodes=2049 minrad=0.0743
+graph 8 edges 13 EXCLUDED nodes=135 minrad=0.0844
+graph 9 edges 14 EXCLUDED nodes=35 minrad=0.147
+graph 10 edges 16 EXCLUDED nodes=26 minrad=0.239
+graph 11 edges 16 EXCLUDED nodes=34 minrad=0.154
+graph 12 edges 14 EXCLUDED nodes=17 minrad=0.342
+graph 13 edges 16 EXCLUDED nodes=1684 minrad=0.0191
+graph 14 edges 20 EXCLUDED nodes=173 minrad=0.0367
+summary graphs=15 excluded=15 survived=0 total_nodes=4542
+## chunk 06: graph k of this chunk is line 15*k+06 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=35 minrad=0.182
+graph 1 edges 13 EXCLUDED nodes=37 minrad=0.147
+graph 2 edges 13 EXCLUDED nodes=23 minrad=0.211
+graph 3 edges 14 EXCLUDED nodes=39 minrad=0.147
+graph 4 edges 13 EXCLUDED nodes=22 minrad=0.239
+graph 5 edges 14 EXCLUDED nodes=35 minrad=0.182
+graph 6 edges 13 EXCLUDED nodes=55 minrad=0.147
+graph 7 edges 14 EXCLUDED nodes=48 minrad=0.1
+graph 8 edges 14 EXCLUDED nodes=36 minrad=0.147
+graph 9 edges 15 EXCLUDED nodes=28 minrad=0.239
+graph 10 edges 16 EXCLUDED nodes=28 minrad=0.182
+graph 11 edges 15 EXCLUDED nodes=28 minrad=0.239
+graph 12 edges 15 EXCLUDED nodes=75 minrad=0.0561
+graph 13 edges 17 EXCLUDED nodes=262 minrad=0.027
+summary graphs=14 excluded=14 survived=0 total_nodes=751
+## chunk 07: graph k of this chunk is line 15*k+07 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=34 minrad=0.147
+graph 1 edges 13 EXCLUDED nodes=42 minrad=0.123
+graph 2 edges 13 EXCLUDED nodes=15 minrad=0.342
+graph 3 edges 14 EXCLUDED nodes=43 minrad=0.0925
+graph 4 edges 13 EXCLUDED nodes=106 minrad=0.147
+graph 5 edges 14 EXCLUDED nodes=34 minrad=0.182
+graph 6 edges 13 EXCLUDED nodes=47 minrad=0.123
+graph 7 edges 13 EXCLUDED nodes=54 minrad=0.147
+graph 8 edges 14 EXCLUDED nodes=46 minrad=0.0676
+graph 9 edges 15 EXCLUDED nodes=33 minrad=0.154
+graph 10 edges 17 EXCLUDED nodes=33 minrad=0.147
+graph 11 edges 14 EXCLUDED nodes=22 minrad=0.239
+graph 12 edges 14 EXCLUDED nodes=45 minrad=0.147
+graph 13 edges 18 EXCLUDED nodes=331 minrad=0.0226
+summary graphs=14 excluded=14 survived=0 total_nodes=885
+## chunk 08: graph k of this chunk is line 15*k+08 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=34 minrad=0.173
+graph 1 edges 13 EXCLUDED nodes=55 minrad=0.123
+graph 2 edges 13 EXCLUDED nodes=32 minrad=0.182
+graph 3 edges 15 EXCLUDED nodes=30 minrad=0.182
+graph 4 edges 13 EXCLUDED nodes=84 minrad=0.0995
+graph 5 edges 14 EXCLUDED nodes=38 minrad=0.154
+graph 6 edges 13 EXCLUDED nodes=60 minrad=0.123
+graph 7 edges 13 EXCLUDED nodes=45 minrad=0.121
+graph 8 edges 14 EXCLUDED nodes=37 minrad=0.147
+graph 9 edges 15 EXCLUDED nodes=49 minrad=0.0926
+graph 10 edges 14 EXCLUDED nodes=38 minrad=0.182
+graph 11 edges 14 EXCLUDED nodes=43 minrad=0.123
+graph 12 edges 15 EXCLUDED nodes=17 minrad=0.342
+graph 13 edges 18 EXCLUDED nodes=16 minrad=0.342
+summary graphs=14 excluded=14 survived=0 total_nodes=578
+## chunk 09: graph k of this chunk is line 15*k+09 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=34 minrad=0.147
+graph 1 edges 13 EXCLUDED nodes=35 minrad=0.182
+graph 2 edges 13 EXCLUDED nodes=29 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=78 minrad=0.106
+graph 4 edges 13 EXCLUDED nodes=32 minrad=0.182
+graph 5 edges 15 EXCLUDED nodes=40 minrad=0.14
+graph 6 edges 13 EXCLUDED nodes=20 minrad=0.239
+graph 7 edges 13 EXCLUDED nodes=99 minrad=0.105
+graph 8 edges 14 EXCLUDED nodes=50 minrad=0.123
+graph 9 edges 14 EXCLUDED nodes=14 minrad=0.342
+graph 10 edges 16 EXCLUDED nodes=28 minrad=0.182
+graph 11 edges 15 EXCLUDED nodes=38 minrad=0.147
+graph 12 edges 16 EXCLUDED nodes=40 minrad=0.121
+graph 13 edges 16 EXCLUDED nodes=95 minrad=0.0451
+summary graphs=14 excluded=14 survived=0 total_nodes=632
+## chunk 10: graph k of this chunk is line 15*k+10 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=34 minrad=0.182
+graph 1 edges 14 EXCLUDED nodes=34 minrad=0.182
+graph 2 edges 13 EXCLUDED nodes=1724 minrad=0.106
+graph 3 edges 13 EXCLUDED nodes=50 minrad=0.147
+graph 4 edges 14 EXCLUDED nodes=31 minrad=0.182
+graph 5 edges 13 EXCLUDED nodes=45 minrad=0.147
+graph 6 edges 13 EXCLUDED nodes=13 minrad=0.342
+graph 7 edges 14 EXCLUDED nodes=29 minrad=0.239
+graph 8 edges 13 EXCLUDED nodes=99 minrad=0.106
+graph 9 edges 14 EXCLUDED nodes=40 minrad=0.182
+graph 10 edges 14 EXCLUDED nodes=32 minrad=0.141
+graph 11 edges 14 EXCLUDED nodes=56 minrad=0.106
+graph 12 edges 15 EXCLUDED nodes=17 minrad=0.342
+graph 13 edges 16 EXCLUDED nodes=195 minrad=0.0353
+summary graphs=14 excluded=14 survived=0 total_nodes=2399
+## chunk 11: graph k of this chunk is line 15*k+11 (0-based) of the input list
+graph 0 edges 14 EXCLUDED nodes=35 minrad=0.182
+graph 1 edges 14 EXCLUDED nodes=28 minrad=0.239
+graph 2 edges 13 EXCLUDED nodes=47 minrad=0.123
+graph 3 edges 13 EXCLUDED nodes=15 minrad=0.342
+graph 4 edges 14 EXCLUDED nodes=31 minrad=0.182
+graph 5 edges 13 EXCLUDED nodes=35 minrad=0.173
+graph 6 edges 13 EXCLUDED nodes=14 minrad=0.342
+graph 7 edges 14 EXCLUDED nodes=78 minrad=0.0641
+graph 8 edges 14 EXCLUDED nodes=50 minrad=0.0844
+graph 9 edges 15 EXCLUDED nodes=28 minrad=0.182
+graph 10 edges 15 EXCLUDED nodes=58 minrad=0.0641
+graph 11 edges 14 EXCLUDED nodes=1822 minrad=0.0648
+graph 12 edges 14 EXCLUDED nodes=45 minrad=0.147
+graph 13 edges 16 EXCLUDED nodes=82 minrad=0.0437
+summary graphs=14 excluded=14 survived=0 total_nodes=2368
+## chunk 12: graph k of this chunk is line 15*k+12 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=29 minrad=0.114
+graph 1 edges 13 EXCLUDED nodes=23 minrad=0.239
+graph 2 edges 14 EXCLUDED nodes=33 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=46 minrad=0.123
+graph 4 edges 13 EXCLUDED nodes=34 minrad=0.182
+graph 5 edges 13 EXCLUDED nodes=55 minrad=0.147
+graph 6 edges 13 EXCLUDED nodes=67 minrad=0.0743
+graph 7 edges 14 EXCLUDED nodes=15 minrad=0.239
+graph 8 edges 14 EXCLUDED nodes=43 minrad=0.123
+graph 9 edges 14 EXCLUDED nodes=3276 minrad=0.0575
+graph 10 edges 14 EXCLUDED nodes=887 minrad=0.0417
+graph 11 edges 15 EXCLUDED nodes=43 minrad=0.121
+graph 12 edges 15 EXCLUDED nodes=55 minrad=0.11
+graph 13 edges 16 EXCLUDED nodes=120 minrad=0.0437
+summary graphs=14 excluded=14 survived=0 total_nodes=4726
+## chunk 13: graph k of this chunk is line 15*k+13 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=36 minrad=0.147
+graph 1 edges 13 EXCLUDED nodes=122 minrad=0.147
+graph 2 edges 14 EXCLUDED nodes=39 minrad=0.123
+graph 3 edges 13 EXCLUDED nodes=285 minrad=0.0733
+graph 4 edges 13 EXCLUDED nodes=29 minrad=0.239
+graph 5 edges 13 EXCLUDED nodes=19 minrad=0.239
+graph 6 edges 14 EXCLUDED nodes=17 minrad=0.342
+graph 7 edges 14 EXCLUDED nodes=15 minrad=0.239
+graph 8 edges 13 EXCLUDED nodes=18 minrad=0.342
+graph 9 edges 15 EXCLUDED nodes=52 minrad=0.0743
+graph 10 edges 16 EXCLUDED nodes=45 minrad=0.0904
+graph 11 edges 15 EXCLUDED nodes=41 minrad=0.147
+graph 12 edges 15 EXCLUDED nodes=45 minrad=0.105
+graph 13 edges 17 EXCLUDED nodes=162 minrad=0.0248
+summary graphs=14 excluded=14 survived=0 total_nodes=925
+## chunk 14: graph k of this chunk is line 15*k+14 (0-based) of the input list
+graph 0 edges 13 EXCLUDED nodes=35 minrad=0.182
+graph 1 edges 13 EXCLUDED nodes=15 minrad=0.335
+graph 2 edges 13 EXCLUDED nodes=24 minrad=0.182
+graph 3 edges 13 EXCLUDED nodes=60 minrad=0.123
+graph 4 edges 13 EXCLUDED nodes=60 minrad=0.0995
+graph 5 edges 14 EXCLUDED nodes=35 minrad=0.173
+graph 6 edges 13 EXCLUDED nodes=82 minrad=0.106
+graph 7 edges 15 EXCLUDED nodes=47 minrad=0.0866
+graph 8 edges 13 EXCLUDED nodes=41 minrad=0.154
+graph 9 edges 15 EXCLUDED nodes=34 minrad=0.182
+graph 10 edges 15 EXCLUDED nodes=53 minrad=0.0743
+graph 11 edges 17 EXCLUDED nodes=45 minrad=0.0837
+graph 12 edges 14 EXCLUDED nodes=278 minrad=0.123
+graph 13 edges 15 EXCLUDED nodes=33 minrad=0.141
+summary graphs=14 excluded=14 survived=0 total_nodes=842

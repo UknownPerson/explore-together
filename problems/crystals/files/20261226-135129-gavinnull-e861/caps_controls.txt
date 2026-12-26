@@ -1,0 +1,14 @@
+== P1 witness: nine-point configuration, theorem window
+graph 0 edges 13 WITNESS-RETAINED nodes=684 minrad=1e-07
+summary graphs=1 excluded=0 survived=1 total_nodes=684
+(exit 0)
+== P2 witness: A10, widened window [cos63,cos57] U [-1,-0.1045]
+graph 0 edges 21 WITNESS-RETAINED nodes=774 minrad=9.66e-08
+summary graphs=1 excluded=0 survived=1 total_nodes=774
+(exit 0)
+== N1 witness with cap radii ignored (unsound mode): expected WITNESS LOST
+WITNESS LOST at node 1 vertex 0
+(exit 3)
+== N2 witness, B=0.52: expected WITNESS LOST
+WITNESS LOST at node 25 vertex 1
+(exit 3)

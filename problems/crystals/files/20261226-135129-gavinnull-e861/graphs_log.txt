@@ -1,0 +1,14 @@
+### python graphs.py graphs10.txt   (Python 3.12, networkx; about 30 s)
+local lemmas: c1=0.3974660241346907 c2=0.2615769712140175 c3=-0.41531384969213075  (gap_near in (66,90) deg, gap_far > 100 deg, gn+gf>180)
+n=2 admissible graphs up to isomorphism: 2
+n=3 admissible graphs up to isomorphism: 4
+n=4 admissible graphs up to isomorphism: 9
+n=5 admissible graphs up to isomorphism: 17
+n=6 admissible graphs up to isomorphism: 41
+n=7 admissible graphs up to isomorphism: 85
+n=8 admissible graphs up to isomorphism: 178
+n=9 admissible graphs up to isomorphism: 296
+n=10 admissible graphs up to isomorphism: 366
+cubic bound: near edges >= 12.3055
+10-vertex graphs with E >= that bound: 216 (all 366 are checked geometrically)
+max degree distribution: [(2, 6), (3, 231), (4, 107), (5, 22)]

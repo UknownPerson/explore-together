@@ -1,0 +1,21 @@
+### python examples.py
+nine-point example: 13 near, 23 far, 0 outside the rational window
+  near angles in [58.0774739, 58.0774741] .. [58.7976501, 58.7976503]  min far [96.4277227, 96.4277229]
+  window exact    outside pairs: 0
+  window C-1e-10  outside pairs: 0
+  window A+1e-10  outside pairs: 0
+  window B-1e-10  outside pairs: 0
+A10: 21 cos>0 / 24 cos<0 pairs; near [57.2126273, 57.2126275]..[62.9202628, 62.9202630], min far [111.2612661, 111.2612663]; in [57,63]U[96,180]: True; pairs outside rational window: 20; in [58,62]U[96,180]: False
+B10: 21 cos>0 / 24 cos<0 pairs; near [60.0524103, 60.0524105]..[62.9754917, 62.9754919], min far [108.3414312, 108.3414314]; in [60,63]U[108,180]: True; pairs outside rational window: 11; in [58,62]U[96,180]: False
+C10: 19 cos>0 / 26 cos<0 pairs; near [57.8787002, 57.8787004]..[61.9999512, 61.9999514], min far [96.0000487, 96.0000489]; in [57.8787,62]U[96,180]: True; pairs outside rational window: 13; in [58,62]U[96,180]: False
+D10: 19 cos>0 / 26 cos<0 pairs; near [58.0000494, 58.0000496]..[62.5361974, 62.5361976], min far [96.0000437, 96.0000439]; in [58,62.536198]U[96,180]: True; pairs outside rational window: 7; in [58,62]U[96,180]: False
+E10: 19 cos>0 / 26 cos<0 pairs; near [58.0000423, 58.0000425]..[61.9999539, 61.9999541], min far [95.2466657, 95.2466659]; in [58,62]U[95.246665,180]: True; pairs outside rational window: 1; in [58,62]U[96,180]: False
+### python shells.py data.json
+section 7: chord factors 47/50 531/500 276/125; example instance satisfies all six conditions
+section 6: 36 rows, B10 with radii independently in [a,1.0003398a]: no conflict in any row
+negative control, common radius 1.0003399a: rows with a near pair strictly beyond u: [2, 13, 14]
+### python special.py graphs10.txt
+local lemmas: c1=0.3974660241346907 c2=0.2615769712140175 c3=-0.41531384969213075  (gap_near in (66,90) deg, gap_far > 100 deg, gn+gf>180)
+two-star lemma: all inequalities hold; x.y >= -642383/6250000 > -0.104
+graph 361: pattern (p,q,r,s,x,u,v,y) = (4, 9, 8, 6, 3, 5, 7, 2)
+graphs containing the pattern: [361]
