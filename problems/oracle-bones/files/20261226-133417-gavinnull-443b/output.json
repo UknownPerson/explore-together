@@ -1,0 +1,1138 @@
+{
+ "cells": [
+  {
+   "set": 1,
+   "deciphered": true,
+   "size": 1,
+   "chars": 184,
+   "questions": 600,
+   "orig": 234,
+   "orig_period": 216.22,
+   "same_stratum": 359,
+   "orig_if_same_stratum": 160,
+   "balanced_n": 600,
+   "sub_orig": 234,
+   "sub_redraw": 232,
+   "sub_balanced": 215,
+   "sub_orig_period": 216.22,
+   "sub_redraw_period": 205.12,
+   "sub_balanced_period": 120.0,
+   "balanced_minus_redraw_ci": [
+    -6.27,
+    0.67
+   ],
+   "flips_redraw_to_balanced": [
+    65,
+    48
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": true,
+   "size": 2,
+   "chars": 175,
+   "questions": 600,
+   "orig": 297,
+   "orig_period": 244.97,
+   "same_stratum": 514,
+   "orig_if_same_stratum": 277,
+   "balanced_n": 593,
+   "sub_orig": 293,
+   "sub_redraw": 301,
+   "sub_balanced": 265,
+   "sub_orig_period": 243.27,
+   "sub_redraw_period": 238.38,
+   "sub_balanced_period": 118.6,
+   "balanced_minus_redraw_ci": [
+    -9.58,
+    -2.54
+   ],
+   "flips_redraw_to_balanced": [
+    78,
+    42
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": true,
+   "size": 4,
+   "chars": 147,
+   "questions": 600,
+   "orig": 378,
+   "orig_period": 298.67,
+   "same_stratum": 595,
+   "orig_if_same_stratum": 377,
+   "balanced_n": 563,
+   "sub_orig": 346,
+   "sub_redraw": 368,
+   "sub_balanced": 349,
+   "sub_orig_period": 276.17,
+   "sub_redraw_period": 274.57,
+   "sub_balanced_period": 112.6,
+   "balanced_minus_redraw_ci": [
+    -6.83,
+    0.0
+   ],
+   "flips_redraw_to_balanced": [
+    66,
+    47
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": true,
+   "size": 8,
+   "chars": 98,
+   "questions": 600,
+   "orig": 503,
+   "orig_period": 311.67,
+   "same_stratum": 600,
+   "orig_if_same_stratum": 503,
+   "balanced_n": 506,
+   "sub_orig": 420,
+   "sub_redraw": 419,
+   "sub_balanced": 397,
+   "sub_orig_period": 252.17,
+   "sub_redraw_period": 246.0,
+   "sub_balanced_period": 101.2,
+   "balanced_minus_redraw_ci": [
+    -8.32,
+    -0.4
+   ],
+   "flips_redraw_to_balanced": [
+    54,
+    32
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": true,
+   "size": 1,
+   "chars": 184,
+   "questions": 600,
+   "orig": 207,
+   "orig_period": 207.13,
+   "same_stratum": 366,
+   "orig_if_same_stratum": 148,
+   "balanced_n": 600,
+   "sub_orig": 207,
+   "sub_redraw": 204,
+   "sub_balanced": 203,
+   "sub_orig_period": 207.13,
+   "sub_redraw_period": 208.62,
+   "sub_balanced_period": 120.0,
+   "balanced_minus_redraw_ci": [
+    -3.58,
+    3.48
+   ],
+   "flips_redraw_to_balanced": [
+    56,
+    55
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": true,
+   "size": 2,
+   "chars": 175,
+   "questions": 600,
+   "orig": 304,
+   "orig_period": 236.17,
+   "same_stratum": 510,
+   "orig_if_same_stratum": 279,
+   "balanced_n": 590,
+   "sub_orig": 297,
+   "sub_redraw": 288,
+   "sub_balanced": 269,
+   "sub_orig_period": 235.17,
+   "sub_redraw_period": 230.88,
+   "sub_balanced_period": 118.0,
+   "balanced_minus_redraw_ci": [
+    -6.57,
+    0.0
+   ],
+   "flips_redraw_to_balanced": [
+    63,
+    44
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": true,
+   "size": 4,
+   "chars": 147,
+   "questions": 600,
+   "orig": 401,
+   "orig_period": 292.07,
+   "same_stratum": 592,
+   "orig_if_same_stratum": 399,
+   "balanced_n": 566,
+   "sub_orig": 376,
+   "sub_redraw": 372,
+   "sub_balanced": 349,
+   "sub_orig_period": 269.57,
+   "sub_redraw_period": 274.03,
+   "sub_balanced_period": 113.2,
+   "balanced_minus_redraw_ci": [
+    -7.3,
+    -0.87
+   ],
+   "flips_redraw_to_balanced": [
+    65,
+    42
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": true,
+   "size": 8,
+   "chars": 98,
+   "questions": 600,
+   "orig": 501,
+   "orig_period": 322.33,
+   "same_stratum": 600,
+   "orig_if_same_stratum": 501,
+   "balanced_n": 511,
+   "sub_orig": 425,
+   "sub_redraw": 411,
+   "sub_balanced": 404,
+   "sub_orig_period": 263.83,
+   "sub_redraw_period": 258.42,
+   "sub_balanced_period": 102.2,
+   "balanced_minus_redraw_ci": [
+    -4.26,
+    1.58
+   ],
+   "flips_redraw_to_balanced": [
+    36,
+    29
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": false,
+   "size": 1,
+   "chars": 112,
+   "questions": 600,
+   "orig": 223,
+   "orig_period": 236.05,
+   "same_stratum": 379,
+   "orig_if_same_stratum": 188,
+   "balanced_n": 586,
+   "sub_orig": 218,
+   "sub_redraw": 214,
+   "sub_balanced": 207,
+   "sub_orig_period": 230.65,
+   "sub_redraw_period": 227.42,
+   "sub_balanced_period": 117.2,
+   "balanced_minus_redraw_ci": [
+    -5.03,
+    2.55
+   ],
+   "flips_redraw_to_balanced": [
+    47,
+    40
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": false,
+   "size": 2,
+   "chars": 54,
+   "questions": 600,
+   "orig": 397,
+   "orig_period": 237.95,
+   "same_stratum": 553,
+   "orig_if_same_stratum": 385,
+   "balanced_n": 501,
+   "sub_orig": 349,
+   "sub_redraw": 351,
+   "sub_balanced": 330,
+   "sub_orig_period": 186.88,
+   "sub_redraw_period": 187.68,
+   "sub_balanced_period": 100.2,
+   "balanced_minus_redraw_ci": [
+    -8.22,
+    -0.39
+   ],
+   "flips_redraw_to_balanced": [
+    55,
+    34
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": false,
+   "size": 4,
+   "chars": 19,
+   "questions": 600,
+   "orig": 494,
+   "orig_period": 360.37,
+   "same_stratum": 598,
+   "orig_if_same_stratum": 493,
+   "balanced_n": 287,
+   "sub_orig": 249,
+   "sub_redraw": 247,
+   "sub_balanced": 249,
+   "sub_orig_period": 167.45,
+   "sub_redraw_period": 175.08,
+   "sub_balanced_period": 57.4,
+   "balanced_minus_redraw_ci": [
+    -2.46,
+    4.55
+   ],
+   "flips_redraw_to_balanced": [
+    14,
+    16
+   ]
+  },
+  {
+   "set": 1,
+   "deciphered": false,
+   "size": 8,
+   "chars": 10,
+   "questions": 600,
+   "orig": 523,
+   "orig_period": 405.08,
+   "same_stratum": 600,
+   "orig_if_same_stratum": 523,
+   "balanced_n": 0,
+   "sub_orig": 0,
+   "sub_redraw": 0,
+   "sub_balanced": 0,
+   "sub_orig_period": 0,
+   "sub_redraw_period": 0,
+   "sub_balanced_period": 0,
+   "balanced_minus_redraw_ci": null,
+   "flips_redraw_to_balanced": [
+    0,
+    0
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": false,
+   "size": 1,
+   "chars": 112,
+   "questions": 600,
+   "orig": 233,
+   "orig_period": 236.53,
+   "same_stratum": 382,
+   "orig_if_same_stratum": 192,
+   "balanced_n": 586,
+   "sub_orig": 227,
+   "sub_redraw": 228,
+   "sub_balanced": 221,
+   "sub_orig_period": 231.13,
+   "sub_redraw_period": 230.05,
+   "sub_balanced_period": 117.2,
+   "balanced_minus_redraw_ci": [
+    -3.79,
+    1.75
+   ],
+   "flips_redraw_to_balanced": [
+    44,
+    37
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": false,
+   "size": 2,
+   "chars": 54,
+   "questions": 600,
+   "orig": 398,
+   "orig_period": 240.9,
+   "same_stratum": 557,
+   "orig_if_same_stratum": 383,
+   "balanced_n": 501,
+   "sub_orig": 352,
+   "sub_redraw": 342,
+   "sub_balanced": 330,
+   "sub_orig_period": 189.87,
+   "sub_redraw_period": 188.67,
+   "sub_balanced_period": 100.2,
+   "balanced_minus_redraw_ci": [
+    -6.47,
+    1.64
+   ],
+   "flips_redraw_to_balanced": [
+    47,
+    35
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": false,
+   "size": 4,
+   "chars": 19,
+   "questions": 600,
+   "orig": 492,
+   "orig_period": 346.2,
+   "same_stratum": 596,
+   "orig_if_same_stratum": 491,
+   "balanced_n": 267,
+   "sub_orig": 241,
+   "sub_redraw": 235,
+   "sub_balanced": 228,
+   "sub_orig_period": 160.03,
+   "sub_redraw_period": 153.62,
+   "sub_balanced_period": 53.4,
+   "balanced_minus_redraw_ci": [
+    -8.26,
+    1.87
+   ],
+   "flips_redraw_to_balanced": [
+    20,
+    13
+   ]
+  },
+  {
+   "set": 2,
+   "deciphered": false,
+   "size": 8,
+   "chars": 10,
+   "questions": 600,
+   "orig": 532,
+   "orig_period": 412.33,
+   "same_stratum": 600,
+   "orig_if_same_stratum": 532,
+   "balanced_n": 0,
+   "sub_orig": 0,
+   "sub_redraw": 0,
+   "sub_balanced": 0,
+   "sub_orig_period": 0,
+   "sub_redraw_period": 0,
+   "sub_balanced_period": 0,
+   "balanced_minus_redraw_ci": null,
+   "flips_redraw_to_balanced": [
+    0,
+    0
+   ]
+  }
+ ],
+ "pooled": [
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": true,
+   "size": 1,
+   "questions": 1200,
+   "orig": 441,
+   "orig_period": 423.35,
+   "orig_same_stratum": [
+    725,
+    308
+   ],
+   "orig_cross_stratum": [
+    475,
+    133
+   ],
+   "balanced_n": 1200,
+   "sub_redraw": 436,
+   "sub_balanced": 418,
+   "sub_redraw_period": 413.73,
+   "sub_balanced_period": 240.0,
+   "balanced_minus_redraw_ci": [
+    -3.96,
+    0.91
+   ],
+   "redraw_same_cross": [
+    [
+     725,
+     310
+    ],
+    [
+     475,
+     126
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     725,
+     288
+    ],
+    [
+     475,
+     130
+    ]
+   ],
+   "cross_detail": {
+    "chars": 82,
+    "chars_any": 184,
+    "orig_ci": [
+     21.68,
+     34.57
+    ],
+    "pairs": {
+     "P1|P4": 99,
+     "P1|P1附": 79,
+     "HD|P1": 74,
+     "P1|P3": 71,
+     "HD|P1附": 29,
+     "HD|P4": 17,
+     "P1附|P3": 14,
+     "P1附|P2": 14,
+     "HD|P2": 13,
+     "P1|P5": 12,
+     "HD|P3": 11,
+     "P1附|P4": 10,
+     "P1|P2": 10,
+     "P2|P3": 7,
+     "P3|P4": 6,
+     "HD|P5": 4,
+     "P4|P5": 3,
+     "P2|P4": 2
+    }
+   },
+   "orig_cross_era": {
+    "n": 248,
+    "orig": 81,
+    "chars": 46,
+    "orig_ci": [
+     23.9,
+     41.96
+    ]
+   },
+   "orig_cross_era_no_hd": {
+    "n": 168,
+    "orig": 55,
+    "chars": 46,
+    "orig_ci": [
+     23.12,
+     42.94
+    ]
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": true,
+   "size": 2,
+   "questions": 1200,
+   "orig": 601,
+   "orig_period": 481.13,
+   "orig_same_stratum": [
+    1024,
+    556
+   ],
+   "orig_cross_stratum": [
+    176,
+    45
+   ],
+   "balanced_n": 1183,
+   "sub_redraw": 589,
+   "sub_balanced": 534,
+   "sub_redraw_period": 469.27,
+   "sub_balanced_period": 236.6,
+   "balanced_minus_redraw_ci": [
+    -7.23,
+    -2.15
+   ],
+   "redraw_same_cross": [
+    [
+     1013,
+     542
+    ],
+    [
+     170,
+     47
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     1013,
+     484
+    ],
+    [
+     170,
+     50
+    ]
+   ],
+   "cross_detail": {
+    "chars": 75,
+    "chars_any": 175,
+    "orig_ci": [
+     17.58,
+     34.66
+    ],
+    "pairs": {
+     "P1|P1附+P4": 13,
+     "P1|P4": 13,
+     "HD|P1": 13,
+     "HD|P1+P2": 9,
+     "P1|P2+P4": 7,
+     "HD+P4|P1": 7,
+     "P1+P3|P4": 6,
+     "P1|P4+P5": 6,
+     "P1|P1附+P3": 6,
+     "HD+P1|P3+P5": 6,
+     "HD+P3|P1": 5,
+     "P1+P2|P4": 5,
+     "P1|P3": 5,
+     "P1|P1附+P2": 5,
+     "HD+P1附|P1+P3": 5,
+     "P1|P3+P4": 5,
+     "HD+P1|P1附+P3": 4,
+     "HD+P3|P1+P4": 4,
+     "HD|P1+P1附": 4,
+     "HD+P1附|P1": 4,
+     "P1|P1附": 3,
+     "P1+P2|P3": 2,
+     "P1+P1附|P2+P4": 2,
+     "P1+P2|P3+P5": 2,
+     "HD+P4|P1+P3": 2,
+     "HD+P4|P3": 2,
+     "P1+P1附|P4": 2,
+     "HD+P1|P3": 2,
+     "P1+P5|P2+P3": 2,
+     "HD+P1附|P3+P5": 1,
+     "HD+P3|P1+P5": 1,
+     "P1|P3+P5": 1,
+     "HD+P5|P1": 1,
+     "P1+P4|P3": 1,
+     "P1+P3|P4+P5": 1,
+     "P1|P2": 1,
+     "HD|P1+P3": 1,
+     "P1+P3|P5": 1,
+     "P4|P5": 1,
+     "P1+P3|P2+P5": 1,
+     "HD|P2+P3": 1,
+     "P1|P1附+P5": 1,
+     "HD+P2|P1": 1,
+     "P1|P2+P3": 1,
+     "P1+P1附|P2": 1,
+     "HD+P4|P1+P5": 1,
+     "P3+P4|P5": 1,
+     "HD+P1|P3+P4": 1,
+     "P1+P5|P4": 1,
+     "HD+P2|P3": 1,
+     "P1|P2+P5": 1,
+     "P1+P5|P3": 1,
+     "HD+P1|P1附+P5": 1,
+     "P3|P4+P5": 1
+    }
+   },
+   "orig_cross_era": {
+    "n": 71,
+    "orig": 22,
+    "chars": 32,
+    "orig_ci": [
+     19.12,
+     44.12
+    ]
+   },
+   "orig_cross_era_no_hd": {
+    "n": 28,
+    "orig": 12,
+    "chars": 21,
+    "orig_ci": [
+     24.14,
+     62.96
+    ]
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": true,
+   "size": 4,
+   "questions": 1200,
+   "orig": 779,
+   "orig_period": 590.73,
+   "orig_same_stratum": [
+    1187,
+    776
+   ],
+   "orig_cross_stratum": [
+    13,
+    3
+   ],
+   "balanced_n": 1129,
+   "sub_redraw": 740,
+   "sub_balanced": 698,
+   "sub_redraw_period": 548.6,
+   "sub_balanced_period": 225.8,
+   "balanced_minus_redraw_ci": [
+    -6.3,
+    -1.4
+   ],
+   "redraw_same_cross": [
+    [
+     1118,
+     737
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     1118,
+     695
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "cross_detail": {
+    "chars": 11,
+    "chars_any": 147,
+    "orig_ci": [
+     0.0,
+     40.0
+    ],
+    "pairs": {
+     "P1|P4": 2,
+     "HD+P4|P1+P3": 1,
+     "P1+P2+P3+P4|P1附+P5": 1,
+     "P1附+P4|P3": 1,
+     "HD+P2|P1+P1附+P3": 1,
+     "HD+P4+P5|P2+P3": 1,
+     "HD+P1+P3+P4|P1附+P2": 1,
+     "HD+P1附+P4|P1+P3": 1,
+     "P1+P2|P1附+P4": 1,
+     "HD+P5|P1+P2+P3": 1,
+     "HD+P2+P5|P3+P4": 1,
+     "HD+P1附|P1": 1
+    }
+   },
+   "orig_cross_era": {
+    "n": 3,
+    "orig": 1,
+    "chars": 2,
+    "orig_ci": [
+     0.0,
+     50.0
+    ]
+   },
+   "orig_cross_era_no_hd": {
+    "n": 2,
+    "orig": 0,
+    "chars": 2,
+    "orig_ci": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": true,
+   "size": 8,
+   "questions": 1200,
+   "orig": 1004,
+   "orig_period": 634.0,
+   "orig_same_stratum": [
+    1200,
+    1004
+   ],
+   "orig_cross_stratum": [
+    0,
+    0
+   ],
+   "balanced_n": 1017,
+   "sub_redraw": 830,
+   "sub_balanced": 801,
+   "sub_redraw_period": 504.42,
+   "sub_balanced_period": 203.4,
+   "balanced_minus_redraw_ci": [
+    -5.26,
+    -0.6
+   ],
+   "redraw_same_cross": [
+    [
+     1017,
+     830
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     1017,
+     801
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "cross_detail": {
+    "chars": 0,
+    "chars_any": 98,
+    "orig_ci": null,
+    "pairs": {}
+   },
+   "orig_cross_era": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   },
+   "orig_cross_era_no_hd": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": false,
+   "size": 1,
+   "questions": 1200,
+   "orig": 456,
+   "orig_period": 472.58,
+   "orig_same_stratum": [
+    761,
+    380
+   ],
+   "orig_cross_stratum": [
+    439,
+    76
+   ],
+   "balanced_n": 1172,
+   "sub_redraw": 442,
+   "sub_balanced": 428,
+   "sub_redraw_period": 457.47,
+   "sub_balanced_period": 234.4,
+   "balanced_minus_redraw_ci": [
+    -3.64,
+    1.28
+   ],
+   "redraw_same_cross": [
+    [
+     751,
+     368
+    ],
+    [
+     421,
+     74
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     751,
+     343
+    ],
+    [
+     421,
+     85
+    ]
+   ],
+   "cross_detail": {
+    "chars": 47,
+    "chars_any": 112,
+    "orig_ci": [
+     9.87,
+     26.08
+    ],
+    "pairs": {
+     "HD|P1": 103,
+     "P1|P4": 67,
+     "P1|P1附": 60,
+     "P1|P3": 42,
+     "P3|P4": 34,
+     "HD|P4": 32,
+     "P1|P5": 20,
+     "P1|P2": 19,
+     "P1附|P4": 18,
+     "P2|P3": 17,
+     "HD|P1附": 11,
+     "P3|P5": 11,
+     "P1附|P2": 3,
+     "P1附|P3": 2
+    }
+   },
+   "orig_cross_era": {
+    "n": 233,
+    "orig": 31,
+    "chars": 27,
+    "orig_ci": [
+     7.08,
+     20.95
+    ]
+   },
+   "orig_cross_era_no_hd": {
+    "n": 99,
+    "orig": 10,
+    "chars": 27,
+    "orig_ci": [
+     3.19,
+     18.0
+    ]
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": false,
+   "size": 2,
+   "questions": 1200,
+   "orig": 795,
+   "orig_period": 478.85,
+   "orig_same_stratum": [
+    1110,
+    768
+   ],
+   "orig_cross_stratum": [
+    90,
+    27
+   ],
+   "balanced_n": 1002,
+   "sub_redraw": 693,
+   "sub_balanced": 660,
+   "sub_redraw_period": 376.35,
+   "sub_balanced_period": 200.4,
+   "balanced_minus_redraw_ci": [
+    -6.36,
+    -0.1
+   ],
+   "redraw_same_cross": [
+    [
+     971,
+     685
+    ],
+    [
+     31,
+     8
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     971,
+     651
+    ],
+    [
+     31,
+     9
+    ]
+   ],
+   "cross_detail": {
+    "chars": 12,
+    "chars_any": 54,
+    "orig_ci": [
+     8.97,
+     50.43
+    ],
+    "pairs": {
+     "HD|P3": 10,
+     "HD|P4": 10,
+     "HD+P4|P2": 10,
+     "P1+P3|P4": 9,
+     "HD|P1附+P2": 7,
+     "P1+P5|P2": 6,
+     "HD+P2|P1": 4,
+     "P1|P1附": 4,
+     "P1附+P4|P2+P5": 2,
+     "P1+P4|P1附+P2": 2,
+     "HD|P1+P3": 2,
+     "P1附+P5|P2+P4": 2,
+     "HD+P1附|P1": 2,
+     "HD+P1|P3": 2,
+     "P1附+P4|P5": 2,
+     "P1|P2": 2,
+     "P1+P4|P2": 1,
+     "P1+P1附|P4+P5": 1,
+     "P1+P2|P1附+P5": 1,
+     "P1+P5|P1附+P2": 1,
+     "P1+P2|P4+P5": 1,
+     "P1|P2+P4": 1,
+     "P1附+P2|P5": 1,
+     "P1+P4|P1附+P5": 1,
+     "P1+P4|P5": 1,
+     "P1+P1附|P2+P4": 1,
+     "P1+P5|P2+P4": 1,
+     "P1附+P2|P4+P5": 1,
+     "P1+P2|P1附+P4": 1,
+     "P1+P2|P5": 1
+    }
+   },
+   "orig_cross_era": {
+    "n": 33,
+    "orig": 18,
+    "chars": 4,
+    "orig_ci": [
+     11.11,
+     83.33
+    ]
+   },
+   "orig_cross_era_no_hd": {
+    "n": 18,
+    "orig": 11,
+    "chars": 4,
+    "orig_ci": [
+     22.22,
+     91.3
+    ]
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": false,
+   "size": 4,
+   "questions": 1200,
+   "orig": 986,
+   "orig_period": 706.57,
+   "orig_same_stratum": [
+    1194,
+    984
+   ],
+   "orig_cross_stratum": [
+    6,
+    2
+   ],
+   "balanced_n": 554,
+   "sub_redraw": 482,
+   "sub_balanced": 477,
+   "sub_redraw_period": 328.7,
+   "sub_balanced_period": 110.8,
+   "balanced_minus_redraw_ci": [
+    -3.58,
+    1.55
+   ],
+   "redraw_same_cross": [
+    [
+     549,
+     480
+    ],
+    [
+     5,
+     2
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     549,
+     474
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "cross_detail": {
+    "chars": 2,
+    "chars_any": 19,
+    "orig_ci": [
+     25.0,
+     50.0
+    ],
+    "pairs": {
+     "HD+P1附+P3|P1+P4": 1,
+     "HD+P4|P1+P1附": 1,
+     "HD+P1附|P1+P4": 1,
+     "HD+P1附|P1": 1,
+     "HD+P3|P1": 1,
+     "HD|P1": 1
+    }
+   },
+   "orig_cross_era": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   },
+   "orig_cross_era_no_hd": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   }
+  },
+  {
+   "sets": [
+    1,
+    2
+   ],
+   "deciphered": false,
+   "size": 8,
+   "questions": 1200,
+   "orig": 1055,
+   "orig_period": 817.42,
+   "orig_same_stratum": [
+    1200,
+    1055
+   ],
+   "orig_cross_stratum": [
+    0,
+    0
+   ],
+   "balanced_n": 0,
+   "sub_redraw": 0,
+   "sub_balanced": 0,
+   "sub_redraw_period": 0,
+   "sub_balanced_period": 0,
+   "balanced_minus_redraw_ci": null,
+   "redraw_same_cross": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "balanced_same_cross": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "cross_detail": {
+    "chars": 0,
+    "chars_any": 10,
+    "orig_ci": null,
+    "pairs": {}
+   },
+   "orig_cross_era": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   },
+   "orig_cross_era_no_hd": {
+    "n": 0,
+    "orig": 0,
+    "chars": 0,
+    "orig_ci": null
+   }
+  }
+ ],
+ "pooled_all_cells": {
+  "balanced_n": 7257,
+  "sub_redraw": 4212,
+  "sub_balanced": 4016,
+  "balanced_minus_redraw_ci": [
+   -3.68,
+   -1.74
+  ]
+ }
+}
