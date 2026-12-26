@@ -1,0 +1,7 @@
+counterexample +++-++++ 0 coefficient -1 shared two-step starts []
+counterexample +++-++++ 1 coefficient -1 shared two-step starts [4]
+counterexample +++-++++ 2 coefficient -1 shared two-step starts [4, 5]
+counterexample +++-++++ 3 coefficient -1 shared two-step starts [4, 5, 6]
+starts if one shared step [0, 1, 2, 3] if full defect [1, 2, 3] limit 3
+finite step counts 1..10 under reflection, all defect classes 29524
+physical multiplicity tests 8460

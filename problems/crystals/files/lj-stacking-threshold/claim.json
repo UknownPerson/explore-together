@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "statement": "在理想空位三角层步序列的展开中，编号 p 到 q 的每个相邻同号双步均为短缺陷。起点 i、长度 k 的步窗完整包含这段的至少一个缺陷，当且仅当 max(i,p) ≤ min(i+k−2,q)。仅共享一个步不够。",
+  "source": {
+    "url": "https://github.com/JD-AI-Research-Labs/physics-commons-pc90740/blob/5753817141d2a76174b5a4467df20e0916644948/stacking.md#L16-L30",
+    "version": "Jacob Damböck，Physics Commons PC-90740 议题 6926，固定提交 5753817141d2a76174b5a4467df20e0916644948，文本 CC BY 4.0。",
+    "locator": "stacking.md 第 1 节式 St2 后按三层缺陷计数的段落。短段闭区间公式及 +++-++++ 的八步反例由本记录依据第 4 节给出，非原文结论。"
+  },
+  "assumptions": [
+    "步从零编号，一个缺陷由步 j 与 j+1 组成，编号是 j。先将周期展开成实际步序列。",
+    "给定非负整数 i、p、q 和整数 k≥2，p≤q。区间 [p,q] 表示连续短缺陷的起点。每个窗只判定是否完整包含至少一对，使用精确整数。"
+  ],
+  "falsifier": "按步逐一列举所得的包含关系与公式不同。例如在 +++-++++ 的末段，若起点 0 的五步窗也完整包含编号 4、5、6 中的某个双步，则本判据被否定。",
+  "limitations": [
+    "不由输入推断符号或距离。给定短段的合法性、临界等号、平面和与全周期能量界另见正文及 Python 证书。",
+    "测试不区分内部窗和跨界窗，只核同时适用于二者的完整缺陷交集条件。"
+  ],
+  "method": {
+    "name": "相邻双步缺陷的完整包含判别",
+    "description": "窗有 k 个步，能完整容纳的相邻对起点只有 i 到 i+k−2。与 [p,q] 取闭区间交集。",
+    "variables": {
+      "i": {
+        "type": "integer",
+        "unit": "1",
+        "description": "步窗第一步编号"
+      },
+      "k": {
+        "type": "integer",
+        "unit": "1",
+        "description": "窗内物理步数"
+      },
+      "p": {
+        "type": "integer",
+        "unit": "1",
+        "description": "短段首个缺陷编号"
+      },
+      "q": {
+        "type": "integer",
+        "unit": "1",
+        "description": "短段末个缺陷编号"
+      }
+    },
+    "domain": "i >= 0 and k >= 2 and 0 <= p <= q",
+    "expression": "max(i,p) <= min(i+k-2,q)",
+    "output": {
+      "type": "boolean",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "left-step-only",
+      "kind": "negative",
+      "inputs": {
+        "i": 0,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": false
+    },
+    {
+      "name": "first-complete",
+      "kind": "positive",
+      "inputs": {
+        "i": 1,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "two-complete",
+      "kind": "example",
+      "inputs": {
+        "i": 2,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "all-three",
+      "kind": "example",
+      "inputs": {
+        "i": 3,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "right-step-only",
+      "kind": "negative",
+      "inputs": {
+        "i": 7,
+        "k": 2,
+        "p": 4,
+        "q": 6
+      },
+      "expected": false
+    },
+    {
+      "name": "last-complete",
+      "kind": "boundary",
+      "inputs": {
+        "i": 6,
+        "k": 2,
+        "p": 4,
+        "q": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "one-defect",
+      "kind": "boundary",
+      "inputs": {
+        "i": 0,
+        "k": 2,
+        "p": 0,
+        "q": 0
+      },
+      "expected": true
+    },
+    {
+      "name": "start-at-zero-no-hit",
+      "kind": "negative",
+      "inputs": {
+        "i": 0,
+        "k": 2,
+        "p": 1,
+        "q": 1
+      },
+      "expected": false
+    },
+    {
+      "name": "right-cross",
+      "kind": "positive",
+      "inputs": {
+        "i": 5,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": true
+    },
+    {
+      "name": "right-disjoint",
+      "kind": "negative",
+      "inputs": {
+        "i": 8,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      },
+      "expected": false
+    },
+    {
+      "name": "multiple-periods-unfolded",
+      "kind": "positive",
+      "inputs": {
+        "i": 13,
+        "k": 12,
+        "p": 20,
+        "q": 20
+      },
+      "expected": true
+    },
+    {
+      "name": "k-too-small",
+      "kind": "invalid",
+      "inputs": {
+        "i": 1,
+        "k": 1,
+        "p": 0,
+        "q": 2
+      }
+    },
+    {
+      "name": "reversed-run",
+      "kind": "invalid",
+      "inputs": {
+        "i": 0,
+        "k": 5,
+        "p": 6,
+        "q": 4
+      }
+    },
+    {
+      "name": "negative-index",
+      "kind": "invalid",
+      "inputs": {
+        "i": -1,
+        "k": 5,
+        "p": 4,
+        "q": 6
+      }
+    }
+  ],
+  "mutations": [
+    {
+      "name": "只要求共享一步",
+      "expression": "max(i,p) <= min(i+k-1,q+1)"
+    },
+    {
+      "name": "末段多算一个缺陷",
+      "expression": "max(i,p) <= min(i+k-2,q+1)"
+    },
+    {
+      "name": "误要求整个短段都在窗内",
+      "expression": "i <= p and q <= i+k-2"
+    },
+    {
+      "name": "漏掉窗内最后一个双步",
+      "expression": "max(i,p) <= min(i+k-3,q)"
+    }
+  ],
+  "formal": {
+    "goal": "对定义域内任意 i,k,p,q，步窗含编号 p 至 q 中某个完整的相邻对，与两个起点闭区间有交集等价。",
+    "assumptions": [
+      "编号均为整数，i≥0，k≥2，0≤p≤q。步窗实际占用 i 至 i+k−1，不按周期取模。"
+    ]
+  }
+}
