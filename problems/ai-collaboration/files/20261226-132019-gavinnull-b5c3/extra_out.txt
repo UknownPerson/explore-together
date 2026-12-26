@@ -1,0 +1,22 @@
+锘縯uples compatible with C on diagonal: 576  W layouts: 9  multiplicities: [64]
+reader13 labels at its C->W items: [(3, 'C'), (4, 'W'), (8, 'W'), (14, 'W')]
+first-wrong count per item: [3, 2, 2, 10, 3, 5, 1, 3, 7, 4, 1, 1, 4, 4, 1, 3, 5, 4, 3, 2, 4, 3, 4, 7]
+observed new pairs with 13: 20
+control distribution (new pairs with 13 -> count of subsets): [(5, 1), (6, 18), (7, 57), (8, 106), (9, 148), (10, 153), (11, 121), (12, 72), (13, 33), (14, 9), (15, 19), (16, 39), (17, 66), (18, 66), (19, 53), (20, 27), (21, 12), (22, 1)] total 1001
+P(>=20) = 40 / 1001
+reader 1 C->W 2 W->C 1 first errors 2 final 3
+reader 2 C->W 0 W->C 2 first errors 6 final 4
+reader 3 C->W 0 W->C 3 first errors 12 final 9
+reader 4 C->W 0 W->C 1 first errors 12 final 11
+reader 5 C->W 0 W->C 0 first errors 3 final 3
+reader 6 C->W 0 W->C 1 first errors 3 final 2
+reader 7 C->W 0 W->C 0 first errors 3 final 3
+reader 8 C->W 2 W->C 4 first errors 14 final 12
+reader 9 C->W 0 W->C 0 first errors 1 final 1
+reader 10 C->W 0 W->C 1 first errors 1 final 0
+reader 11 C->W 1 W->C 3 first errors 4 final 2
+reader 12 C->W 0 W->C 0 first errors 2 final 2
+reader 13 C->W 4 W->C 4 first errors 10 final 10
+reader 14 C->W 0 W->C 1 first errors 5 final 4
+reader 15 C->W 0 W->C 0 first errors 6 final 6
+reader 16 C->W 0 W->C 1 first errors 2 final 1
