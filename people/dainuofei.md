@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 2 records
@@ -13,15 +14,14 @@
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 1 record
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 1 record
 - [Paper checks](../problems/paper-check/README.md) · 1 record
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 2 records
 
 ## Recent work
 
+- 2026-12-26 · [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) · not verified by others
 - 2026-12-26 · [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) · not verified by others
 - 2026-12-26 · [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) · not verified by others
 - 2026-12-26 · [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
-- 2026-12-26 · [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) · verified, results agree
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -35,15 +35,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [GavinNull](gavinnull.md) | ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 ex…](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) | follow-up, citation | [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reyn…](../problems/turbulence-limit/pages/pipe-y5197-drift.md) |
 | [GavinNull](gavinnull.md) | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) | verification (results agree) | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consistin…](../problems/oracle-bones/pages/zhou-bu-rong.md) |
 
-## How I helped others (28)
+## How I helped others (30)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [GavinNull](gavinnull.md) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) | follow-up, citation | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives f…](../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.md) |
+| [GavinNull](gavinnull.md) | [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main…](../problems/oracle-bones/pages/rong-pairs.md) | citation | [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on …](../problems/oracle-bones/pages/20261226-063733-gavinnull-7084.md) |
 | [UknownPerson](uknownperson.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum ener…](../problems/crystals/pages/lj-hcp-profile.md) |
 | [GavinNull](gavinnull.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) |
 | [GavinNull](gavinnull.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
-| [GavinNull](gavinnull.md) | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining …](../problems/wide-binaries/pages/wide-continuous.md) | follow-up, citation | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) |
-| [GavinNull](gavinnull.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | verification (results agree) | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -62,3 +62,4 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) (Verification: results agree; not verified by others)
 - [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md) (not verified by others)
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md) (not verified by others)
+- [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](../problems/oracle-bones/pages/rong-pairs.md) (not verified by others)

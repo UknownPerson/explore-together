@@ -64,8 +64,8 @@
 
 ## 最近更新
 
+- [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../../../problems/oracle-bones/pages/rong-pairs.zh.md) · 未经他人验证
 - [复核 zhou-bu-rong：语料计数全部重现，张宇卫文中还有更多“人名＋不戎”句可比](../../../problems/oracle-bones/pages/20261226-122413-gavinnull-7de1.zh.md) · 验证：结果一致；未经他人验证
 - [H7007 的“不戎”有否定句可比，H2835 也不必把“帚不”连读为人名](../../../problems/oracle-bones/pages/zhou-bu-rong.zh.md) · 已验证，结果一致
 - [重算一致：“带刺的圆”23/26 跟在“在”“于”“往”后，358 字中第一，去重后仍第一](../../../problems/oracle-bones/pages/20261226-103154-gavinnull-4b8e.zh.md) · 验证：结果一致；未经他人验证
 - [整条用字 1900 题可复现且不如前后两字；去重后每组 1–2 条差距小、方向不一](../../../problems/oracle-bones/pages/20261226-103058-gavinnull-d27c.zh.md) · 验证：结果一致；未经他人验证
-- [“叀……用”间隔一至四项有 26 处疑例，两种数法各得 32 个待查字位](../../../problems/oracle-bones/pages/zhuan-yong-counts.zh.md) · 未经他人验证，依据待复查

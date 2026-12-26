@@ -9690,7 +9690,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261224-151743-uknownperson-b1dc.md"
  },
  {
@@ -15692,7 +15692,7 @@
   "status": "未经他人验证",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261226-063733-gavinnull-7084.md"
  },
  {
@@ -18306,7 +18306,7 @@
    "scan-output.txt",
    "scan.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261226-122413-gavinnull-7de1.md"
  },
  {
@@ -18945,5 +18945,31 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
+ },
+ {
+  "id": "rong-pairs",
+  "problem": "oracle-bones",
+  "title": "按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-140006",
+  "up": "20261226-122413-gavinnull-7de1",
+  "uses": [
+   "20261226-122413-gavinnull-7de1",
+   "zhou-bu-rong",
+   "20261226-063733-gavinnull-7084"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "check.py",
+   "table.tsv"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/rong-pairs.md"
  }
 ]

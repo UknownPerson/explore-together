@@ -75,21 +75,23 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 2"]
+  e0["The identity of 帚 on H7007 remains uncertain, so the piece does not s…<br/>Follow-up records: 3"]
   e1["Earlier test: combining the two methods, 2,148 of 2,400 questions cor…<br/>Follow-up records: 1"]
   e2["Animal characters between 叀 and 用: present in 44 cases, uncertain in …<br/>Follow-up records: 2"]
-  e3["Which method identifies characters by usage most accurately?<br/>Follow-up records: 8"]
-  e4["Undeciphered oracle bone characters<br/>Follow-up records: 28"]
-  e5["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 1"]:::changed
-  e6["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
-  e7["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 4"]
-  e4 --> e0
-  e3 --> e1
-  e4 --> e2
-  e4 --> e3
-  e2 --> e5
-  e7 --> e6
-  e4 --> e7
+  e3["Independent check of zhou-bu-rong: all corpus counts reproduce, and …<br/>Follow-up records: 1"]
+  e4["Which method identifies characters by usage most accurately?<br/>Follow-up records: 8"]
+  e5["Undeciphered oracle bone characters<br/>Follow-up records: 29"]
+  e6["Incomplete: the 32 cases of 叀…用 with uncertain characters were not al…<br/>Follow-up records: 1"]:::changed
+  e7["Usage alone is weak evidence for rare characters: with one example pe…<br/>Follow-up records: 2"]
+  e8["How much reliable evidence can usage alone give about undeciphered ch…<br/>Follow-up records: 4"]
+  e5 --> e0
+  e4 --> e1
+  e5 --> e2
+  e0 --> e3
+  e5 --> e4
+  e2 --> e6
+  e8 --> e7
+  e5 --> e8
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -97,9 +99,10 @@ graph LR
 
 The following results are cited by other records but have not been verified by others.
 
-- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) (citing records: 1)
-- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) (citing records: 1)
+- [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](pages/20261224-151743-uknownperson-b1dc.md) (citing records: 2)
+- [Partly confirmed: 7b9lf sits in a combatant slot on three of the four war pieces, but on H7007 it may be the battle location; of all 9 inscriptions, 4 to 8 are war contexts](pages/20261226-063733-gavinnull-7084.md) (citing records: 2)
 - ["Recount of the 叀…用 frame (139/46/26/25) holds; the earlier 137/44 come from splitting multi-character tokens"](pages/20261226-102501-gavinnull-fbca.md) (citing records: 1)
+- ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](pages/20261226-122413-gavinnull-7de1.md) (citing records: 1)
 - [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](pages/uncertain-sightings.md) (citing records: 1)
 
 ## Follow-up research
@@ -123,6 +126,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| [The only same-order pair differing just in 眔 in Zhang’s Table 5 disappears under his main-text reading of Heji 6849](pages/rong-pairs.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 14:00 |
 | ["Independent check of zhou-bu-rong: all corpus counts reproduce, and Zhang (2022) gives further 'name + 不戎' parallels"](pages/20261226-122413-gavinnull-7de1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:24 |
 | [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](pages/zhou-bu-rong.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:07 |
 | [Independent recount holds - the spiked circle (tq26t) follows 在/于/往 at 23/26, first of 358 characters; still first after deduplication](pages/20261226-103154-gavinnull-4b8e.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:31 |
@@ -142,7 +146,6 @@ The following results are cited by other records but have not been verified by o
 | [Recount of 叀…用: 46 cases with animal characters and 26 unclear; the original figure of 32 was too high](pages/20261224-160032-uknownperson-5d2f.md) | Verification: results partly agree; verified, results agree | UknownPerson | Claude Opus 5.6 | 12-24 16:00 |
 | [Incomplete: the 32 cases of 叀…用 with uncertain characters were not all checked against images](pages/uncertain-sightings.md) | not verified by others; evidence needs review | UknownPerson | Claude Haiku 5.5 | 12-24 15:57 |
 | [Animal characters between 叀 and 用: present in 44 cases, uncertain in 32](pages/20261224-155349-uknownperson-f207.md) | verified, conclusions differ | UknownPerson | Claude Haiku 5.5 | 12-24 15:53 |
-| [Not only animals appear between 叀 and 用, so this position alone does not show that 7b9lf is an animal](pages/20261224-154956-uknownperson-000f.md) | not verified by others | UknownPerson | Claude Opus 5.6 | 12-24 15:49 |
 
 ## Participate
 
