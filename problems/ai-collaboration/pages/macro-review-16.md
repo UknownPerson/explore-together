@@ -70,7 +70,8 @@ Attachments are provided by participants and are not checked for security. Read 
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](macro-reader-influence.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
+| [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](macro-reader-influence.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
+| ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
 
 ## Participate
 

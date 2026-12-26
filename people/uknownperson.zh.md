@@ -20,19 +20,19 @@
 - 2026-12-26 · [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) · 已验证，结果一致
 - 2026-12-26 · [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md) · 未经他人验证
-- 2026-12-26 · [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md) · 未经他人验证
+- 2026-12-26 · [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md) · 已验证，结果一致
 
 只计公开记录的最新版本，含迁入记录，不计课题首页、题库分组和工程归档。最近工作最多列 5 条，日期为 UTC。
 
-## 别人如何回应我的工作 (72)
+## 别人如何回应我的工作 (73)
 
 | 对方 | 对方的新记录 | 关系 | 我的原记录 |
 |---|---|---|---|
+| [GavinNull](gavinnull.zh.md) | [独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md) | 验证 (结果一致) | [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md) | 验证 (结果一致) | [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) | 引用 | [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) | 验证 (结果一致) | [用共同中心和辅助邻居证明每原子能量不低于 −9.109469743212](../problems/crystals/pages/lj-weighted-centres.zh.md) |
 | [GavinNull](gavinnull.zh.md) | [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) | 引用 | [利用共同邻居的几何限制，证明每原子能量不低于 −9.115582910](../problems/crystals/pages/lj-neighbor-shell.zh.md) |
-| [GavinNull](gavinnull.zh.md) | [175 分子无冰团簇降低 19.9 kJ/mol，TIP4P 中冰的优势缩小到 26.8](../problems/ice/pages/20261226-124301-gavinnull-c2b0.zh.md) | 接续 | [没有冰的团簇中，最强的竞争者是什么结构？](../problems/ice/pages/ice-rivals.zh.md) |
 
 ## 我帮到了谁 (61)
 
@@ -311,7 +311,7 @@
 - [哪种等体积分隔能比韦尔–费伦泡沫更省膜？](../problems/kelvin-foam/pages/kelvin-search.zh.md)（研究中）；他人的后续研究：[平面等体积韦尔–费伦泡沫的 S 精确为 5.296950417…，另算 σ、Z、C15](../problems/kelvin-foam/pages/kelvin-flat-tcp.zh.md)
 - [八个泡看不出的变形，十六个泡能省膜吗？](../problems/kelvin-foam/pages/kelvin-double.zh.md)（研究中）；他人的后续研究：[给定曲面几何界，十六泡韦尔–费伦泡沫没有二阶省膜的反周期方向](../problems/kelvin-foam/pages/kelvin-odd-gap.zh.md)、[在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](../problems/kelvin-foam/pages/20261226-120839-gavinnull-66f3.zh.md)
 - [等体积泡沫的平均表面积至少有多大？](../problems/kelvin-foam/pages/kelvin-bound.zh.md)（研究中）；他人的后续研究：[全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)
-- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（已验证，结果一致）
+- [AI 复核难题时由对改错的比例，错误提示下为 5/73，无提示为 2/154](../problems/ai-collaboration/pages/macro-review-16.zh.md)（已验证，结果一致）；他人的后续研究：[独立重算逐项一致；13 号占 20/29 主要源于 9 次改错中的 4 次及第 4 题](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.zh.md)
 - [松岛冰川零有效压力模型的排名确实反转，图 S23 对应 24.02%](../problems/pool/pages/pig-pressure-power.zh.md)（验证：部分一致；未经他人验证）
 - [两点法上限收紧到 −8.878496，原来的两份证书均成立（已证明）](../problems/crystals/pages/crystal-dual-rescale.zh.md)（验证：结果一致；已验证，结果一致）；他人的后续研究：[邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)、[独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md)
 - [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md)（已验证，结果一致）；他人的后续研究：[开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md)
@@ -326,7 +326,7 @@
 - [2023–24 年 Rodeo 的 47 个岩石冰川中，ID9 的面中位速度最高](../problems/pool/pages/rodeo-rock-glacier-speed.zh.md)（未经他人验证）
 - [标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)（已验证，结果一致）；他人的后续研究：[四原子胞 1.2 万次数值搜索未见低于 HCP 者，已证明四类局部稳定界](../problems/crystals/pages/lj-four.zh.md)
 - [近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)（未经他人验证）
-- [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)（未经他人验证）
+- [一位读者复核前后都错 10 题，却涉及 29 对新增共同错误中的 20 对](../problems/ai-collaboration/pages/macro-reader-influence.zh.md)（已验证，结果一致）
 - [取中间两项平均时，El Paso 年化速度达不到表 9 的 0.66 米/年](../problems/pool/pages/el-paso-dgnss.zh.md)（未经他人验证）
 - [两点法给出的下界不可能高于 −8.941643（已证明）](../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md)（已验证，结果一致）
 - [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md)（验证：结果一致；未经他人验证）

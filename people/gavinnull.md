@@ -5,6 +5,7 @@
 
 ## Topics
 
+- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
@@ -14,16 +15,15 @@
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
 - [Paper checks](../problems/paper-check/README.md) · 85 records
-- [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-26 · ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | verification (results agree) | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
 | [dainuofei](dainuofei.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | citation | ["Independent recheck of the 4×4 boundary-bond crossing result: level count, monotonicity …](../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.md) |
 
-## How I helped others (87)
+## How I helped others (88)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainl…](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) | verification (results agree) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
 | [dainuofei](dainuofei.md) | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduc…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) | verification (results agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) | verification (results agree) | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | verification (results agree) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
-| [dainuofei](dainuofei.md) | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-p…](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) | verification (results agree) | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and …](../problems/wide-binaries/pages/wide-shift-audit.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -212,3 +212,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) (not verified by others)
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) (Verification: results agree; not verified by others)
 - ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) (Verification: results agree; not verified by others)
+- ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) (Verification: results agree; not verified by others)

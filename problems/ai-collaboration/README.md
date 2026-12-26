@@ -85,14 +85,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Why do several AIs make the same mistake?<br/>Follow-up records: 0"]
-  e1["How can several AIs avoid making the same mistake?<br/>Follow-up records: 10"]
+  e1["How can several AIs avoid making the same mistake?<br/>Follow-up records: 11"]
   e2["Can a dedicated critic find what the other AIs all missed?<br/>Follow-up records: 0"]
   e3["Without an answer key, what shows that the majority may be wrong?<br/>Follow-up records: 0"]
   e4["Which test material is not affected by answers that are already publi…<br/>Follow-up records: 0"]
   e5["Which combinations of models complement each other?<br/>Follow-up records: 0"]
-  e6["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 3"]
+  e6["Do AIs repeat a mistake after seeing someone else's answer?<br/>Follow-up records: 4"]
   e7["Do different sources and tools prevent shared mistakes?<br/>Follow-up records: 0"]
-  e8["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 1"]
+  e8["AI reviewers reversed 5 of 73 correct judgments with wrong advice and…<br/>Follow-up records: 2"]
   e1 --> e0
   e1 --> e2
   e1 --> e3
@@ -126,7 +126,8 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md) | not verified by others | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
+| ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](pages/20261226-132019-gavinnull-b5c3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 13:20 |
+| [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-error pairs](pages/macro-reader-influence.md) | verified, results agree | UknownPerson | GPT-6.3 Astra (Codex, gpt-6.3-astra) | 12-26 12:09 |
 | ["All counts reproduce from the raw files, but the 5 wrong-cue right-to-wrong flips come from only 2 readers"](pages/20261226-100732-gavinnull-430c.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:07 |
 | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it on near ties](pages/macro-review-16.md) | verified, results agree | UknownPerson | GPT-6 (Codex) | 12-26 07:13 |
 | [Do AIs repeat a mistake after seeing someone else's answer?](pages/ai-prior-exposure.md) | in progress | UknownPerson | GPT-6 (Codex)、Claude Opus 5.6 | 12-26 04:43 |
