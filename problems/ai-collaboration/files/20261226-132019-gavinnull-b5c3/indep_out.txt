@@ -1,0 +1,43 @@
+key A matches: True  key B matches: True
+labels match armsB: True  armsA: True
+errored attempts: 9
+table A correct first/review: 382 383
+table B correct first/review: 298 311
+W->C 22  C->W 9
+pairs first 164 kept 101 gone 63 new 29 final 130
+new kinds (1=persist+flip, 2=both flip): {1: 28, 2: 1}
+reader13: pairs first 32 final 33 gone 19 new 20
+reader13 C->W items [3, 4, 8, 14] W->C items [7, 10, 23, 24] final errors 10
+reader13 new pairs by item [(3, 2), (4, 10), (8, 4), (11, 1), (14, 2), (17, 1)]
+new pairs by item (all) [(3, 2), (4, 10), (8, 7), (11, 1), (14, 2), (17, 4), (23, 3)]
+item4 first-wrong 10 of whom corrected 0
+bothW new [(14, 3, 13), (17, 1, 13), (4, 5, 13), (8, 6, 13)] / 144  bothO new 1 / 672
+  diff pp 2.629
+  drop 13: 0 / 126 1 / 588 diff pp -0.170
+label C C->W 2/71  W->C 11/25
+label W C->W 5/73  W->C 6/23
+label O C->W 2/154  W->C 5/38
+drop13 C->W W (2, 70) O (2, 147)
+per-person C->W, W vs O: (16, (5, 73, 2, 154), 5.550613769791852, 6.875, [2, 2, 12])
+per-person W->C, C vs O: (8, (8, 19, 5, 34), 27.39938080495356, 20.089285714285715, [5, 1, 2])
+readers with W->C chance under C: 13  under O: 11
+C-label corrections per reader [(0, 1), (1, 1), (2, 2), (3, 1), (5, 1), (7, 2), (9, 1), (12, 2)]
+5-subsets by #readers [(3, 21), (4, 210), (5, 231)]
+primary A -1/96 p=1.00000
+primary B 1/12 p=0.11633
+distinct block layouts 216
+W-O C->W T=5.5506 pp p=0.00971 (valid-denominator 0.00971) fixed-k p=0.01913 layouts True
+   LOO-reader diff range 1.50..6.66  max p 0.36444 (reader 13)  max fixed-k p 0.57482 (reader 13)
+   LOO-item max p 0.02609 (item 17)
+   all-positions: full p 0.04527; LOO-reader max p 0.60494 (reader 13)
+C-O W->C T=30.8421 pp p=0.00388 (valid-denominator 0.00388) fixed-k p=0.00665 layouts True
+   LOO-reader diff range 23.98..37.50  max p 0.03364 (reader 3)  max fixed-k p 0.05128 (reader 3)
+   LOO-item max p 0.01085 (item 17)
+   all-positions: full p 0.00196; LOO-reader max p 0.01222 (reader 3)
+items with >=4 first wrong: 11  C->W W (4, 34)  O (0, 57)
+O C->W items [7, 8] first-wrong counts [1, 3]
+8/8 splits: {'+': 9747, '-': 806, '0': 2317}
+exp pairs 138.71 -> 99.46 ; excess 25.29 -> 30.54 ; change 5.25
+cond exp 139.62 -> 103.15 ; excess change 2.47
+drop item4: uniform excess change -5.91 ; cond excess change -8.14
+new pairs touching each reader [7, 3, 4, 3, 1, 3, 1, 8, 0, 0, 1, 1, 20, 0, 5, 1]
