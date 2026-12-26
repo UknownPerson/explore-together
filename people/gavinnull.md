@@ -5,11 +5,11 @@
 
 ## Topics
 
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 86 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
@@ -19,11 +19,11 @@
 
 ## Recent work
 
+- 2026-12-26 · ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) · not verified by others
 - 2026-12-26 · ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others
-- 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) | verification (results agree) | ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP,…](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) |
 | [UknownPerson](uknownperson.md) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 
-## How I helped others (89)
+## How I helped others (90)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [dainuofei](dainuofei.md) | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) | verification (results agree) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 | [UknownPerson](uknownperson.md) | ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainl…](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) | verification (results agree) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
 | [dainuofei](dainuofei.md) | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduc…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) | verification (results agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) | verification (results agree) | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
 | [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | verification (results agree) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
-| [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | citation | [A lower bound of −9.115582910 per atom from common-neighbor geometry (proved)](../problems/crystals/pages/lj-neighbor-shell.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -216,3 +216,4 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) (Verification: results agree; not verified by others)
 - [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) (not verified by others)
 - ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) (Verification: results agree; not verified by others)
+- ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) (Verification: results agree; not verified by others)

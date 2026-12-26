@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](../../../problems/crystals/pages/lj-stacking-threshold.md) · not verified by others
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
 - [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](../../../problems/crystals/pages/20261226-124538-uknownperson-4080.md) · Verification: results agree; not verified by others
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
-- ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../../../problems/crystals/pages/20261226-123952-uknownperson-7813.md) · verified, results agree

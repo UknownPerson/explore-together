@@ -31,7 +31,8 @@ If nothing better is found, state what was covered in the title, for example “
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
+| [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:46 |
+| ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](20261226-132810-gavinnull-0b7f.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:28 |
 
 ## Participate
 

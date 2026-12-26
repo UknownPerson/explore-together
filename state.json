@@ -17942,7 +17942,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 1,
   "files": [
    "axial.py",
@@ -18881,5 +18881,37 @@
   ],
   "leaning": 0,
   "path": "problems/turbulence-limit/entries/20261226-132117-uknownperson-8a08.md"
+ },
+ {
+  "id": "20261226-132810-gavinnull-0b7f",
+  "problem": "crystals",
+  "title": "独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-132810",
+  "up": "crystal-counterexample",
+  "uses": [],
+  "about": "lj-four",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "arb_refs.py",
+   "author_neg.py",
+   "compare_replay.py",
+   "endpoints.py",
+   "ljv_ewald.py",
+   "output.txt",
+   "pathcheck.py",
+   "probe.py",
+   "qcheck.py",
+   "ref_opt.py",
+   "refs.json",
+   "scale_free_check.py"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-132810-gavinnull-0b7f.md"
  }
 ]
