@@ -1,0 +1,100 @@
+m=1 chain=[] V=100 dofs=192 S=5.290580014645 KKT res 7.3e-16 vol dev 4.4e-16
+  sector (0, 0, 0): lowest [0.0025413 0.0025413 0.0025413 1.538025 ]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.7703 = 3 (ARPACK cluster size 3)  min|pivot| 4.2e-04  #below 0.00254131 = 0  #below 0.00254136 = 3  (min|pivot| 4.2e-07)  dense: 0, 0, 3, 0, 3
+  sector (1, 0, 0): lowest [0.4592034 0.4592034 0.5267309]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.4930 = 2 (ARPACK cluster size 2)  min|pivot| 3.7e-02  #below 0.45919877 = 0  #below 0.45920795 = 2  (min|pivot| 8.6e-05)  dense: 0, 0, 2, 0, 2
+  sector (0, 1, 0): lowest [0.4592034 0.4592034 0.5267309]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.4930 = 2 (ARPACK cluster size 2)  min|pivot| 6.5e-02  #below 0.45919877 = 0  #below 0.45920795 = 2  (min|pivot| 1.5e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 0, 1): lowest [0.4592034 0.4592034 0.5267309]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.4930 = 2 (ARPACK cluster size 2)  min|pivot| 5.3e-02  #below 0.45919877 = 0  #below 0.45920795 = 2  (min|pivot| 5.1e-04)  dense: 0, 0, 2, 0, 2
+  sector (1, 1, 0): lowest [0.8559719 0.9139013]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8849 = 1 (ARPACK cluster size 1)  min|pivot| 7.0e-02  #below 0.85596339 = 0  #below 0.85598051 = 1  (min|pivot| 1.3e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 0, 1): lowest [0.8559719 0.9139013]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8849 = 1 (ARPACK cluster size 1)  min|pivot| 9.0e-03  #below 0.85596339 = 0  #below 0.85598051 = 1  (min|pivot| 2.7e-04)  dense: 0, 0, 1, 0, 1
+  sector (0, 1, 1): lowest [0.8559719 0.9139013]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8849 = 1 (ARPACK cluster size 1)  min|pivot| 7.2e-04  #below 0.85596339 = 0  #below 0.85598051 = 1  (min|pivot| 1.9e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 1, 1): lowest [1.2467381 1.2467381 1.2467381 1.2800113]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.2634 = 6 (ARPACK cluster size 3)  min|pivot| 9.7e-03  #below 1.24672568 = 0  #below 1.24675062 = 6  (min|pivot| 2.1e-04)  dense: 0, 0, 6, 0, 6
+  time 0.5s
+m=2 chain=[] V=468 dofs=652 S=5.288949209082 KKT res 1.1e-15 vol dev 2.2e-15
+  sector (0, 0, 0): lowest [0.0075797 0.0075797 0.0075797 2.3638046]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.1857 = 3 (ARPACK cluster size 3)  min|pivot| 8.4e-04  #below 0.00757959 = 0  #below 0.00757974 = 3  (min|pivot| 8.4e-07)  dense: 0, 0, 3, 0, 3
+  sector (1, 0, 0): lowest [0.6824812 0.6824812 0.7962612]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.7394 = 2 (ARPACK cluster size 2)  min|pivot| 8.4e-03  #below 0.68247433 = 0  #below 0.68248798 = 2  (min|pivot| 1.5e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 1, 0): lowest [0.6824812 0.6824812 0.7962612]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.7394 = 2 (ARPACK cluster size 2)  min|pivot| 2.1e-02  #below 0.68247433 = 0  #below 0.68248798 = 2  (min|pivot| 3.1e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 0, 1): lowest [0.6824812 0.6824812 0.7962612]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.7394 = 2 (ARPACK cluster size 2)  min|pivot| 5.6e-03  #below 0.68247433 = 0  #below 0.68248798 = 2  (min|pivot| 1.4e-02)  dense: 0, 0, 2, 0, 2
+  sector (1, 1, 0): lowest [1.2920438 1.3770345]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.3345 = 1 (ARPACK cluster size 1)  min|pivot| 1.6e-02  #below 1.29203092 = 0  #below 1.29205676 = 1  (min|pivot| 2.4e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 0, 1): lowest [1.2920438 1.3770345]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.3345 = 1 (ARPACK cluster size 1)  min|pivot| 2.8e-02  #below 1.29203092 = 0  #below 1.29205676 = 1  (min|pivot| 1.5e-03)  dense: 0, 0, 1, 0, 1
+  sector (0, 1, 1): lowest [1.2920438 1.3770345]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.3345 = 1 (ARPACK cluster size 1)  min|pivot| 2.8e-03  #below 1.29203092 = 0  #below 1.29205676 = 1  (min|pivot| 3.4e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 1, 1): lowest [1.9300306 1.9300306 1.9300306 1.9300306 1.9300306 2.0294125]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.9797 = 6 (ARPACK cluster size 5)  min|pivot| 2.2e-02  #below 1.93001127 = 0  #below 1.93004987 = 6  (min|pivot| 5.4e-05)  dense: 0, 0, 6, 0, 6
+  time 2.0s
+m=3 chain=[] V=1112 dofs=1388 S=5.288617308393 KKT res 6.4e-13 vol dev 5.8e-15
+  sector (0, 0, 0): lowest [0.0057284 0.0057284 0.0057284 2.7169198]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.3613 = 3 (ARPACK cluster size 3)  min|pivot| 5.5e-04  #below 0.00572834 = 0  #below 0.00572845 = 3  (min|pivot| 5.5e-07)  dense: 0, 0, 3, 0, 3
+  sector (1, 0, 0): lowest [0.7845809 0.7845809 0.9247631]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8547 = 2 (ARPACK cluster size 2)  min|pivot| 5.1e-02  #below 0.78457309 = 0  #below 0.78458878 = 2  (min|pivot| 1.3e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 1, 0): lowest [0.7845809 0.7845809 0.9247631]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8547 = 2 (ARPACK cluster size 2)  min|pivot| 8.3e-03  #below 0.78457309 = 0  #below 0.78458878 = 2  (min|pivot| 2.9e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 0, 1): lowest [0.7845809 0.7845809 0.9247631]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.8547 = 2 (ARPACK cluster size 2)  min|pivot| 5.5e-02  #below 0.78457309 = 0  #below 0.78458878 = 2  (min|pivot| 1.4e-02)  dense: 0, 0, 2, 0, 2
+  sector (1, 1, 0): lowest [1.4993563 1.5921599]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.5458 = 1 (ARPACK cluster size 1)  min|pivot| 4.2e-03  #below 1.49934126 = 0  #below 1.49937125 = 1  (min|pivot| 3.9e-02)  dense: 0, 0, 1, 0, 1
+  sector (1, 0, 1): lowest [1.4993563 1.5921599]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.5458 = 1 (ARPACK cluster size 1)  min|pivot| 1.1e-02  #below 1.49934126 = 0  #below 1.49937125 = 1  (min|pivot| 1.5e-03)  dense: 0, 0, 1, 0, 1
+  sector (0, 1, 1): lowest [1.4993563 1.5921599]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.5458 = 1 (ARPACK cluster size 1)  min|pivot| 4.9e-02  #below 1.49934126 = 0  #below 1.49937125 = 1  (min|pivot| 3.3e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 1, 1): lowest [2.2505647 2.2505647 2.2505647 2.3985506]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.3246 = 6 (ARPACK cluster size 3)  min|pivot| 8.2e-03  #below 2.25054217 = 0  #below 2.25058718 = 6  (min|pivot| 4.1e-04)  dense: 0, 0, 6, 0, 6
+  time 29.7s
+m=4 chain=[] V=2032 dofs=2400 S=5.288497576785 KKT res 3.6e-13 vol dev 5.1e-15
+  sector (0, 0, 0): lowest [0.0047403 0.0047403 0.0047403 2.9170367]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.4609 = 3 (ARPACK cluster size 3)  min|pivot| 4.2e-04  #below 0.00474026 = 0  #below 0.00474035 = 3  (min|pivot| 4.2e-07)  dense: 0, 0, 3, 0, 3
+  sector (1, 0, 0): lowest [0.8429993 0.8429993 1.0000646]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.9215 = 2 (ARPACK cluster size 2)  min|pivot| 1.5e-02  #below 0.84299082 = 0  #below 0.84300768 = 2  (min|pivot| 2.9e-02)  dense: 0, 0, 2, 0, 2
+  sector (0, 1, 0): lowest [0.8429993 0.8429993 1.0000646]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.9215 = 2 (ARPACK cluster size 2)  min|pivot| 1.4e-02  #below 0.84299082 = 0  #below 0.84300768 = 2  (min|pivot| 3.1e-03)  dense: 0, 0, 2, 0, 2
+  sector (0, 0, 1): lowest [0.8429993 0.8429993 1.0000646]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.9215 = 2 (ARPACK cluster size 2)  min|pivot| 4.4e-03  #below 0.84299082 = 0  #below 0.84300768 = 2  (min|pivot| 2.1e-02)  dense: 0, 0, 2, 0, 2
+  sector (1, 1, 0): lowest [1.6187058 1.7154575]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6671 = 1 (ARPACK cluster size 1)  min|pivot| 2.0e-03  #below 1.61868958 = 0  #below 1.61872195 = 1  (min|pivot| 2.1e-04)  dense: 0, 0, 1, 0, 1
+  sector (1, 0, 1): lowest [1.6187058 1.7154575]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6671 = 1 (ARPACK cluster size 1)  min|pivot| 5.9e-02  #below 1.61868958 = 0  #below 1.61872195 = 1  (min|pivot| 1.5e-04)  dense: 0, 0, 1, 0, 1
+  sector (0, 1, 1): lowest [1.6187058 1.7154575]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6671 = 1 (ARPACK cluster size 1)  min|pivot| 2.3e-02  #below 1.61868958 = 0  #below 1.61872195 = 1  (min|pivot| 1.7e-02)  dense: 0, 0, 1, 0, 1
+  sector (1, 1, 1): lowest [2.4323096 2.4323096 2.4323096 2.6139897]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.5231 = 6 (ARPACK cluster size 3)  min|pivot| 1.2e-02  #below 2.43228524 = 0  #below 2.43233389 = 6  (min|pivot| 5.3e-03)  dense: 0, 0, 6, 0, 6
+  time 100.4s
+m=6 chain=[] V=4700 dofs=5252 S=5.288410485991 KKT res 2.8e-13 vol dev 8.4e-15
+  sector (0, 0, 0): lowest [0.0035467 0.0035467 0.0035467 3.1350711]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.5693 = 3 (ARPACK cluster size 3)  min|pivot| 2.9e-04  #below 0.00354667 = 0  #below 0.00354674 = 3  (min|pivot| 2.9e-07)
+  sector (1, 0, 0): lowest [0.9069159 0.9069159 1.0839383]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.9954 = 2 (ARPACK cluster size 2)  min|pivot| 1.1e-02  #below 0.90690687 = 0  #below 0.90692501 = 2  (min|pivot| 2.8e-02)
+  sector (1, 1, 0): lowest [1.7498764 1.8507351]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.8003 = 1 (ARPACK cluster size 1)  min|pivot| 8.4e-04  #below 1.74985890 = 0  #below 1.74989390 = 1  (min|pivot| 7.4e-03)
+  sector (1, 1, 1): lowest [2.6296283 2.6296283 2.6296283 2.6296283 2.6296283 2.8533098]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.7415 = 6 (ARPACK cluster size 5)  min|pivot| 3.7e-02  #below 2.62960202 = 0  #below 2.62965461 = 6  (min|pivot| 8.4e-03)
+  time 10.9s
+m=8 chain=[] V=8472 dofs=9208 S=5.288379570671 KKT res 2.2e-13 vol dev 3.4e-15
+  sector (0, 0, 0): lowest [2.8412485e-03 2.8412485e-03 2.8412485e-03 3.2514025e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6271 = 3 (ARPACK cluster size 3)  min|pivot| 2.3e-04  #below 0.00284122 = 0  #below 0.00284128 = 3  (min|pivot| 2.3e-07)
+  sector (1, 0, 0): lowest [0.9411002 0.9411002 1.1294265]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.0353 = 2 (ARPACK cluster size 2)  min|pivot| 3.5e-03  #below 0.94109078 = 0  #below 0.94110960 = 2  (min|pivot| 1.2e-02)
+  sector (1, 1, 0): lowest [1.8202497 1.9232636]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.8718 = 1 (ARPACK cluster size 1)  min|pivot| 3.1e-03  #below 1.82023147 = 0  #below 1.82026787 = 1  (min|pivot| 8.7e-03)
+  sector (1, 1, 1): lowest [2.7344471 2.7344471 2.7344471 2.7344471 2.7344471 2.9827717]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.8586 = 6 (ARPACK cluster size 5)  min|pivot| 2.8e-03  #below 2.73441974 = 0  #below 2.73447443 = 6  (min|pivot| 4.9e-03)
+  time 24.0s
+m=12 chain=[] V=19328 dofs=20432 S=5.288357265254 KKT res 9.5e-15 vol dev 3.5e-14
+  sector (0, 0, 0): lowest [2.0590150e-03 2.0590150e-03 2.0590150e-03 3.3729786e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6875 = 3 (ARPACK cluster size 3)  min|pivot| 1.6e-04  #below 0.00205899 = 0  #below 0.00205904 = 3  (min|pivot| 1.6e-07)
+  sector (1, 0, 0): lowest [0.9768745 0.9768745 1.1774989]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.0772 = 2 (ARPACK cluster size 2)  min|pivot| 8.6e-02  #below 0.97686474 = 0  #below 0.97688428 = 2  (min|pivot| 2.7e-02)
+  sector (1, 1, 0): lowest [1.894041  1.9992956]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.9467 = 1 (ARPACK cluster size 1)  min|pivot| 6.7e-02  #below 1.89402208 = 0  #below 1.89405996 = 1  (min|pivot| 4.5e-03)
+  sector (1, 1, 1): lowest [2.8435867 2.8435867 2.8435867 2.8435867 2.8435867 2.8435867 3.1192624]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.9814 = 6 (ARPACK cluster size 6)  min|pivot| 2.2e-02  #below 2.84355826 = 0  #below 2.84361513 = 6  (min|pivot| 4.7e-03)
+  time 70.6s
+m=6 chain=[3] V=4700 dofs=5252 S=5.288409617651 KKT res 9.6e-15 vol dev 3.1e-15
+  sector (0, 0, 0): lowest [0.0036135 0.0036148 0.0036152 3.1384425]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.5710 = 3 (ARPACK cluster size 3)  min|pivot| 3.1e-04  #below 0.00361347 = 0  #below 0.00361520 = 3  (min|pivot| 5.8e-07)
+  sector (1, 0, 0): lowest [0.9113971 0.911399  1.0821458]  #below 0 = 0  #below 0.99*lam1 = 0  #below 0.9968 = 2 (ARPACK cluster size 2)  min|pivot| 6.0e-03  #below 0.91138795 = 0  #below 0.91140810 = 2  (min|pivot| 2.9e-02)
+  sector (1, 1, 0): lowest [1.7492004 1.8514039]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.8003 = 1 (ARPACK cluster size 1)  min|pivot| 3.0e-03  #below 1.74918290 = 0  #below 1.74921788 = 1  (min|pivot| 8.1e-03)
+  sector (1, 1, 1): lowest [2.6299564 2.629957  2.6299597 2.6299642 2.6299672 2.6299717 2.8502054]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.7401 = 6 (ARPACK cluster size 6)  min|pivot| 4.2e-02  #below 2.62993005 = 0  #below 2.62999795 = 6  (min|pivot| 2.5e-03)
+  time 13.1s
+m=8 chain=[4] V=8472 dofs=9208 S=5.288379057056 KKT res 8.0e-15 vol dev 8.0e-15
+  sector (0, 0, 0): lowest [2.8989978e-03 2.8997020e-03 2.8999843e-03 3.2555083e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6292 = 3 (ARPACK cluster size 3)  min|pivot| 2.4e-04  #below 0.00289897 = 0  #below 0.00290001 = 3  (min|pivot| 6.1e-07)
+  sector (1, 0, 0): lowest [0.9460155 0.9460166 1.127691 ]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.0369 = 2 (ARPACK cluster size 2)  min|pivot| 5.7e-03  #below 0.94600602 = 0  #below 0.94602603 = 2  (min|pivot| 1.5e-02)
+  sector (1, 1, 0): lowest [1.8200157 1.9243486]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.8722 = 1 (ARPACK cluster size 1)  min|pivot| 2.2e-02  #below 1.81999747 = 0  #below 1.82003387 = 1  (min|pivot| 8.9e-03)
+  sector (1, 1, 1): lowest [2.7358048 2.7358054 2.7358066 2.7358094 2.7358106 2.7358131 2.9798688]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.8578 = 6 (ARPACK cluster size 6)  min|pivot| 1.0e-02  #below 2.73577748 = 0  #below 2.73584049 = 6  (min|pivot| 5.2e-03)
+  time 23.7s
+m=12 chain=[4] V=19328 dofs=20432 S=5.288356850064 KKT res 8.4e-15 vol dev 8.4e-15
+  sector (0, 0, 0): lowest [2.1014291e-03 2.1015168e-03 2.1016306e-03 3.3759128e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.6890 = 3 (ARPACK cluster size 3)  min|pivot| 1.6e-04  #below 0.00210141 = 0  #below 0.00210165 = 3  (min|pivot| 4.2e-07)
+  sector (1, 0, 0): lowest [0.98324   0.9832406 1.1739274]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.0786 = 2 (ARPACK cluster size 2)  min|pivot| 2.1e-02  #below 0.98323019 = 0  #below 0.98325042 = 2  (min|pivot| 2.7e-02)
+  sector (1, 1, 0): lowest [1.8923173 1.9993077]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.9458 = 1 (ARPACK cluster size 1)  min|pivot| 8.6e-02  #below 1.89229838 = 0  #below 1.89233623 = 1  (min|pivot| 4.6e-03)
+  sector (1, 1, 1): lowest [2.843776  2.8437763 2.8437773 2.843779  2.8437798 2.8437809 3.1127728]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.9783 = 6 (ARPACK cluster size 6)  min|pivot| 4.5e-03  #below 2.84374757 = 0  #below 2.84380931 = 6  (min|pivot| 4.1e-03)
+  time 74.0s
+m=16 chain=[4, 8] V=34600 dofs=36072 S=5.288349050138 KKT res 6.7e-13 vol dev 2.1e-13
+  sector (0, 0, 0): lowest [1.6532444e-03 1.6534473e-03 1.6535355e-03 3.4382111e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.7199 = 3 (ARPACK cluster size 3)  min|pivot| 1.3e-04  #below 0.00165323 = 0  #below 0.00165355 = 3  (min|pivot| 2.6e-07)
+  sector (1, 0, 0): lowest [1.0025611 1.0025613 1.1979976]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.1003 = 2 (ARPACK cluster size 2)  min|pivot| 8.1e-03  #below 1.00255107 = 0  #below 1.00257137 = 2  (min|pivot| 6.9e-03)
+  sector (1, 1, 0): lowest [1.9298816 2.0381891]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.9840 = 1 (ARPACK cluster size 1)  min|pivot| 3.2e-02  #below 1.92986231 = 0  #below 1.92990091 = 1  (min|pivot| 6.1e-03)
+  sector (1, 1, 1): lowest [2.8996854 2.8996856 2.8996858 2.8996865 2.8996865 2.899687  3.1817882]  #below 0 = 0  #below 0.99*lam1 = 0  #below 3.0407 = 6 (ARPACK cluster size 6)  min|pivot| 1.6e-02  #below 2.89965637 = 0  #below 2.89971595 = 6  (min|pivot| 7.4e-03)
+  time 148.9s
+m=20 chain=[4, 10] V=54288 dofs=56128 S=5.288345423878 KKT res 1.8e-14 vol dev 1.8e-14
+  sector (0, 0, 0): lowest [1.3649680e-03 1.3651009e-03 1.3651605e-03 3.4761846e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.7388 = 3 (ARPACK cluster size 3)  min|pivot| 1.0e-04  #below 0.00136495 = 0  #below 0.00136517 = 3  (min|pivot| 2.3e-07)
+  sector (1, 0, 0): lowest [1.0143396 1.0143397 1.2127362]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.1135 = 2 (ARPACK cluster size 2)  min|pivot| 3.5e-02  #below 1.01432942 = 0  #below 1.01434986 = 2  (min|pivot| 1.7e-03)
+  sector (1, 1, 0): lowest [1.9527542 2.0619101]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.0073 = 1 (ARPACK cluster size 1)  min|pivot| 1.3e-02  #below 1.95273470 = 0  #below 1.95277376 = 1  (min|pivot| 6.8e-03)
+  sector (1, 1, 1): lowest [2.9336529 2.9336531 2.9336532 2.9336536 2.9336536 2.9336538 3.224074 ]  #below 0 = 0  #below 0.99*lam1 = 0  #below 3.0789 = 6 (ARPACK cluster size 6)  min|pivot| 2.2e-03  #below 2.93362357 = 0  #below 2.93368317 = 6  (min|pivot| 8.5e-03)
+  time 207.9s
+m=24 chain=[4, 12] V=78392 dofs=80600 S=5.288343467846 KKT res 9.8e-13 vol dev 3.1e-13
+  sector (0, 0, 0): lowest [1.1649098e-03 1.1650034e-03 1.1650472e-03 3.5017001e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.7514 = 3 (ARPACK cluster size 3)  min|pivot| 8.6e-05  #below 0.00116490 = 0  #below 0.00116506 = 3  (min|pivot| 1.6e-07)
+  sector (1, 0, 0): lowest [1.0222875 1.0222876 1.2226847]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.1225 = 2 (ARPACK cluster size 2)  min|pivot| 3.2e-03  #below 1.02227725 = 0  #below 1.02229780 = 2  (min|pivot| 1.3e-02)
+  sector (1, 1, 0): lowest [1.9681918 2.0778912]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.0230 = 1 (ARPACK cluster size 1)  min|pivot| 1.1e-03  #below 1.96817216 = 0  #below 1.96821153 = 1  (min|pivot| 3.4e-02)
+  sector (1, 1, 1): lowest [2.9565421 2.9565422 2.9565423 2.9565425 2.9565426 2.9565427 3.2526243]  #below 0 = 0  #below 0.99*lam1 = 0  #below 3.1046 = 6 (ARPACK cluster size 6)  min|pivot| 6.2e-03  #below 2.95651252 = 0  #below 2.95657225 = 6  (min|pivot| 4.3e-03)
+  time 307.9s
+m=36 chain=[4, 12] V=177200 dofs=180512 S=5.288340983136 KKT res 3.6e-13 vol dev 4.2e-14
+  sector (0, 0, 0): lowest [8.1215064e-04 8.1216257e-04 8.1218617e-04 3.5447598e+00]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.7728 = 3 (ARPACK cluster size 3)  min|pivot| 5.9e-05  #below 0.00081214 = 0  #below 0.00081219 = 3  (min|pivot| 1.0e-07)
+  sector (1, 0, 0): lowest [1.0356931 1.0356932 1.2394851]  #below 0 = 0  #below 0.99*lam1 = 0  #below 1.1376 = 2 (ARPACK cluster size 2)  min|pivot| 4.1e-02  #below 1.03568275 = 0  #below 1.03570351 = 2  (min|pivot| 9.5e-03)
+  sector (1, 1, 0): lowest [1.9942356 2.1048599]  #below 0 = 0  #below 0.99*lam1 = 0  #below 2.0495 = 1 (ARPACK cluster size 1)  min|pivot| 4.5e-03  #below 1.99421567 = 0  #below 1.99425555 = 1  (min|pivot| 2.4e-02)
+  sector (1, 1, 1): lowest [2.9951205 2.9951206 2.9951206 2.9951207 2.9951208 2.9951208 3.3007918]  #below 0 = 0  #below 0.99*lam1 = 0  #below 3.1480 = 6 (ARPACK cluster size 6)  min|pivot| 1.1e-02  #below 2.99509057 = 0  #below 2.99515077 = 6  (min|pivot| 4.3e-03)
+  time 968.7s
