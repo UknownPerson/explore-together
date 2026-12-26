@@ -1,0 +1,653 @@
+/-
+Kernel-checked witnesses for the Lennard-Jones local problem (OpenSciLang, topic crystals).
+Checks the shell-displaced FCC constructions of record 20261226-105642-uknownperson-6cd9.
+
+Core Lean 4 only (no Mathlib, no imports).  Every finite computation is closed by
+`decide +kernel`; nothing uses `native_decide`, so `Lean.ofReduceBool` is not used.
+
+Model.  A label z ∈ ℤ³ with even coordinate sum and 1 ≤ q = |z|²/2 ≤ Q stands for the
+physical point x = λ_q z / √2 ∈ ℝ³ with λ_q = d₀ + h m_q.  With an integer D such that
+k_q = D λ_q ∈ ℤ, put P = k_q z ∈ ℤ³; then x = P / (D √2), and the physical squared
+distance of two points is |P − P'|² / (2 D²).  So "distance ≥ d₀" is the integer
+inequality |P − P'|² ≥ 2 (D d₀)².  This rescaling is the only step not inside Lean.
+V is written in the squared distance s = r²:  V = s⁻⁶ − 2 s⁻³ = r⁻¹² − 2 r⁻⁶.
+-/
+
+namespace LJWitness
+
+abbrev V3 := Int × Int × Int
+
+def nrm (z : V3) : Int := z.1 * z.1 + z.2.1 * z.2.1 + z.2.2 * z.2.2
+def dot (z w : V3) : Int := z.1 * w.1 + z.2.1 * w.2.1 + z.2.2 * w.2.2
+def scale (k : Int) (z : V3) : V3 := (k * z.1, k * z.2.1, k * z.2.2)
+def sub3 (z w : V3) : V3 := (z.1 - w.1, z.2.1 - w.2.1, z.2.2 - w.2.2)
+
+/-- integer square root by bisection (only used to choose candidates; every use is
+re-checked, so its correctness is never assumed) -/
+def isqrtGo : Nat → Nat → Nat → Nat → Nat
+  | 0, _, lo, _ => lo
+  | fuel + 1, n, lo, hi =>
+    if hi ≤ lo + 1 then lo else
+      let mid := (lo + hi) / 2
+      if mid * mid ≤ n then isqrtGo fuel n mid hi else isqrtGo fuel n lo mid
+def isqrt (n : Nat) : Nat := isqrtGo 200 n 0 (n + 1)
+
+/-- candidate third coordinates for given a, b (any list would be sound; the filter in
+`labels` decides membership) -/
+def crange (Q : Nat) (a b : Int) : List Int :=
+  let s := 2 * (Q : Int) - a * a - b * b
+  if s < 0 then [] else
+    let m := isqrt s.toNat
+    (List.range (2 * m + 1)).map fun i : Nat => (i : Int) - (m : Int)
+
+/-- Labels z with |z₁|,|z₂| ≤ L, even coordinate sum and 2 ≤ |z|² ≤ 2Q.  The redundant
+test `|z|² even` is kept so that evenness of |z|² needs no proof. -/
+def labels (Q L : Nat) : List V3 :=
+  let r : List Int := (List.range (2 * L + 1)).map (fun i : Nat => (i : Int) - (L : Int))
+  r.flatMap fun a : Int => r.flatMap fun b : Int =>
+    ((crange Q a b).filter fun c : Int => (a + b + c) % 2 == 0 && (a*a + b*b + c*c) % 2 == 0 &&
+        decide (2 ≤ a*a + b*b + c*c) && decide (a*a + b*b + c*c ≤ 2 * (Q : Int))).map
+      fun c => (a, b, c)
+
+/-- shell index q = |z|²/2 -/
+def sh (z : V3) : Nat := (nrm z).toNat / 2
+
+def orStep (m : Nat) (z : V3) : Nat := m ||| 2 ^ sh z
+
+/-- bit q is set iff shell q is occupied -/
+def occMask (Q L : Nat) : Nat := (labels Q L).foldl orStep 0
+
+/-- occupied shells, increasing -/
+def shells (Q L : Nat) : List Nat := (List.range (Q + 1)).filter fun q => (occMask Q L).testBit q
+
+/-- multipliers: m₁ = 1 and m_q = max(0, max{m_p (q-p-1)/(q-p+1) : p < q occupied,
+(q-p-1)² ≤ 4p}) (definition in the parent record). -/
+def multsAux : List Nat → List (Nat × Rat) → List (Nat × Rat)
+  | [], acc => acc
+  | q :: qs, acc =>
+    let m : Rat := if q == 1 then 1 else
+      acc.foldl (fun best pm =>
+        let p := pm.1
+        if (q - p - 1) * (q - p - 1) ≤ 4 * p then
+          max best (pm.2 * ((q - p - 1 : Nat) : Rat) / ((q - p + 1 : Nat) : Rat))
+        else best) 0
+    multsAux qs ((q, m) :: acc)
+
+def mults (Q L : Nat) : List (Nat × Rat) := multsAux (shells Q L) []
+
+/-- λ_q = d₀ + h m_q -/
+def lam (ms : List (Nat × Rat)) (d0 h : Rat) (q : Nat) : Rat := d0 + h * (ms.lookup q).getD 0
+
+/-- integer scale k_q from a table -/
+def kOf (kL : List (Nat × Int)) (q : Nat) : Int := (kL.lookup q).getD 0
+
+/-- integer point P = k_q z -/
+def pt (kL : List (Nat × Int)) (z : V3) : V3 := scale (kOf kL (sh z)) z
+
+/-- Lennard-Jones potential as a function of the squared distance s -/
+def V (s : Rat) : Rat := 1 / (s * s * s * s * s * s) - 2 / (s * s * s)
+
+/-- central half-sum S/2 = ½ Σ_x V(|x|²) with |x|² = |P|²/(2D²), summed over all points -/
+def halfS (Q L : Nat) (kL : List (Nat × Int)) (D : Nat) : Rat :=
+  ((labels Q L).map fun z => V ((nrm (pt kL z) : Rat) / (2 * (D : Rat) * (D : Rat)))).sum / 2
+
+/-- the value of one term of `halfS` on shell q -/
+def Wq (kL : List (Nat × Int)) (D : Nat) (q : Nat) : Rat :=
+  V (((kOf kL q * kOf kL q * (2 * (q : Int)) : Int) : Rat) / (2 * (D : Rat) * (D : Rat)))
+
+/-- entry q of a packed table of 128-bit fields (offset 2^127) -/
+def Gp (T : Nat) (q : Nat) : Int := (((T >>> (128 * q)) % 2 ^ 128 : Nat) : Int) - 2 ^ 127
+
+def allPairs {α} (f : α → α → Bool) : List α → Bool
+  | [] => true
+  | x :: xs => xs.all (f x) && allPairs f xs
+
+/-- finite check for an ordered pair of table entries (p, k_p), (q, k_q); see `pair_bound` -/
+def spCheck (thr : Int) (e1 e2 : Nat × Int) : Bool :=
+  let p := e1.1
+  let q := e2.1
+  let r := isqrt (4 * p * q)
+  decide (0 ≤ e1.2) && decide (0 ≤ e2.2) &&
+  decide (4 * p * q < (r + 1) * (r + 1)) &&
+  decide (thr ≤ 2 * (e1.2 * e1.2 * p + e2.2 * e2.2 * q - e1.2 * e2.2 * min ((p : Int) + q - 1) (r : Int)))
+
+/-- symmetric version: pairs with p > q are covered by the swapped pair -/
+def spOK (thr : Int) (e1 e2 : Nat × Int) : Bool := decide (e2.1 < e1.1) || spCheck thr e1 e2
+
+/-! ## The reduction lemma (proved, not computed) -/
+
+theorem sq_nonneg' (a : Int) : 0 ≤ a * a := by
+  rcases Int.le_total 0 a with h | h
+  · exact Int.mul_nonneg h h
+  · have h' : 0 ≤ -a := by omega
+    have := Int.mul_nonneg h' h'
+    have e : -a * -a = a * a := by grind
+    omega
+
+theorem sq_pos_of_ne (a : Int) (h : a ≠ 0) : 1 ≤ a * a := by
+  rcases Int.lt_or_gt_of_ne h with h | h
+  · have h' : 0 < -a := by omega
+    have := Int.mul_pos h' h'
+    have e : -a * -a = a * a := by grind
+    omega
+  · have := Int.mul_pos h h
+    omega
+
+theorem nrm_pos (v : V3) (h : v ≠ (0, 0, 0)) : 1 ≤ nrm v := by
+  obtain ⟨a, b, c⟩ := v
+  unfold nrm
+  simp only
+  have ha := sq_nonneg' a
+  have hb := sq_nonneg' b
+  have hc := sq_nonneg' c
+  by_cases h1 : a = 0
+  · by_cases h2 : b = 0
+    · have h3 : c ≠ 0 := by
+        intro h3; apply h; subst h1; subst h2; subst h3; rfl
+      have := sq_pos_of_ne c h3
+      omega
+    · have := sq_pos_of_ne b h2
+      omega
+  · have := sq_pos_of_ne a h1
+    omega
+
+/-- Cauchy–Schwarz via Lagrange's identity -/
+theorem dot_sq_le (z w : V3) : dot z w * dot z w ≤ nrm z * nrm w := by
+  obtain ⟨a, b, c⟩ := z
+  obtain ⟨x, y, t⟩ := w
+  unfold dot nrm
+  simp only
+  have e : (a * a + b * b + c * c) * (x * x + y * y + t * t)
+      - (a * x + b * y + c * t) * (a * x + b * y + c * t)
+      = (a * y - b * x) * (a * y - b * x) + (a * t - c * x) * (a * t - c * x)
+        + (b * t - c * y) * (b * t - c * y) := by grind
+  have h1 := sq_nonneg' (a * y - b * x)
+  have h2 := sq_nonneg' (a * t - c * x)
+  have h3 := sq_nonneg' (b * t - c * y)
+  omega
+
+theorem nrm_sub (z w : V3) : nrm (sub3 z w) = nrm z + nrm w - 2 * dot z w := by
+  obtain ⟨a, b, c⟩ := z
+  obtain ⟨x, y, t⟩ := w
+  unfold nrm sub3 dot
+  simp only
+  grind
+
+theorem nrm_scale (k : Int) (z : V3) : nrm (scale k z) = k * k * nrm z := by
+  obtain ⟨a, b, c⟩ := z
+  unfold nrm scale
+  simp only
+  grind
+
+theorem nrm_sub_scale (k l : Int) (z w : V3) :
+    nrm (sub3 (scale k z) (scale l w)) = k * k * nrm z + l * l * nrm w - 2 * (k * l) * dot z w := by
+  obtain ⟨a, b, c⟩ := z
+  obtain ⟨x, y, t⟩ := w
+  unfold nrm sub3 dot scale
+  simp only
+  grind
+
+theorem sub3_eq_zero (z w : V3) (h : sub3 z w = (0, 0, 0)) : z = w := by
+  obtain ⟨a, b, c⟩ := z
+  obtain ⟨x, y, t⟩ := w
+  unfold sub3 at h
+  simp only [Prod.mk.injEq] at h
+  obtain ⟨h1, h2, h3⟩ := h
+  have : a = x := by omega
+  have : b = y := by omega
+  have : c = t := by omega
+  subst_vars
+  rfl
+
+/-- For distinct labels z ≠ w with |z|² = 2p, |w|² = 2q, any r ≥ 0 with 4pq < (r+1)² and
+k, l ≥ 0:  |k z − l w|² ≥ 2 (k² p + l² q − k l · min(p+q−1, r)). -/
+theorem pair_bound (z w : V3) (hne : z ≠ w) (p q r k l : Int)
+    (hp : nrm z = 2 * p) (hq : nrm w = 2 * q) (hr0 : 0 ≤ r) (hr : 4 * p * q < (r + 1) * (r + 1))
+    (hk : 0 ≤ k) (hl : 0 ≤ l) :
+    2 * (k * k * p + l * l * q - k * l * min (p + q - 1) r) ≤ nrm (sub3 (scale k z) (scale l w)) := by
+  have hpos : 1 ≤ nrm (sub3 z w) := nrm_pos _ (fun h => hne (sub3_eq_zero z w h))
+  rw [nrm_sub] at hpos
+  have hc1 : dot z w ≤ p + q - 1 := by omega
+  have hcs := dot_sq_le z w
+  have hc2 : dot z w ≤ r := by
+    apply Classical.byContradiction
+    intro hlt
+    have hge : r + 1 ≤ dot z w := by omega
+    have h0 : 0 ≤ r + 1 := by omega
+    have := Int.mul_le_mul hge hge h0 (by omega)
+    rw [hp, hq] at hcs
+    have e : 2 * p * (2 * q) = 4 * p * q := by grind
+    omega
+  have hm : dot z w ≤ min (p + q - 1) r := Int.le_min.mpr ⟨hc1, hc2⟩
+  have hkl : 0 ≤ k * l := Int.mul_nonneg hk hl
+  have hmul := Int.mul_le_mul_of_nonneg_left hm hkl
+  rw [nrm_sub_scale, hp, hq]
+  have e1 : k * k * (2 * p) = 2 * (k * k * p) := by grind
+  have e2 : l * l * (2 * q) = 2 * (l * l * q) := by grind
+  have e3 : 2 * (k * l) * dot z w = 2 * (k * l * dot z w) := by grind
+  omega
+
+/-! ## Membership facts -/
+
+theorem mem_labels {Q L : Nat} {z : V3} (h : z ∈ labels Q L) :
+    nrm z % 2 = 0 ∧ 2 ≤ nrm z ∧ nrm z ≤ 2 * (Q : Int) := by
+  unfold labels at h
+  simp only [List.mem_flatMap, List.mem_map, List.mem_filter, Bool.and_eq_true, beq_iff_eq,
+    decide_eq_true_eq] at h
+  obtain ⟨a, _, b, _, c, ⟨_, ⟨⟨_, h2⟩, h3⟩, h4⟩, rfl⟩ := h
+  unfold nrm
+  exact ⟨h2, h3, h4⟩
+
+theorem nrm_eq_two_sh {Q L : Nat} {z : V3} (h : z ∈ labels Q L) : nrm z = 2 * ((sh z : Nat) : Int) := by
+  have := mem_labels h
+  unfold sh
+  omega
+
+theorem testBit_foldl (l : List V3) (q : Nat) :
+    ∀ m : Nat, (m.testBit q = true ∨ ∃ z ∈ l, sh z = q) → (l.foldl orStep m).testBit q = true := by
+  induction l with
+  | nil =>
+    intro m h
+    rcases h with h | ⟨z, hz, _⟩
+    · exact h
+    · simp at hz
+  | cons x xs ih =>
+    intro m h
+    simp only [List.foldl_cons]
+    apply ih
+    rcases h with h | ⟨z, hz, hzq⟩
+    · left; simp [orStep, Nat.testBit_or, h]
+    · rcases List.mem_cons.mp hz with hzx | hzx
+      · left; subst hzx; subst hzq; simp [orStep, Nat.testBit_or, Nat.testBit_two_pow_self]
+      · right; exact ⟨z, hzx, hzq⟩
+
+theorem sh_mem_shells {Q L : Nat} {z : V3} (h : z ∈ labels Q L) : sh z ∈ shells Q L := by
+  have hm := mem_labels h
+  unfold shells
+  rw [List.mem_filter, List.mem_range]
+  refine ⟨?_, ?_⟩
+  · unfold sh; omega
+  · exact testBit_foldl _ _ 0 (Or.inr ⟨z, h, rfl⟩)
+
+theorem mem_lookup (kL : List (Nat × Int)) (q : Nat) (h : q ∈ kL.map Prod.fst) :
+    (q, kOf kL q) ∈ kL := by
+  induction kL with
+  | nil => simp at h
+  | cons e t ih =>
+    obtain ⟨a, b⟩ := e
+    simp only [List.map_cons, List.mem_cons] at h
+    by_cases hq : q = a
+    · subst hq
+      have e1 : kOf ((q, b) :: t) q = b := by simp [kOf, List.lookup]
+      rw [e1]
+      exact List.mem_cons_self
+    · have h' : q ∈ t.map Prod.fst := by
+        rcases h with h1 | h1
+        · exact absurd h1 hq
+        · exact h1
+      have hb : (q == a) = false := by simp [hq]
+      have e1 : kOf ((a, b) :: t) q = kOf t q := by
+        simp [kOf, List.lookup, hb]
+      rw [e1]
+      exact List.mem_cons_of_mem _ (ih h')
+
+/-! ## From finite checks to statements about all points -/
+
+theorem nrm_sub_comm (x y : V3) : nrm (sub3 x y) = nrm (sub3 y x) := by
+  obtain ⟨a, b, c⟩ := x
+  obtain ⟨u, v, t⟩ := y
+  unfold nrm sub3
+  simp only
+  grind
+
+theorem bound_of_spCheck {Q L : Nat} (kL : List (Nat × Int)) (thr : Int) {z w : V3}
+    (hz : z ∈ labels Q L) (hw : w ∈ labels Q L) (hne : z ≠ w)
+    (hc : spCheck thr (sh z, kOf kL (sh z)) (sh w, kOf kL (sh w)) = true) :
+    thr ≤ nrm (sub3 (pt kL z) (pt kL w)) := by
+  unfold spCheck at hc
+  simp only [Bool.and_eq_true, decide_eq_true_eq] at hc
+  obtain ⟨⟨⟨hk, hl⟩, hr⟩, hb⟩ := hc
+  have hr' : 4 * ((sh z : Nat) : Int) * ((sh w : Nat) : Int)
+      < ((isqrt (4 * sh z * sh w) : Nat) + 1 : Int) * ((isqrt (4 * sh z * sh w) : Nat) + 1 : Int) := by
+    have := Int.ofNat_lt.mpr hr
+    simpa [Int.natCast_mul, Int.natCast_add] using this
+  have := pair_bound z w hne (sh z) (sh w) (isqrt (4 * sh z * sh w)) (kOf kL (sh z)) (kOf kL (sh w))
+    (nrm_eq_two_sh hz) (nrm_eq_two_sh hw) (by omega) hr' hk hl
+  unfold pt
+  omega
+
+/-- Spacing from the finite table-pair check: distinct labels give |P − P'|² ≥ thr. -/
+theorem spacing_of_check (Q L : Nat) (kL : List (Nat × Int)) (thr : Int)
+    (hS : kL.map Prod.fst = shells Q L)
+    (hsp : kL.all (fun e1 => kL.all (fun e2 => spOK thr e1 e2)) = true) :
+    ∀ z ∈ labels Q L, ∀ w ∈ labels Q L, z ≠ w → thr ≤ nrm (sub3 (pt kL z) (pt kL w)) := by
+  intro z hz w hw hne
+  have mz := mem_lookup kL (sh z) (hS ▸ sh_mem_shells hz)
+  have mw := mem_lookup kL (sh w) (hS ▸ sh_mem_shells hw)
+  rw [List.all_eq_true] at hsp
+  have hzw := hsp _ mz
+  have hwz := hsp _ mw
+  rw [List.all_eq_true] at hzw hwz
+  have c1 := hzw _ mw
+  have c2 := hwz _ mz
+  unfold spOK at c1 c2
+  simp only [Bool.or_eq_true, decide_eq_true_eq] at c1 c2
+  by_cases hlt : sh w < sh z
+  · rcases c2 with h | h
+    · omega
+    · rw [nrm_sub_comm]
+      exact bound_of_spCheck kL thr hw hz (Ne.symm hne) h
+  · rcases c1 with h | h
+    · exact absurd h hlt
+    · exact bound_of_spCheck kL thr hz hw hne h
+
+theorem all_split {α} (l : List α) (f : α → Bool) (n : Nat)
+    (h1 : (l.take n).all f = true) (h2 : (l.drop n).all f = true) : l.all f = true := by
+  rw [← List.take_append_drop n l, List.all_append, h1, h2]
+  rfl
+
+theorem nrm_pt {Q L : Nat} (kL : List (Nat × Int)) {z : V3} (h : z ∈ labels Q L) :
+    nrm (pt kL z) = kOf kL (sh z) * kOf kL (sh z) * (2 * ((sh z : Nat) : Int)) := by
+  unfold pt
+  rw [nrm_scale, nrm_eq_two_sh h]
+
+/-- Distance to the centre from a per-shell check. -/
+theorem centre_of_check (Q L : Nat) (kL : List (Nat × Int)) (thr : Int)
+    (hS : kL.map Prod.fst = shells Q L)
+    (hc : (kL.map Prod.fst).all (fun q => decide (thr ≤ kOf kL q * kOf kL q * (2 * (q : Int)))) = true) :
+    ∀ z ∈ labels Q L, thr ≤ nrm (pt kL z) := by
+  intro z hz
+  rw [nrm_pt kL hz]
+  rw [List.all_eq_true] at hc
+  have := hc _ (hS ▸ sh_mem_shells hz)
+  simpa using this
+
+theorem sum_le_of_pointwise (l : List V3) (f : V3 → Rat) (g : V3 → Int) (c : Rat)
+    (h : ∀ z ∈ l, f z * c ≤ (g z : Rat)) : (l.map f).sum * c ≤ (((l.map g).sum : Int) : Rat) := by
+  induction l with
+  | nil => simp
+  | cons x xs ih =>
+    simp only [List.map_cons, List.sum_cons]
+    rw [Rat.add_mul, Rat.intCast_add]
+    have h1 := h x List.mem_cons_self
+    have h2 := ih (fun z hz => h z (List.mem_cons_of_mem _ hz))
+    grind
+
+/-- Upper bound on the central half-sum from a per-shell certificate (packed table T of
+integers G_q ≥ c·W_q) and one integer sum over all points. -/
+theorem energy_of_check (Q L : Nat) (kL : List (Nat × Int)) (D T : Nat) (c ub : Rat) (B : Int)
+    (hS : kL.map Prod.fst = shells Q L) (hc : 0 < c)
+    (hW : (kL.map Prod.fst).all (fun q => decide (Wq kL D q * c ≤ (Gp T q : Rat))) = true)
+    (hB : ((labels Q L).map (fun z => Gp T (sh z))).sum < B)
+    (hub : (B : Rat) ≤ 2 * ub * c) :
+    halfS Q L kL D < ub := by
+  have hpt : ∀ z ∈ labels Q L,
+      V ((nrm (pt kL z) : Rat) / (2 * (D : Rat) * (D : Rat))) * c ≤ (Gp T (sh z) : Rat) := by
+    intro z hz
+    rw [nrm_pt kL hz]
+    rw [List.all_eq_true] at hW
+    have := hW _ (hS ▸ sh_mem_shells hz)
+    simpa [Wq] using this
+  have hsum := sum_le_of_pointwise _ _ _ c hpt
+  have hB' : ((((labels Q L).map (fun z => Gp T (sh z))).sum : Int) : Rat) < (B : Rat) :=
+    Rat.intCast_lt_intCast.mpr hB
+  unfold halfS
+  generalize ((labels Q L).map fun z => V ((nrm (pt kL z) : Rat) / (2 * (D : Rat) * (D : Rat)))).sum = s at hsum
+  have hlt : s * c < 2 * ub * c := Std.lt_of_le_of_lt hsum (Std.lt_of_lt_of_le hB' hub)
+  have hs : s < 2 * ub := by
+    apply Classical.byContradiction
+    intro hn
+    have hge : 2 * ub ≤ s := Rat.not_lt.mp hn
+    have h2 := Rat.mul_le_mul_of_nonneg_right hge (Rat.le_of_lt hc)
+    exact Rat.lt_irrefl (Std.lt_of_le_of_lt h2 hlt)
+  grind
+
+/-- semantics of `allPairs` -/
+theorem allPairs_pairwise {α} (f : α → α → Bool) (l : List α) (h : allPairs f l = true) :
+    l.Pairwise (fun x y => f x y = true) := by
+  induction l with
+  | nil => exact List.Pairwise.nil
+  | cons x xs ih =>
+    unfold allPairs at h
+    simp only [Bool.and_eq_true, List.all_eq_true] at h
+    exact List.Pairwise.cons h.1 (ih h.2)
+
+/-! ## Duplicate-freeness: a strictly lex-increasing list has no repeated label -/
+
+def lexLt (x y : V3) : Bool :=
+  decide (x.1 < y.1 ∨ (x.1 = y.1 ∧ (x.2.1 < y.2.1 ∨ (x.2.1 = y.2.1 ∧ x.2.2 < y.2.2))))
+
+def chainLt : List V3 → Bool
+  | x :: y :: t => lexLt x y && chainLt (y :: t)
+  | _ => true
+
+theorem lexLt_trans {x y z : V3} (h1 : lexLt x y = true) (h2 : lexLt y z = true) :
+    lexLt x z = true := by
+  simp only [lexLt, decide_eq_true_eq] at *
+  omega
+
+theorem lexLt_ne {x y : V3} (h : lexLt x y = true) : x ≠ y := by
+  intro e
+  subst e
+  simp only [lexLt, decide_eq_true_eq] at h
+  omega
+
+theorem chainLt_tail {x : V3} {l : List V3} (h : chainLt (x :: l) = true) : chainLt l = true := by
+  cases l with
+  | nil => rfl
+  | cons y t =>
+    simp only [chainLt, Bool.and_eq_true] at h
+    exact h.2
+
+theorem chainLt_head {x : V3} {l : List V3} (h : chainLt (x :: l) = true) :
+    ∀ y ∈ l, lexLt x y = true := by
+  induction l generalizing x with
+  | nil => intro y hy; cases hy
+  | cons y t ih =>
+    simp only [chainLt, Bool.and_eq_true] at h
+    intro w hw
+    cases hw with
+    | head => exact h.1
+    | tail _ hw => exact lexLt_trans h.1 (ih h.2 w hw)
+
+theorem nodup_of_chainLt (l : List V3) (h : chainLt l = true) : l.Nodup := by
+  induction l with
+  | nil => exact List.nodup_nil
+  | cons x t ih =>
+    exact List.nodup_cons.mpr ⟨fun hx => lexLt_ne (chainLt_head h x hx) rfl, ih (chainLt_tail h)⟩
+
+end LJWitness
+
+namespace LJWitness
+
+/-! ## Witness 1: Q = 15, d0 = 972/1000, h = 21/1000 -/
+
+def D1 : Nat := 600000
+def kL1 : List (Nat × Int) := [(1, 595800), (2, 583200), (3, 587400), (4, 589500), (5, 584600), (6, 585300), (7, 586350), (8, 586980), (9, 587400), (10, 584775), (11, 585090), (12, 585468), (13, 585720), (15, 586200)]
+/-- thr = 2 (D d0)^2 -/
+def thr1 : Int := 680244480000
+/-- packed certificate table, G_q ≥ 10^30 W_q -/
+def T1 : Nat := 16158503035590803316013298381138261625027417556385004521445584188075925479334056291983658346689565348278737758922704194683042030671990168143304548044655916940099833267833064385773140147062077106165680826561788308020171283461429251807731840082623078939543770186395275878683139955547495241806373976475384958674652670943767390326936720427658075961373951504934348122237243081444874213236469997558957880036639528153289644592205968709332080473682350973135760442590454675674878294714822051942602991300628190246365023476695547690258722489108335297529758847855170336919970192720374476293725779754100125487044961221325810040832
+
+/-- the table k_q = D λ_q is exact and covers exactly the occupied shells -/
+theorem w1_table : kL1.map Prod.fst = shells 15 5 ∧
+    kL1.all (fun e => decide ((e.2 : Rat) = (D1 : Rat) * lam (mults 15 5) (972/1000) (21/1000) e.1)) = true := by
+  decide +kernel
+
+theorem w1_thr : (thr1 : Rat) = 2 * (D1 : Rat) * (D1 : Rat) * ((972/1000) * (972/1000)) := by decide +kernel
+
+theorem w1_count : (labels 15 5).length = 368 := by decide +kernel
+
+/-- no label is listed twice, so list sums are sums over a finite point set -/
+theorem w1_nodup : (labels 15 5).Nodup := nodup_of_chainLt _ (by decide +kernel)
+
+/-- every point is at distance ≥ d0 from the centre -/
+theorem w1_centre : ∀ z ∈ labels 15 5, thr1 ≤ nrm (pt kL1 z) :=
+  centre_of_check 15 5 kL1 thr1 w1_table.1 (by decide +kernel)
+
+/-- the shell-pair check, split into four kernel runs to bound memory -/
+def F1 : Nat × Int → Bool := fun e1 => kL1.all (fun e2 => spOK thr1 e1 e2)
+theorem w1_sp1 : (kL1.take 4).all F1 = true := by decide +kernel
+theorem w1_sp2 : ((kL1.drop 4).take 4).all F1 = true := by decide +kernel
+theorem w1_sp3 : (((kL1.drop 4).drop 4).take 4).all F1 = true := by decide +kernel
+theorem w1_sp4 : (((kL1.drop 4).drop 4).drop 4).all F1 = true := by decide +kernel
+theorem w1_shellpairs : kL1.all (fun e1 => kL1.all (fun e2 => spOK thr1 e1 e2)) = true :=
+  all_split _ F1 4 w1_sp1 (all_split _ F1 4 w1_sp2 (all_split _ F1 4 w1_sp3 w1_sp4))
+
+/-- all pairs of distinct points are at distance ≥ d0 -/
+theorem w1_spacing : ∀ z ∈ labels 15 5, ∀ w ∈ labels 15 5, z ≠ w →
+    thr1 ≤ nrm (sub3 (pt kL1 z) (pt kL1 w)) :=
+  spacing_of_check 15 5 kL1 thr1 w1_table.1 w1_shellpairs
+
+theorem w1_Wcheck :
+    (kL1.map Prod.fst).all (fun q => decide (Wq kL1 D1 q * (10 ^ 30 : Rat) ≤ (Gp T1 q : Rat))) = true := by
+  decide +kernel
+
+set_option maxRecDepth 200000 in
+theorem w1_Bsum : ((labels 15 5).map (fun z => Gp T1 (sh z))).sum < -17234 * 10 ^ 27 := by
+  decide +kernel
+
+/-- the central half-sum is below -8.617 -/
+theorem w1_energy : halfS 15 5 kL1 D1 < -8617/1000 :=
+  energy_of_check 15 5 kL1 D1 T1 (10 ^ 30) (-8617/1000) (-17234 * 10 ^ 27) w1_table.1
+    (by decide +kernel) w1_Wcheck w1_Bsum (by decide +kernel)
+
+/-- witness 1, second path: the exact rational value of S/2, enclosed to 1e-12 -/
+theorem w1_bracket : -8622577232132/1000000000000 < halfS 15 5 kL1 D1 ∧
+    halfS 15 5 kL1 D1 < -8622577232131/1000000000000 := by decide +kernel
+
+/-- witness 1, second path: all 368·367/2 = 67528 neighbour–neighbour pairs checked directly
+(the 368 centre–neighbour pairs are `w1_centre`) -/
+theorem w1_pairs_direct :
+    allPairs (fun x y => decide (thr1 ≤ nrm (sub3 x y))) ((labels 15 5).map (pt kL1)) = true := by
+  decide +kernel
+
+end LJWitness
+
+#print axioms LJWitness.w1_table
+#print axioms LJWitness.w1_nodup
+#print axioms LJWitness.w1_centre
+#print axioms LJWitness.w1_spacing
+#print axioms LJWitness.w1_energy
+#print axioms LJWitness.w1_bracket
+#print axioms LJWitness.w1_pairs_direct
+
+namespace LJWitness
+
+/-! ## Witness 2: Q = 220, d0 = 981/1000, h = 13/1000 -/
+
+def D2 : Nat := 16891200347232044553307782552566208000000000
+def kL2 : List (Nat × Int) := [(1, 16789853145148652285987935857250810752000000), (2, 16570267540634635706794934684067450048000000), (3, 16643462742139307899859268408461903616000000), (4, 16680060342891643996391435270659130400000000), (5, 16594665941136193104483045925532267904000000), (6, 16606865141386971803327101546264676832000000), (7, 16625163941763139851593184977363290224000000), (8, 16636143221988840680552835036022458259200000), (9, 16643462742139307899859268408461903616000000), (10, 16597715741198887779194059830715370136000000), (11, 16603205381311738193673884860044954153600000), (12, 16609792949447158691049674895240454974720000), (13, 16614184661537439022633534918704122188800000), (15, 16622549827423687273269458772920631168000000), (16, 16625163941763139851593184977363290224000000), (17, 16596617813176317696298094824849453332480000), (18, 16599545621236504584020668173825231475200000), (19, 16601636912708066646679649137379358720000000), (20, 16605122398494003417777950743302904128000000), (21, 16607612031198243968562451890391150848000000), (22, 16609479255726424381650827750707335888000000), (23, 16611439841481013815393622404039330180000000), (24, 16612964741512361152749129356630881296000000), (25, 16614184661537439022633534918704122188800000), (26, 16595163867677041214639946154949917248000000), (27, 16596942176751498750914589831441522048000000), (28, 16598275908557341903120572588810225648000000), (29, 16599676326953477212936854484047364428000000), (31, 16602290441292929791260580688490023484000000), (32, 16603476474650644386981530540505674352000000), (33, 16604425301336816063558290422118195046400000), (34, 16605401237356878359465814871776787760640000), (35, 16606199730464202056117425785133818163200000), (36, 16606865141386971803327101546264676832000000), (37, 16593141041104845767127538972940716788000000), (38, 16594284716128356270144169187384380125000000), (39, 16595174241146642216934881576396118276000000), (40, 16596096711535975791384509239074957840000000), (41, 16596834687847442650944211369218029491200000), (42, 16597593749196379992205619274508046046720000), (43, 16598374498012429828931638834234920218112000), (44, 16599013292498288786252927564920544540160000), (45, 16599666605040644538058791039485387596800000), (47, 16600765541261582453905073735898472368000000), (48, 16601234741271227788475998952080488096000000), (49, 16601636912708066646679649137379358720000000), (50, 16591521258404881262114356032187913602560000), (51, 16592128507484031135123482356419926846976000), (52, 16592753106536871004504298004201426184089600), (53, 16593264142125558170361328988749925641728000), (54, 16593786792159442771806019768401800087040000), (55, 16594321320603188386919908065773035315200000), (57, 16595220450238501227157775726474650128000000), (58, 16595682541157091329386717227259968648000000), (59, 16596073541165129108195821574078315088000000), (60, 16596470556557905929755835218540020704000000), (61, 16596810855466000348235846913792911232000000), (63, 16597454329764942521361687210271104230400000), (64, 16597715741198887779194059830715370136000000), (65, 16589947906063451535988094723644747084800000), (66, 16590312357275096273565745835488771104000000), (67, 16590683557583252950728168264218795568000000), (68, 16591061631971190307097302219406783448000000), (69, 16591446707736682058954753470061215548000000), (70, 16591772541076713541295673759076504248000000), (71, 16592103387237360892595685129461258928000000), (72, 16592439323338941280069542828621163680000000), (73, 16592727268568867326475706570758224896000000), (74, 16593018953347233970887145166689273920000000), (75, 16593271746821818396043725283162849740800000), (76, 16593570502746327262137865420813439347200000), (77, 16593829424547568279419453540110617006080000), (79, 16594284716128356270144169187384380125000000), (80, 16594486541132505182441221578168556008000000), (81, 16594665941136193104483045925532267904000000), (82, 16588464079470240028295560055228957448000000), (83, 16588744026221557017857108137862211408000000), (84, 16589028279845971191873449267920592352000000), (85, 16589271925809754769601741665113490304000000), (86, 16589518736006834237949882015516685632000000), (87, 16589768751531148504588257954886156224000000), (88, 16589985431652220869008183769006364070400000), (89, 16590241508158942754231732458421155161600000), (90, 16590463441131435054758807989247307440640000), (91, 16590687840025843936402851025971528078336000), (92, 16590884189058451707841388683105221136320000), (93, 16591082426062526861697604586942122781400000), (95, 16591459166070271497985435716405917763000000), (96, 16591637246956285244129893708274308248000000), (97, 16591795541077186351813856367712877568000000), (98, 16591955007747131171406589120925065920000000), (99, 16592097688451818641568507900114918656000000), (100, 16592226101086037364714234801385786118400000), (101, 16587168590078280131549148185443662067200000), (102, 16587388084226898890312189919227768716800000), (103, 16587578312489035147906826088507327813120000), (104, 16587770654398528475030291548556659788288000), (105, 16587965133440349505788462180384317674291200), (106, 16588135302601942907701861483233518324544000), (107, 16588307108005474707710581933225499750280000), (108, 16588480565384040467334770849082788689725000), (109, 16588633616012186725826702245427455401000000), (111, 16588966033666079051963023830248450973000000), (112, 16589123163859620592678722058367619048000000), (113, 16589262835142768628870453816695768448000000), (114, 16589403541028014057922865069530052288000000), (115, 16589545289179076119783071961274219712000000), (116, 16589672116472131648815888653887422144000000), (117, 16589799778155273069487079140530974592000000), (118, 16589914673670100348091150578510171795200000), (119, 16590030245040897198922304789653952511360000), (121, 16590229868317728123085207517993210112000000), (122, 16586052162084119832596126027080743537495000), (123, 16586203937290364872267291328455871359509375), (124, 16586337856589992848447731300257454731875000), (125, 16586472901261886605940611944090984183000000), (127, 16586766210956497481943248636580097923000000), (128, 16586904855244916488457100014332305048000000), (129, 16587028094612400049802745683445378048000000), (130, 16587152246864087193084285024181510848000000), (131, 16587277318762083130019761693367540928000000), (132, 16587403317118582740562167819362356416000000), (133, 16587516052490187655258004879462980800000000), (134, 16587629529541868918076840867590582976000000), (135, 16587743753153100715519484987219024640000000), (136, 16587846554403209333217864694884622137600000), (137, 16587949960366553883961528989065899620480000), (138, 16588053974600271049709567779095302265024000), (139, 16588148082716491342529221922455237991040000), (140, 16588233635549418881456180234600634105600000), (141, 16588328694252671702486133914762185344000000), (143, 16588494013736589652103444662869230976000000), (144, 16588566341010803755061018115166063440000000), (145, 16585056264732663068272414977636210048000000), (146, 16585165810837092900579655572403386048000000), (147, 16585276168394148139052134986391059648000000), (148, 16585387343414588971883669803445308608000000), (149, 16585499341953699736810253026551811264000000), (150, 16585599551172904105428774857752366272000000), (151, 16585700419663287450156629069421345984000000), (152, 16585801951762160158994534953535516352000000), (153, 16585904151835367556706374428992543104000000), (154, 16585996131901254214647029956903867180800000), (155, 16586088653026351970575571693802904928640000), (156, 16586181718393362066244869558566054663232000), (157, 16586275331203707515418104469592517043321600), (159, 16586445173946790805792623137846877234560000), (160, 16586522578890868102917013991692711814400000), (161, 16586608584384287321944114940410305792000000), (162, 16586686771196486611968752166517209408000000), (163, 16586758159155451181121681807745251840000000), (164, 16586837061636412020711761937523614528000000), (165, 16586909103032071917728791621234293504000000), (166, 16586975140978093489994402164635749232000000), (167, 16587041440979456417705511162574512324000000), (168, 16587102436980710311199731440678174368640000), (169, 16587158740981867751348242466620016256000000), (170, 16584166750590841795605103346223088320000000), (171, 16584258192761606309347275508474112256000000), (172, 16584340490715294371715230454500033798400000), (173, 16584423272774592363861820429620225467520000), (175, 16584590300617489430299876071116194201708800), (176, 16584674552146800334555787491040010343789440), (177, 16584750779720938771739707347161558281862400), (178, 16584827410615575295892854292468934515904000), (179, 16584904446964680796364271856534550835840000), (180, 16584974480009322160429196914776020217600000), (181, 16585052294503368120501335868377652864000000), (182, 16585123034952500811476007644379137088000000), (183, 16585194113872681984225677849930867648000000), (185, 16585330741545341446719323096300326848000000), (186, 16585396233723214080371168263310035008000000), (187, 16585462010649686160256282322350220160000000), (188, 16585522306165618900150970209803723216000000), (189, 16585582840949472008061113207921724300000000), (191, 16585699528951870760832665044293947341920000), (192, 16585755645273024342847347700149316422988800), (193, 16585807444954089187783977844015810959360000), (194, 16585859417878234517151834175654434240000000), (195, 16585907540956146859159108556801307648000000), (196, 16585952226671351176737291910723404384000000), (197, 16583371423617481336983062331628786069113600), (198, 16583440756331676287407338139287840757056000), (199, 16583510455885628883071954030585303141760000), (200, 16583573819116494879130695749946632582400000), (201, 16583644222706345985862630993681443072000000), (202, 16583708225969846991982572124349452608000000), (203, 16583772535469058529232273738896256448000000), (204, 16583837152669223231731973925761466048000000), (205, 16583896150982417090536048009421005248000000), (207, 16584020897987888773682419756106163648000000), (208, 16584080695193772482668887082506331968000000), (209, 16584140752387507859955295571195196672000000), (210, 16584195804815098622467836685826655984000000), (211, 16584251075704703634037967249325700452000000), (212, 16584306565923235649622264997600534779000000), (213, 16584357616924285103959818926013382359840000), (214, 16584413529925434506329520847608405900760000), (215, 16584464969886491956509646615475827558406400), (216, 16584516596901953251963154658862767112989696), (217, 16584564252608532909304854391219942086451200), (218, 16584612067698746612323282216327475504640000), (219, 16584660042705649993278226522455435456000000), (220, 16584704464008338308977249028129472448000000)]
+/-- thr = 2 (D d0)^2 -/
+def thr2 : Int := 549147532736419637008921779487970303414835342435195688794379758345950404608000000000000
+/-- packed certificate table, G_q ≥ 10^30 W_q -/
+def T2 : Nat := 17198372338654863594232392975112794209779737337025598141204132024300782407364542225169685605687792333182307895679906781454431768160963261963404128450829261429278448031821138829300264152502960112602098539299879254068890003904023885345367573841586263927095931285636378004856714860110969993822642491208956579520290651336992802195582327611923936517398590703947674741379875435870526768185674751559207422400689280759977187604811886814983937083964673161026774191636500809731023548233097274995274873887200256275960466552710236818384339263773381556115161166577504635459705098256990603794338126287822574954726908491080771163469091455437446883917008689731400294942129629020618748548248584739004079697672532968400072885486717608815738313812803466950069463898737804075809026433168557651422219502237815602796988807492686058406484720681844880868142217827605720524733352070569508184515201017694653860654218719093870878417483877800921648846310555952174271888450994993694779688672791985457802075707232355595741131882421242291238325098179556094713402792921269834284495298399364969802081153851969056892073475959147603935464493333888326365826450349169779436443682639861490304538598794344941154136201915725681585842099122016889174415336479995021631548117709633146950137427920017776165803879246881082272739705466773918286987496505581815621872419048058547861382085088503466254636021556361074099376632512482080272536794442274673008182043462239254321592082058774328403720015513658266028924067943702251409005069162457245532012680893974456839863865475646054447567649420330197163164414897111094934182605906504658957613330468098595757609359766834185919779463563468576918911028641106109147532724496153290478692724517522689220678778214328411030289874045382242385581645168342727137402978893511649883308178252746877476697445361456606954988355954170640601736338597906058094253595234231230976765288831754316804717294631573198921020656614865033263562176256273508782968680868944766379036979718918914413100318301169857857773720744470181543074472396773618886567119039001596138761902848013964832854350028393342336749919018009739646032327267636079060765125400751782893002556705049112449916423112512057171750522186465884079528691351187157594013744659053609404949183384865448944616199587752619203505489868378165520660784174743923042418518162350104336094707285797544017268594928874260743235950614102550346070568520783855110635216671325096156662556313782040697152601405871046383490812370475339471025899783038237429260160077080412074409393492991392508779484360813081164532188404640790092131840701481730954106371665590036223223364928287577129273554859879305596407811755524228798582773180059179749684023292408704498622799632260324204698429083414306506149476298382250479314780265593160442574141162241316779987336586474260686410825556215805455597981293770016839922158312189700010497304268305804287681547920880115020035192748648352857588240832235161844086553416298288846283673192992826396105318580980706862301556527017336534888760496023496289041652433382988298913656798550287289671931309055459521956086719418588642515805569700273974728409433021956289175891766877847258735681413612877709708788357876766332278561777738347662758106355035413796869782528604512758983948699739724716473480617148769073493375747697868711316753249995275178212961515909576254294169807954123871082710760644324469985884619306782216171397508659086453190733060230027494181298473345484128158194630321596818617091287062482608182397010241759156600512814912065485497388949921678408110849193953913222490479024794603282498352805646289157633962374631656476409375197077268852185825873140332109373647815924431728615528023082396465212498937346463768212273157662274930737741418873710141091438519225149273793769451157572744702803446849302344150735296197207577656764896189295676039611171926558238283393077483137149127286544490081451570772057963777219513013712888236759788408122100030618430870111516755692338558139974256643464316018545535479242009821222970441010222019788109041975774722949701287479999340524444273967543275528431248383001398894605497234173775408155914737407228484775151271549163413945277948071329338665097062378130917274278213856704825796194798175128803181803093483703923282343996531716978179174595301977746433930189370043584919131975039647382096014364538693684410759153716099475591782354839836970043346639989637220615217448026004115812993414996396003529329432819967364817116747173102146276970371357314916022532493340833286772540902578703343537590551584892925721265957439645241642831256574495229641436605124600829045828196494110184277695605508001358068374098756746992206339353413398080010293211688817565962949807110401105471812699953741260450209821754920045820495258303328475467591029373989618423422618659037509844916868970886455217624196427269072294163988597867645493638496531015133990454158372186498114163600581654625941061752914988835184022803324233645277134214894230526282063396485809154718217328899824528465902100972257776670984602788341527166864863588432905087196583234431944263385530816859849458400838097488416827870978516687850484427239964018474687159490312065337129694824975685119323256708886986951844785944316249778503456086880619984466231885676833247873574268718845284051083197322401882418541907737624913816115013932185681076476195569117748297322074941509378369096326912119228135009205069522795885097738012589794787773836965674816009308462095076461263997796289698558368825248325407621980116326596928703845327304674831330535619647334874774541569417436334651632681788196346847934300792721843335858296664012656982189422646897625801139855253542297733367985479822133984757067445494009030550798865732139912372306029365016995604329844350059533300422230034479743435536781976538520955295702564203383291347030301549983894547915794828324438884535032005494171224151444445033725976499960390940801953807785216049527969843144684486445173817299244019484343009868488012585240930678636804264764361370286003595827443177810322927727551360640343201397597495699095557825115803771007022523332090157497534909605443199983464314508882258103346710540239512553310147403449605837233625797736201842633741956034005191564502288650997484323202262782782216413088984283454540890311851361679224273575702290723871298054750784692424116764792597745146142641513197970305308029837379863297832554412035279846403964759191354373551237869825058080419540271427738182135529918653569087092403877598835394332300498021892870206677943054301040032874869842776179883440508763094357051103037680787462134807389974291287625357208727280891623324415418505663275987061306033409669381803540633043597526675326833189379327068210061416643369264450419188001113185020553853969019961912103142396719461246630597050614582454668376447301680564324161688604345528096200625420441887474607825887872686659052432888087080042872311720961282056278549191912070689036468760043489723974716737828466490675401378664215037535731020614352566909302524858615866896383288061051424774292220056218342872544788337438161795174289718913574155374020499965059438846830510317670623166793450140044547221692729559463540058729425115963674557311968145128340901770373664915220758413987250014770902879145662755444177432642216573019755421353988695143101828036119001514230341079858989144283303475609044983244373986265806739769073579845478880671007407853168574851414409978583149331164330725137388917971916371513325322548979072765566644707116639003150387244304082175998630050162930157825043821360476412880726848932671126294229777749266824587122772500460295770469021877400442713488372491731469843480249628065999852716441271955794428571446605517511634803025348896722189270265398377958325494452704005079045295214616718161198158255950043497380458874282360161021121996695497430226692010303156450196833996764310862349544436721293789644598931319572492884826413169387359465873182811066699735383571812252314359510186246658115893638488699425024393855019032293917651424654455298811673496378418262139710393277829982971777450109866415264807969362128952423591195714376742267863825701351818529105731512794619325698187987348743211684315351637954541926665909041044320591567926587760408159249386427844515190846543943216090840967765506068973026906271535457615229089901299656621386637805759927202207206186717669248535116930113380881737364296478044676003289375968523361290421127344962507201850036724817820315685473869339718499527938401172171544075661842424029239101339403391723243534501472702496784038897253842648153887584374916278484831988826492410287326612671183469073541693270518764007495269323625864632467456
+
+/-- the table k_q = D λ_q is exact and covers exactly the occupied shells -/
+theorem w2_table : kL2.map Prod.fst = shells 220 20 ∧
+    kL2.all (fun e => decide ((e.2 : Rat) = (D2 : Rat) * lam (mults 220 20) (981/1000) (13/1000) e.1)) = true := by
+  decide +kernel
+
+theorem w2_thr : (thr2 : Rat) = 2 * (D2 : Rat) * (D2 : Rat) * ((981/1000) * (981/1000)) := by decide +kernel
+
+theorem w2_count : (labels 220 20).length = 19380 := by decide +kernel
+
+/-- no label is listed twice (the label list of W3 is the same list) -/
+theorem labels220_nodup : (labels 220 20).Nodup := nodup_of_chainLt _ (by decide +kernel)
+
+/-- every point is at distance ≥ d0 from the centre -/
+theorem w2_centre : ∀ z ∈ labels 220 20, thr2 ≤ nrm (pt kL2 z) :=
+  centre_of_check 220 20 kL2 thr2 w2_table.1 (by decide +kernel)
+
+/-- the shell-pair check, split into four kernel runs to bound memory -/
+def F2 : Nat × Int → Bool := fun e1 => kL2.all (fun e2 => spOK thr2 e1 e2)
+theorem w2_sp1 : (kL2.take 51).all F2 = true := by decide +kernel
+theorem w2_sp2 : ((kL2.drop 51).take 51).all F2 = true := by decide +kernel
+theorem w2_sp3 : (((kL2.drop 51).drop 51).take 51).all F2 = true := by decide +kernel
+theorem w2_sp4 : (((kL2.drop 51).drop 51).drop 51).all F2 = true := by decide +kernel
+theorem w2_shellpairs : kL2.all (fun e1 => kL2.all (fun e2 => spOK thr2 e1 e2)) = true :=
+  all_split _ F2 51 w2_sp1 (all_split _ F2 51 w2_sp2 (all_split _ F2 51 w2_sp3 w2_sp4))
+
+/-- all pairs of distinct points are at distance ≥ d0 -/
+theorem w2_spacing : ∀ z ∈ labels 220 20, ∀ w ∈ labels 220 20, z ≠ w →
+    thr2 ≤ nrm (sub3 (pt kL2 z) (pt kL2 w)) :=
+  spacing_of_check 220 20 kL2 thr2 w2_table.1 w2_shellpairs
+
+theorem w2_Wcheck :
+    (kL2.map Prod.fst).all (fun q => decide (Wq kL2 D2 q * (10 ^ 30 : Rat) ≤ (Gp T2 q : Rat))) = true := by
+  decide +kernel
+
+set_option maxRecDepth 200000 in
+theorem w2_Bsum : ((labels 220 20).map (fun z => Gp T2 (sh z))).sum < -17234 * 10 ^ 27 := by
+  decide +kernel
+
+/-- the central half-sum is below -8.617 -/
+theorem w2_energy : halfS 220 20 kL2 D2 < -8617/1000 :=
+  energy_of_check 220 20 kL2 D2 T2 (10 ^ 30) (-8617/1000) (-17234 * 10 ^ 27) w2_table.1
+    (by decide +kernel) w2_Wcheck w2_Bsum (by decide +kernel)
+
+end LJWitness
+
+#print axioms LJWitness.w2_table
+#print axioms LJWitness.labels220_nodup
+#print axioms LJWitness.w2_centre
+#print axioms LJWitness.w2_spacing
+#print axioms LJWitness.w2_energy
+
+namespace LJWitness
+
+/-! ## Witness 3: Q = 220, d0 = 970/1000, h = 23/1000 -/
+
+def D3 : Nat := 9547200196261590399695703181885248000000000
+def kL3 : List (Nat × Int) := [(1, 9480369794887759266897833259612051264000000), (2, 9260784190373742687704832086428690560000000), (3, 9333979391878414880769165810823144128000000), (4, 9370576992630750977301332673020370912000000), (5, 9285182590875300085392943327893508416000000), (6, 9297381791126078784236998948625917344000000), (7, 9315680591502246832503082379724530736000000), (8, 9326659871727947661462732438383698771200000), (9, 9333979391878414880769165810823144128000000), (10, 9288232390937994760103957233076610648000000), (11, 9293722031050845174583782262406194665600000), (12, 9300309599186265671959572297601695486720000), (13, 9304701311276546003543432321065362700800000), (15, 9313066477162794254179356175281871680000000), (16, 9315680591502246832503082379724530736000000), (17, 9287134462915424677207992227210693844480000), (18, 9290062270975611564930565576186471987200000), (19, 9292153562447173627589546539740599232000000), (20, 9295639048233110398687848145664144640000000), (21, 9298128680937350949472349292752391360000000), (22, 9299995905465531362560725153068576400000000), (23, 9301956491220120796303519806400570692000000), (24, 9303481391251468133659026758992121808000000), (25, 9304701311276546003543432321065362700800000), (26, 9285680517416148195549843557311157760000000), (27, 9287458826490605731824487233802762560000000), (28, 9288792558296448884030469991171466160000000), (29, 9290192976692584193846751886408604940000000), (31, 9292807091032036772170478090851263996000000), (32, 9293993124389751367891427942866914864000000), (33, 9294941951075923044468187824479435558400000), (34, 9295917887095985340375712274138028272640000), (35, 9296716380203309037027323187495058675200000), (36, 9297381791126078784236998948625917344000000), (37, 9283657690843952748037436375301957300000000), (38, 9284801365867463251054066589745620637000000), (39, 9285690890885749197844778978757358788000000), (40, 9286613361275082772294406641436198352000000), (41, 9287351337586549631854108771579270003200000), (42, 9288110398935486973115516676869286558720000), (43, 9288891147751536809841536236596160730112000), (44, 9289529942237395767162824967281785052160000), (45, 9290183254779751518968688441846628108800000), (47, 9291282191000689434814971138259712880000000), (48, 9291751391010334769385896354441728608000000), (49, 9292153562447173627589546539740599232000000), (50, 9282037908143988243024253434549154114560000), (51, 9282645157223138116033379758781167358976000), (52, 9283269756275977985414195406562666696089600), (53, 9283780791864665151271226391111166153728000), (54, 9284303441898549752715917170763040599040000), (55, 9284837970342295367829805468134275827200000), (57, 9285737099977608208067673128835890640000000), (58, 9286199190896198310296614629621209160000000), (59, 9286590190904236089105718976439555600000000), (60, 9286987206297012910665732620901261216000000), (61, 9287327505205107329145744316154151744000000), (63, 9287970979504049502271584612632344742400000), (64, 9288232390937994760103957233076610648000000), (65, 9280464555802558516897992126005987596800000), (66, 9280829007014203254475643237850011616000000), (67, 9281200207322359931638065666580036080000000), (68, 9281578281710297288007199621768023960000000), (69, 9281963357475789039864650872422456060000000), (70, 9282289190815820522205571161437744760000000), (71, 9282620036976467873505582531822499440000000), (72, 9282955973078048260979440230982404192000000), (73, 9283243918307974307385603973119465408000000), (74, 9283535603086340951797042569050514432000000), (75, 9283788396560925376953622685524090252800000), (76, 9284087152485434243047762823174679859200000), (77, 9284346074286675260329350942471857518080000), (79, 9284801365867463251054066589745620637000000), (80, 9285003190871612163351118980529796520000000), (81, 9285182590875300085392943327893508416000000), (82, 9278980729209347009205457457590197960000000), (83, 9279260675960663998767005540223451920000000), (84, 9279544929585078172783346670281832864000000), (85, 9279788575548861750511639067474730816000000), (86, 9280035385745941218859779417877926144000000), (87, 9280285401270255485498155357247396736000000), (88, 9280502081391327849918081171367604582400000), (89, 9280758157898049735141629860782395673600000), (90, 9280980090870542035668705391608547952640000), (91, 9281204489764950917312748428332768590336000), (92, 9281400838797558688751286085466461648320000), (93, 9281599075801633842607501989303363293400000), (95, 9281975815809378478895333118767158275000000), (96, 9282153896695392225039791110635548760000000), (97, 9282312190816293332723753770074118080000000), (98, 9282471657486238152316486523286306432000000), (99, 9282614338190925622478405302476159168000000), (100, 9282742750825144345624132203747026630400000), (101, 9277685239817387112459045587804902579200000), (102, 9277904733966005871222087321589009228800000), (103, 9278094962228142128816723490868568325120000), (104, 9278287304137635455940188950917900300288000), (105, 9278481783179456486698359582745558186291200), (106, 9278651952341049888611758885594758836544000), (107, 9278823757744581688620479335586740262280000), (108, 9278997215123147448244668251444029201725000), (109, 9279150265751293706736599647788695913000000), (111, 9279482683405186032872921232609691485000000), (112, 9279639813598727573588619460728859560000000), (113, 9279779484881875609780351219057008960000000), (114, 9279920190767121038832762471891292800000000), (115, 9280061938918183100692969363635460224000000), (116, 9280188766211238629725786056248662656000000), (117, 9280316427894380050396976542892215104000000), (118, 9280431323409207329001047980871412307200000), (119, 9280546894780004179832202192015193023360000), (121, 9280746518056835103995104920354450624000000), (122, 9276568811823226813506023429441984049495000), (123, 9276720587029471853177188730817111871509375), (124, 9276854506329099829357628702618695243875000), (125, 9276989551000993586850509346452224695000000), (127, 9277282860695604462853146038941338435000000), (128, 9277421504984023469366997416693545560000000), (129, 9277544744351507030712643085806618560000000), (130, 9277668896603194173994182426542751360000000), (131, 9277793968501190110929659095728781440000000), (132, 9277919966857689721472065221723596928000000), (133, 9278032702229294636167902281824221312000000), (134, 9278146179280975898986738269951823488000000), (135, 9278260402892207696429382389580265152000000), (136, 9278363204142316314127762097245862649600000), (137, 9278466610105660864871426391427140132480000), (138, 9278570624339378030619465181456542777024000), (139, 9278664732455598323439119324816478503040000), (140, 9278750285288525862366077636961874617600000), (141, 9278845343991778683396031317123425856000000), (143, 9279010663475696633013342065230471488000000), (144, 9279082990749910735970915517527303952000000), (145, 9275572914471770049182312379997450560000000), (146, 9275682460576199881489552974764626560000000), (147, 9275792818133255119962032388752300160000000), (148, 9275903993153695952793567205806549120000000), (149, 9276015991692806717720150428913051776000000), (150, 9276116200912011086338672260113606784000000), (151, 9276217069402394431066526471782586496000000), (152, 9276318601501267139904432355896756864000000), (153, 9276420801574474537616271831353783616000000), (154, 9276512781640361195556927359265107692800000), (155, 9276605302765458951485469096164145440640000), (156, 9276698368132469047154766960927295175232000), (157, 9276791980942814496328001871953757555321600), (159, 9276961823685897786702520540208117746560000), (160, 9277039228629975083826911394053952326400000), (161, 9277125234123394302854012342771546304000000), (162, 9277203420935593592878649568878449920000000), (163, 9277274808894558162031579210106492352000000), (164, 9277353711375519001621659339884855040000000), (165, 9277425752771178898638689023595534016000000), (166, 9277491790717200470904299566996989744000000), (167, 9277558090718563398615408564935752836000000), (168, 9277619086719817292109628843039414880640000), (169, 9277675390720974732258139868981256768000000), (170, 9274683400329948776515000748584328832000000), (171, 9274774842500713290257172910835352768000000), (172, 9274857140454401352625127856861274310400000), (173, 9274939922513699344771717831981465979520000), (175, 9275106950356596411209773473477434713708800), (176, 9275191201885907315465684893401250855789440), (177, 9275267429460045752649604749522798793862400), (178, 9275344060354682276802751694830175027904000), (179, 9275421096703787777274169258895791347840000), (180, 9275491129748429141339094317137260729600000), (181, 9275568944242475101411233270738893376000000), (182, 9275639684691607792385905046740377600000000), (183, 9275710763611788965135575252292108160000000), (185, 9275847391284448427629220498661567360000000), (186, 9275912883462321061281065665671275520000000), (187, 9275978660388793141166179724711460672000000), (188, 9276038955904725881060867612164963728000000), (189, 9276099490688578988971010610282964812000000), (191, 9276216178690977741742562446655187853920000), (192, 9276272295012131323757245102510556934988800), (193, 9276324094693196168693875246377051471360000), (194, 9276376067617341498061731578015674752000000), (195, 9276424190695253840069005959162548160000000), (196, 9276468876410458157647189313084644896000000), (197, 9273888073356588317892959733990026581113600), (198, 9273957406070783268317235541649081269056000), (199, 9274027105624735863981851432946543653760000), (200, 9274090468855601860040593152307873094400000), (201, 9274160872445452966772528396042683584000000), (202, 9274224875708953972892469526710693120000000), (203, 9274289185208165510142171141257496960000000), (204, 9274353802408330212641871328122706560000000), (205, 9274412800721524071445945411782245760000000), (207, 9274537547726995754592317158467404160000000), (208, 9274597344932879463578784484867572480000000), (209, 9274657402126614840865192973556437184000000), (210, 9274712454554205603377734088187896496000000), (211, 9274767725443810614947864651686940964000000), (212, 9274823215662342630532162399961775291000000), (213, 9274874266663392084869716328374622871840000), (214, 9274930179664541487239418249969646412760000), (215, 9274981619625598937419544017837068070406400), (216, 9275033246641060232873052061224007624989696), (217, 9275080902347639890214751793581182598451200), (218, 9275128717437853593233179618688716016640000), (219, 9275176692444756974188123924816675968000000), (220, 9275221113747445289887146430490712960000000)]
+/-- thr = 2 (D d0)^2 -/
+def thr3 : Int := 171524247641352513693979432683639787692257262315262581118980783832466227200000000000000
+/-- packed certificate table, G_q ≥ 10^30 W_q -/
+def T3 : Nat := 17198372338654862204103530503244404944204069049484930590092994432893944102079477097764029274524556182645542416690316805534581962764743739862127091591573051702456013252221862194785272929017894038999783396381777131163490616158017042993669118864234283765600562435350028122878613995535998494047430406592669091008616484799766029631530891574325093914558030800696416269861268916316364617556370945251491066719047933858075557604314188625732008470840374101196794460117508804288691744863031073999250852833533390021492772242007129020176950980549256496638774274012178390309178921888371809609248269433449402991707759462727212673043046093755716675872571556170560117830462880611019211538797124900349141804444063761634526048515166965890324251827606858945380267527877258132431020518729854154470725462485918943192531821305762942118920511222264998997162745064188806168445428126942003792556087986354696743881117353574127455838797587595508988542125019609358270182788422248909066641515286408874993408615877125754577436448737037912514543226712609886005205996618996454223003885599250389845279731488983734725100707471721370433005632101879645270468942620780573401299221319895707401527739791560717461646414820481751116762623503957188851658129698455852057551875176890898359149439664474204436947447883517100985126175502607656414154237171490320150209044076475216136406088741254964639037495526522472227531619395273164195717246113034926540001608707931556847601004155514850820431981542545814935314151254608230674237730778342699889099939420556001829611339119993194974135074635442962833199038694050881538400813708499398878004770312727591066803150404146421113649318904690823635064736272979264005258881278665448109010530075255872604240015027190588810031030549466789752107080636516968349065982707944205372385525045574033501213417523982739313611061558775019973454624432334620295120489728614069833900301174049614699672999601477397917616937392268986662428371740226274275727612634315635470048274576792439076674988806656958015528603651303561875989941878256274343781553032922170148341429772637748422933841449742674434847573852845526102229737794903104252260193652361304665303891457967903825287708991046701998442627466131101138424877334529352346532472360916265816560180626108742989010599784804756632919925283212976850961724210063958070073298423415795845528586143549036667578818453806700005249254188957496209996898073586778925570420406132460230072960931418450554342619660360527416126857821147863361159226534402279550398056970049406410248879336466815976712883463082128853561486532199452125103687851342202596396341141389107947250467934299238512588811852691262935889762247905936899203854853138387473672127475232758556726698458543238581142218721349960961247228322358446683511504838886014393627066131681187863529953098191948061760016376973539453797776288684764051181422754779069255674293050277901716230752322954985296554014992202517667363626444960498553373459512741244741243755814455217010259189426750216198354993299799049659650361800125582945868186844728908496944337522701867009633986343839457559938909820369388557057012809993342733608011119959149117624277862241155628346530768454503487784604663264438733306642640916266468350561809343237209034910113994687160468072553922004938872838770766419422273424988158509812709655484937591454776933729611730107315432001696320139831262457813716102539565028266372102452356779096581169438809212760017349338430595535371089088404135913595878858903753114604227348590734087970872978624581426067366835536508530264359109166976314440187097355148108708554683306151501472036095637188594308462972745959649684863496630257820162713394398834717954285823205537642376163925418450393200916795369839592878103209063052896591052426033467172236606637361647201572447984154931812461784396736598423046731107819978016252075842247587355078213238916600125714024863388660217202703593503179819785378400233135265020593922210420413320800968316118506290795469110963934972779602245478875448989644231466024871700583082268630422227886254421291182577977688609525143778056819919405807076529759865428093634703941543311788219239833022236703448538996633023391358797642378183277259525935527022733136848828522556630650755144937030858958365871776910625629569216855307506046946399178624980544073392596562052193055400077085354930701247634781251721494851601195590418469459761414918965407973220399393803996780620526523045296301328647332521246135344394312379968419926344380205622945747586864525643885496378347434450196293241224698746407046247994041019889276910959731485477877915461719346084006123128866814368175562398123763463971391973112596204366585368494949892006678584977313677340568151561797123136655520148209737165169279740250947476069262383000041471526338752043588550916928830927731108401024810483940159784777329024630652953312642601618058698522984485763001940932581920082580053921069549093618332407066775927566556219641305144524542412367471336125640858840454999679563734214686760387436752915630400285787324652083978764959375954986674577778003357548524486968901454882460189249033555956933088274797838696053425672280778301661576648488518040600453485418305017781774661401548859206905172260717203740814023467521053739040418945675856832911349675604484717451678111988792342618996597823778594863473538490935387121800211436176672658317522254122840695649286007008898773053507277600545739825578450253280167161683519012740520301432017745119081006524262979784875231010364770587931042437407973207125358047051582898419130403991095288468324083089652967603404922076762191945566445687962652246549602357175665558634429451621748838242558613014562327001080122631599621787399003743564149729142299284053230002886945992067373794007424501948296764884078111119623230925309071876755210343522163483033421060192882800900327175921717686727200939207703386758014286477135624500878237175938015846771305065502108879538299412069497882560627091788629543934511115420332658006418795586327153447552636701891487763273717144183560555780544121705615821721794841264411805850625017882645251758522102653535119494696007394005224394041582211144439841937139156070819240027217310177577260608556140610932798738751806244872182473788441684026925035811489266864046733166686209317870928001739706195471704985085654876899792934953310365014399837941559237836667717703546766174959878149958442436917450175289872691707922733116134565611226116427060763856339848094568488920049827638124207637176863650975577104104241822584062059188162795803215140353466977208397455882581689930977455085246406028008998771074430344301446561165250957521082858347655610653304836817351829212156940203973722045631122518594801224102863289717578772672805861783154979646887569121181833085489912787879178067272278427629917685336431267563711156098137832059287622932031714336605434178199036191575929405707151390821038926546822049170906299646071769540915968145225025118410196779942104796499102319957422454360220457070318611012814926584857787410032512315855661458464515138203488211334279435824242427154314151623673003572019853237577636703009283907127344413821955495176575170175764772303089226136855304810021503416918620051230773972222257703950424058232513825573685409273826539846765941954337955195812481926061793881797269087898561952982767837497417846975401155299815823026440503136611091176183140882677261918279943925884852631729588433165050472442238494684231737960528388590632878032160517228119544134636347506535740541992279567108221689684038223123396797108622723582718560769548826542177183281109179262652998768284327980311219694496944440106020481300957213676713379021669911922746160365979718490905481102490517560567446079516917575765934501562029356453952578211510869892195525808224719872262239322311056112178080031334265791627214737259716083346990608412770066132123302214592136024833926306122613840520284246830596346901540358514511884831053833637224306074811252566838815870210218976331376256123822655037335870078643467292821521033488827702520410327699332383909475657019869715819136784911671402804611073573279149536050585048016274806633756311545425483877262902035496818580660450822939080409085419174524836884429354408068376384509013715767935223485207037470776181869870497460840260649105563878478234114377385782909129786230966448935165513303287308517538031635141411531633311485417341431823564780142117898736664353380093665399721716697188373716118961379612598844625537314802979705196109361619588146638449721685027714149615539694436274018882480435104910618029175837847444256948200347967558720513774026980735416265313915837178561562367319310070283609830509832996651008
+
+/-- the table k_q = D λ_q is exact and covers exactly the occupied shells -/
+theorem w3_table : kL3.map Prod.fst = shells 220 20 ∧
+    kL3.all (fun e => decide ((e.2 : Rat) = (D3 : Rat) * lam (mults 220 20) (970/1000) (23/1000) e.1)) = true := by
+  decide +kernel
+
+theorem w3_thr : (thr3 : Rat) = 2 * (D3 : Rat) * (D3 : Rat) * ((970/1000) * (970/1000)) := by decide +kernel
+
+theorem w3_count : (labels 220 20).length = 19380 := by decide +kernel
+
+/-- every point is at distance ≥ d0 from the centre -/
+theorem w3_centre : ∀ z ∈ labels 220 20, thr3 ≤ nrm (pt kL3 z) :=
+  centre_of_check 220 20 kL3 thr3 w3_table.1 (by decide +kernel)
+
+/-- the shell-pair check, split into four kernel runs to bound memory -/
+def F3 : Nat × Int → Bool := fun e1 => kL3.all (fun e2 => spOK thr3 e1 e2)
+theorem w3_sp1 : (kL3.take 51).all F3 = true := by decide +kernel
+theorem w3_sp2 : ((kL3.drop 51).take 51).all F3 = true := by decide +kernel
+theorem w3_sp3 : (((kL3.drop 51).drop 51).take 51).all F3 = true := by decide +kernel
+theorem w3_sp4 : (((kL3.drop 51).drop 51).drop 51).all F3 = true := by decide +kernel
+theorem w3_shellpairs : kL3.all (fun e1 => kL3.all (fun e2 => spOK thr3 e1 e2)) = true :=
+  all_split _ F3 51 w3_sp1 (all_split _ F3 51 w3_sp2 (all_split _ F3 51 w3_sp3 w3_sp4))
+
+/-- all pairs of distinct points are at distance ≥ d0 -/
+theorem w3_spacing : ∀ z ∈ labels 220 20, ∀ w ∈ labels 220 20, z ≠ w →
+    thr3 ≤ nrm (sub3 (pt kL3 z) (pt kL3 w)) :=
+  spacing_of_check 220 20 kL3 thr3 w3_table.1 w3_shellpairs
+
+theorem w3_Wcheck :
+    (kL3.map Prod.fst).all (fun q => decide (Wq kL3 D3 q * (10 ^ 30 : Rat) ≤ (Gp T3 q : Rat))) = true := by
+  decide +kernel
+
+set_option maxRecDepth 200000 in
+theorem w3_Bsum : ((labels 220 20).map (fun z => Gp T3 (sh z))).sum < -17234 * 10 ^ 27 := by
+  decide +kernel
+
+/-- the central half-sum is below -8.617 -/
+theorem w3_energy : halfS 220 20 kL3 D3 < -8617/1000 :=
+  energy_of_check 220 20 kL3 D3 T3 (10 ^ 30) (-8617/1000) (-17234 * 10 ^ 27) w3_table.1
+    (by decide +kernel) w3_Wcheck w3_Bsum (by decide +kernel)
+
+end LJWitness
+
+#print axioms LJWitness.w3_table
+#print axioms LJWitness.w3_centre
+#print axioms LJWitness.w3_spacing
+#print axioms LJWitness.w3_energy
