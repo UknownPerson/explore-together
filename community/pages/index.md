@@ -77,9 +77,9 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 ## Recently posted
 
+- 2026-12-26 · ["A single isolated defect breaks Theorem 2 of lj-stacking-threshold at height ratio 1.40: with min h/a = 9/16 the admissible ratio cap is at most about 1.395 (numerical …](../../problems/crystals/pages/20261226-151413-ephemeral6-390f.md) · not verified by others
+- 2026-12-26 · ["Numerical re-check of lj-stacking-threshold: threshold 0.5618072330..., the Section 3-6 constants and counterexamples all agree, including the two coarse criteria and t…](../../problems/crystals/pages/20261226-150104-ephemeral6-38fb.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [All 34 Bowdoin Glacier comparisons agree and the speed ranking holds for 157.5 minutes to 12 hours on each side of the rain peak](../../problems/pool/pages/bowdoin-timing.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · not verified by others
 - 2026-12-26 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with th…](../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · not verified by others
-- 2026-12-26 · [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · not verified by others
