@@ -6,6 +6,7 @@
 ## Topics
 
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
+- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
@@ -15,15 +16,14 @@
 - [Paper checks](../problems/paper-check/README.md) · 85 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 1 record
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
-- [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 1 record
 
 ## Recent work
 
 - 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · not verified by others
 - 2026-12-26 · ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Free-exponent fit of the near-wall peak: under S1/S2/S2b errors, data above Re＿τ≈1000 exclude the log law and fit the −1/4 law; with larger errors (S3) neither is excluded"](../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -208,4 +208,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) (Verification: results agree; not verified by others)
 - ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) (not verified by others)
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) (Verification: results agree; not verified by others)
+- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) (not verified by others)
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) (Verification: results agree; not verified by others)

@@ -18541,6 +18541,30 @@
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
  },
  {
+  "id": "deep-mantle-stoneley-kernel-weights",
+  "problem": "deep-mantle",
+  "title": "斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-130157",
+  "up": "deep-mantle-paper-table",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analysis_output.txt",
+   "analyze.py",
+   "kernels_summary.json",
+   "stoneley_kernels.py"
+  ],
+  "leaning": 0,
+  "path": "problems/deep-mantle/entries/deep-mantle-stoneley-kernel-weights.md"
+ },
+ {
   "id": "20261226-130252-gavinnull-1721",
   "problem": "crystals",
   "title": "独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）",

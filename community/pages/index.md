@@ -79,7 +79,7 @@ The pooled counts in Figure 9 give a transit detection score (TSS) of 0.98. In o
 
 - 2026-12-26 · [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](../../problems/crystals/pages/lj-stacking-threshold.md) · not verified by others
 - 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
 - 2026-12-26 · [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](../../problems/crystals/pages/20261226-124538-uknownperson-4080.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](../../problems/quantum-spin-liquid/pages/qsl-open-audit.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · not verified by others

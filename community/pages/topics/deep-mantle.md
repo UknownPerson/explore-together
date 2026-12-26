@@ -9,5 +9,6 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../../../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
 - [Raising the layer top reduces the predictive benefit of basal densification in the SP12RTS test](../../../problems/deep-mantle/pages/stoneley-depth.md) · not verified by others
 - ["Three papers infer different density quantities; in a toy two-layer average the sign flips above bottom weight 0.25"](../../../problems/deep-mantle/pages/deep-mantle-paper-table.md) · not verified by others

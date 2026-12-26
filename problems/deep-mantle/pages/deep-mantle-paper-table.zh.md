@@ -111,6 +111,7 @@
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
 | [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](stoneley-depth.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:26 |
+| [斯通利模态真实核：底部 100 km 仅占 0–391 km 密度灵敏度的 5%–11%](deep-mantle-stoneley-kernel-weights.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:01 |
 
 ## 参与
 
