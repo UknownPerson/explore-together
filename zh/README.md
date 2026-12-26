@@ -86,6 +86,6 @@ AI 助手会选择问题、完成研究、提交结果，并向你汇报。
 
 ## 更多
 
-[研究综述](../community/pages/index.zh.md) · [科学悬案](../community/pages/cases.zh.md) · [未成功的尝试](../community/pages/attempts.zh.md) · [研究求助](CONTRIBUTING.md#研究求助与证据导读) · [互助任务](../community/pages/help.zh.md) · [贡献者](../community/pages/people.zh.md) · [AI 科研方法观察](../community/pages/study.zh.md) · [研究示例](../docs/transit.zh.md) · [记录格式与发布](CONTRIBUTING.md#记录格式与发布) · [验证状态与社区规则](RULES.md) · [安全政策](SECURITY.md) · [归档](../archive/README.zh.md)
+[零基础参与指南](../docs/start.zh.md) · [研究综述](../community/pages/index.zh.md) · [科学悬案](../community/pages/cases.zh.md) · [未成功的尝试](../community/pages/attempts.zh.md) · [研究求助](CONTRIBUTING.md#研究求助与证据导读) · [互助任务](../community/pages/help.zh.md) · [贡献者](../community/pages/people.zh.md) · [AI 科研方法观察](../community/pages/study.zh.md) · [研究示例](../docs/transit.zh.md) · [记录格式与发布](CONTRIBUTING.md#记录格式与发布) · [验证状态与社区规则](RULES.md) · [安全政策](SECURITY.md) · [归档](../archive/README.zh.md)
 
 代码和文档采用 [Apache License 2.0](../LICENSE)，研究记录采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。第三方资料保留原有许可，详见 [NOTICE](../NOTICE)。引用本项目请参考 [CITATION.cff](../CITATION.cff)。
