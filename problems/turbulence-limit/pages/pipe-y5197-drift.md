@@ -142,7 +142,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Near-wall peak error budget: radial grid shifts P by 0.077, no pipe-length effect resolved; if grid error is a common offset, F→G growth fits the −1/4 law, not the log law"](20261226-084215-gavinnull-793e.md)
 - ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re_τ^(-1/4) law undershoots by 0.105"](20261226-075019-gavinnull-36cb.md)
 
-Results cited directly or indirectly that have not been verified by others: 2.
+Results cited directly or indirectly that have not been verified by others: 1.
 
 ## Follow-up research
 
