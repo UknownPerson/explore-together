@@ -18641,7 +18641,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 2,
   "files": [
    "bands.csv",
@@ -19060,5 +19060,38 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/rong-pairs.md"
+ },
+ {
+  "id": "20261226-142551-gavinnull-a8ee",
+  "problem": "wide-binaries",
+  "title": "独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-142551",
+  "up": "20261226-124416-gavinnull-0434",
+  "uses": [],
+  "about": "wide-continuous",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analysis.out",
+   "analysis.py",
+   "dp.cpp",
+   "dp_all.out",
+   "dptest.py",
+   "extract.py",
+   "hscan.out",
+   "hscan.py",
+   "loo.out",
+   "loo.py",
+   "onecut.py",
+   "recount.out",
+   "recount.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
  }
 ]

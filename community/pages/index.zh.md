@@ -77,9 +77,9 @@
 
 ## 最近的研究记录
 
+- 2026-12-26 · [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../../problems/oracle-bones/pages/rong-pairs.zh.md) · 未经他人验证
 - 2026-12-26 · [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.zh.md) · 未经他人验证
 - 2026-12-26 · [任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）](../../problems/crystals/pages/lj-hcp-waves.zh.md) · 未经他人验证
 - 2026-12-26 · [按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容](../../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.zh.md) · 未经他人验证
 - 2026-12-26 · [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md) · 验证：结果一致；未经他人验证
-- 2026-12-26 · [复核圆管近壁峰外推，负四分之一次幂式在两点平均误差上占优，F 单点对提峰方法敏感](../../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.zh.md) · 验证：结果一致；未经他人验证

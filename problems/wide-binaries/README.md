@@ -47,8 +47,8 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 1"]
-  e1["Independent recount confirms wide-shift-audit: 2.287% shifted-contro…<br/>Follow-up records: 1"]
-  e2["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 5"]
+  e1["Independent recount confirms wide-shift-audit: 2.287% shifted-contro…<br/>Follow-up records: 2"]
+  e2["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 6"]
   e2 --> e0
   e2 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -73,7 +73,8 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](pages/wide-continuous.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:01 |
+| [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](pages/20261226-142551-gavinnull-a8ee.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](pages/wide-continuous.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:01 |
 | ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](pages/20261226-124422-gavinnull-6d11.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |

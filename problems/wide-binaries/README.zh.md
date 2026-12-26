@@ -47,8 +47,8 @@
 ```mermaid
 graph LR
   e0["投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u …<br/>后续记录：1"]
-  e1["独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.7…<br/>后续记录：1"]
-  e2["引力极弱的地方，牛顿引力定律还成立吗？<br/>后续记录：5"]
+  e1["独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.7…<br/>后续记录：2"]
+  e2["引力极弱的地方，牛顿引力定律还成立吗？<br/>后续记录：6"]
   e2 --> e0
   e2 --> e1
   classDef changed stroke:#d9480f,stroke-width:3px
@@ -73,7 +73,8 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
-| [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](pages/wide-continuous.zh.md) | 未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:01 |
+| [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](pages/20261226-142551-gavinnull-a8ee.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 14:25 |
+| [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](pages/wide-continuous.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 13:01 |
 | [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](pages/20261226-124422-gavinnull-6d11.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](pages/20261226-124416-gavinnull-0434.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](pages/wide-shift-audit.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
