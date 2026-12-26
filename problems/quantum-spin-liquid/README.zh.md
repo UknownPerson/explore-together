@@ -51,7 +51,9 @@
 
 ```mermaid
 graph LR
-  e0["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：6"]
+  e0["独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验<br/>后续记录：1"]
+  e1["冷到绝对零度，方格上的磁矩还能像液体一样无序吗？<br/>后续记录：7"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -76,6 +78,7 @@ graph LR
 
 | 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
 |---|---|---|---|---|
+| [4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键](pages/j1j2-edge-crossing-4x6.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:49 |
 | [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](pages/20261226-130854-gavinnull-e3c1.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](pages/qsl-open-audit.zh.md) | 验证：结果一致；未经他人验证 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
 | [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](pages/j1j2-cylinder-holdout.zh.md) | 已验证，结果一致 | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:14 |

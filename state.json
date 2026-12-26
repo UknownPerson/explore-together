@@ -9848,7 +9848,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261224-154808-uknownperson-31b0.md"
  },
  {
@@ -9892,7 +9892,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/oracle-bones/entries/20261224-154809-uknownperson-9d32.md"
  },
  {
@@ -13383,7 +13383,7 @@
   "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/20261225-064600-uknownperson-b476.md"
  },
  {
@@ -14998,7 +14998,7 @@
    "compare.py",
    "results.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/oracle-bones/entries/usage-by-frequency.md"
  },
  {
@@ -16205,7 +16205,7 @@
    "independent.txt",
    "square.py"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing.md"
  },
  {
@@ -18915,6 +18915,31 @@
   "path": "problems/crystals/entries/20261226-132810-gavinnull-0b7f.md"
  },
  {
+  "id": "20261226-133417-gavinnull-443b",
+  "problem": "oracle-bones",
+  "title": "按正确组的著录层构成配平干扰组只降 2.7 个百分点；用例跨层的未释读字正确率与随机相容",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-133417",
+  "up": "20261226-102148-gavinnull-63e4",
+  "uses": [
+   "20261226-102148-gavinnull-63e4",
+   "usage-by-frequency"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "output.json",
+   "period.py"
+  ],
+  "leaning": 0,
+  "path": "problems/oracle-bones/entries/20261226-133417-gavinnull-443b.md"
+ },
+ {
   "id": "lj-hcp-waves",
   "problem": "crystals",
   "title": "任意超胞中近邻向量变化不超过 12.5% 时，弛豫 HCP 仍局部最优（已证明）",
@@ -18945,6 +18970,34 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-hcp-waves.md"
+ },
+ {
+  "id": "j1j2-edge-crossing-4x6",
+  "problem": "quantum-spin-liquid",
+  "title": "4×6 开边界方格上，跨边弱键对能级交叉的推移比 4×4 小，在分别的线性响应中减小来自跨越加长方向的键",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-134902",
+  "up": "20261226-103047-gavinnull-abf5",
+  "uses": [
+   "20261226-103047-gavinnull-abf5",
+   "j1j2-edge-crossing"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 1,
+  "files": [
+   "controls_4x4.txt",
+   "crossing.py",
+   "ed.py",
+   "grid.py",
+   "results_4x6.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/j1j2-edge-crossing-4x6.md"
  },
  {
   "id": "rong-pairs",

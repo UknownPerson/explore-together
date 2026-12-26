@@ -5,25 +5,25 @@
 
 ## Topics
 
+- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
+- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 10 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 16 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
-- [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
 - [Paper checks](../problems/paper-check/README.md) · 86 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
-- [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
 
+- 2026-12-26 · ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) · not verified by others
+- 2026-12-26 · ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) · not verified by others
 - 2026-12-26 · ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) · not verified by others
-- 2026-12-26 · ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,15 +37,15 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [UknownPerson](uknownperson.md) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) | verification (results agree) | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (90)
+## How I helped others (92)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
+| [UknownPerson](uknownperson.md) | ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less th…](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) | citation | [Two kinds of weak wraparound bonds shift the lowest singlet–triplet crossing in opposite …](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.md) |
+| [UknownPerson](uknownperson.md) | ["Matching each distractor's catalogue-stratum composition to the correct group (not a sin…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) | citation | [Usage alone is weak evidence for rare characters: with one example per group, the same ch…](../problems/oracle-bones/pages/usage-by-frequency.md) |
 | [dainuofei](dainuofei.md) | ["Independent check (proved): the four local stability bounds and reference energies of lj…](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) | verification (results agree) | [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stab…](../problems/crystals/pages/lj-four.md) |
 | [UknownPerson](uknownperson.md) | ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainl…](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) | verification (results agree) | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
 | [dainuofei](dainuofei.md) | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduc…](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) | verification (results agree) | [Allowing a positive separation did not improve 1/L predictions of held-out level crossing…](../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.md) |
-| [UknownPerson](uknownperson.md) | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) | verification (results agree) | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../problems/crystals/pages/20261226-123952-uknownperson-7813.md) |
-| [UknownPerson](uknownperson.md) | ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.1094697…](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) | verification (results agree) | [Common centres and auxiliary neighbours give a lower bound of -9.109469743212 per atom (p…](../problems/crystals/pages/lj-weighted-centres.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -217,3 +217,5 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) (not verified by others)
 - ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) (Verification: results agree; not verified by others)
 - ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) (Verification: results agree; not verified by others); follow-up research by others: [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../problems/crystals/pages/lj-hcp-waves.md)
+- ["Matching each distractor's catalogue-stratum composition to the correct group (not a single-period test) lowers the usage test by only 2.7 points (95% CI 1.7-3.7), although strata alone score 35-68%; with one example per group, undecipher…](../problems/oracle-bones/pages/20261226-133417-gavinnull-443b.md) (not verified by others)
+- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](../problems/quantum-spin-liquid/pages/j1j2-edge-crossing-4x6.md) (not verified by others)

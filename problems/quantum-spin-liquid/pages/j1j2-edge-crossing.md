@@ -128,6 +128,7 @@ Attachments are provided by participants and are not checked for security. Read 
 ## Cited by
 
 - [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](qsl-open-audit.md)
+- ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](j1j2-edge-crossing-4x6.md)
 
 ## Participate
 

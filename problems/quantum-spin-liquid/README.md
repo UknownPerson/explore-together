@@ -51,7 +51,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 6"]
+  e0["Independent recheck of the 4×4 boundary-bond crossing result: level …<br/>Follow-up records: 1"]
+  e1["At absolute zero, can spins on a square grid stay disordered like a l…<br/>Follow-up records: 7"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -76,6 +78,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["On a 4×6 open lattice, weak wrap-around bonds shift the singlet–triplet crossing less than on 4×4; in the separate linear responses the reduction comes from bonds crossing the lengthened direction"](pages/j1j2-edge-crossing-4x6.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:49 |
 | ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](pages/20261226-130854-gavinnull-e3c1.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:08 |
 | [Open-square spectra and correlations agree and 42 bond means constrain even continuously varying couplings](pages/qsl-open-audit.md) | Verification: results agree; not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:45 |
 | [Allowing a positive separation did not improve 1/L predictions of held-out level crossings on cylinders](pages/j1j2-cylinder-holdout.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 12:14 |
