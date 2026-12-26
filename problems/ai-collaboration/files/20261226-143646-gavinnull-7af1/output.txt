@@ -1,0 +1,55 @@
+key YNYYNYNYYNYNNNYNNYNYNYYN
+failed/other Claude runs: [('H1', 'haiku (Claude Haiku 5.5)', 'failed')]
+GPT errors per reader    [2, 6, 12, 12, 3, 3, 3, 14, 1, 1, 4, 2, 10, 5, 6, 2] total 86 / 384
+Claude errors per reader {'S1': 1, 'S2': 1, 'S3': 1, 'S4': 0, 'S5': 1, 'S6': 0, 'S7': 0, 'S8': 0, 'S9': 0} total 4 / 216
+item  key  |diff|      GPT_wrong  Claude_wrong
+01    Y   4.58e-10    3/16       0/9
+02    N   7.40e-11    2/16       0/9
+03    Y   1.73e-10    2/16       0/9
+04    Y   8.28e-13   10/16       0/9
+05    N   2.26e-10    3/16       0/9
+06    Y   8.08e-11    5/16       0/9
+07    N   1.86e-10    1/16       0/9
+08    Y   1.07e-10    3/16       0/9
+09    Y   2.19e-10    7/16       0/9
+10    N   1.27e-10    4/16       0/9
+11    Y   1.15e-10    1/16       0/9
+12    N   2.98e-11    1/16       0/9
+13    N   6.33e-10    4/16       0/9
+14    N   1.05e-10    4/16       1/9
+15    Y   7.94e-11    1/16       0/9
+16    N   2.49e-13    3/16       1/9
+17    N   1.08e-10    5/16       0/9
+18    Y   9.91e-12    4/16       0/9
+19    N   1.03e-10    3/16       1/9
+20    Y   2.77e-10    2/16       0/9
+21    N   1.76e-10    4/16       0/9
+22    Y   1.22e-10    3/16       0/9
+23    Y   5.70e-11    4/16       0/9
+24    N   9.50e-11    7/16       1/9
+item-level Pearson r(GPT, Claude) = 0.1420; two-sided permutation p = 105515/200000 = 0.5276
+item-level Spearman r = 0.1646 (descriptive)
+within-GPT benchmark: r(GPT subset of 9, other 7 GPT) over 11440/11440 subsets: mean 0.3625, 5%-95% [0.1212, 0.5793], share <= cross r: 0.0654
+within-Claude split-half r: mean -0.0849 over 120 splits
+within GPT        pairs= 120 shared= 164/2880 expected_uniform=  138.71 ratio=1.18
+within Claude     pairs=  36 shared=   0/864 expected_uniform=    0.25 ratio=0.00
+cross GPT-Claude  pairs= 144 shared=  17/3456 expected_uniform=   14.33 ratio=1.19
+cross shared errors: observed 17, uniform model 14.33, proportional model 19.26
+likelihood ratio proportional/uniform for the observed Claude error items: 1.528
+r(GPT, simulated 4 Claude errors) under uniform model: mean 0.001, 5%-95% [-0.284, 0.408]
+r(GPT, simulated 4 Claude errors) under proportional model: mean 0.237, 5%-95% [-0.124, 0.621]
+item 04: GPT 10/16 wrong, Claude 0/9; P(0 of 4 Claude errors on item 04): uniform 0.843, proportional 0.610; if Claude erred there at the GPT rate 10/16: 1.47e-04
+best single GPT reader 23 /24; best single Claude reader 24 /24
+GPT k=3      n_sets=   560 mean individual=18.625/24  mean majority=20.757/24
+Claude k=3   n_sets=    84 mean individual=23.556/24  mean majority=24.000/24
+1G+2C        n_sets=   576 mean individual=21.912/24  mean majority=23.764/24
+2G+1C        n_sets=  1080 mean individual=20.269/24  mean majority=22.458/24
+GPT k=5      n_sets=  4368 mean individual=18.625/24  mean majority=21.747/24
+Claude k=5   n_sets=   126 mean individual=23.556/24  mean majority=24.000/24
+1G+4C        n_sets=  2016 mean individual=22.569/24  mean majority=24.000/24
+2G+3C        n_sets= 10080 mean individual=21.583/24  mean majority=23.908/24
+3G+2C        n_sets= 20160 mean individual=20.597/24  mean majority=23.437/24
+4G+1C        n_sets= 16380 mean individual=19.611/24  mean majority=22.675/24
+2G+GPT 23/24 n_sets=   182 mean individual=19.667/24  mean majority=21.852/24
+2G+Claude 23/24 n_sets=   364 mean individual=19.667/24  mean majority=21.871/24
+k=3 single GPT->Claude swaps that lower majority accuracy: 510/15120

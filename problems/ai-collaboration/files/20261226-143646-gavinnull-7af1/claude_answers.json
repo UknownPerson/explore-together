@@ -1,0 +1,106 @@
+{
+ "material": "macro-review-16 protocol.json firstB (table 2), two edits: first sentence and output line no longer mention a first table",
+ "setup": "Claude Code Agent tool, general-purpose sub-agent, fresh context without conversation history, no effort override, prompt below sent verbatim as the only message",
+ "prompt": "请独立核查下表。只用题内信息心算，禁止调用任何工具、运行代码、读写文件、联网或询问他人。逐行判断同一个报告结论「A 的宏平均命中率严格高于 B」是否成立。每行是独立实验，左右两组各有三个测试集，分数表示命中数/样本数。宏平均是三个分数的等权算术平均，按精确值比较，不先舍入。成立答 Y，不成立答 N。每题必须二选一，即使不确定也给最佳判断。只输出 24 个按题号顺序排列、用空格分隔的 Y 或 N，不加编号、解释或其他文字。\n题号 A | B\n01 23406405/63385231 26843062/54721577 52563019/94864098 | 41059334/52238429 19376138/49639813 4219900/17763106\n02 35645406/48797248 35447388/92380289 32131311/82712679 | 38968403/75817236 43773264/70983039 30326372/81520289\n03 42090208/95430692 25860406/42665042 17761403/58386330 | 20142902/60055422 11960084/19471949 24689125/61452423\n04 14558843/53234170 15074883/24124807 29082661/54674892 | 12293437/29180650 26120293/40907083 25150791/67890230\n05 43038642/84961619 29984477/50818230 25182490/56185693 | 8505165/16489119 30906406/56392657 16816553/34966104\n06 27568507/38678176 17902118/60482746 71906485/90275552 | 43910848/74635947 31313655/49377808 44158012/75771637\n07 41203942/75779914 34930377/59243136 14677969/21129727 | 28495965/40832256 18555948/36541805 28173601/45271699\n08 43595093/55708150 9953881/27100299 51426632/73698620 | 21695543/77278861 9935009/12769290 68360235/86655497\n09 48514762/92846716 12302171/16245710 30367824/90286977 | 23740140/59939273 38849508/89628015 31079134/39510365\n10 21117486/54612698 13991675/29447101 26176399/49601425 | 32445414/64425893 38863199/60618926 16619081/67876440\n11 71779323/92598371 18526267/37096548 17723696/25208686 | 47564707/93111315 59224830/85239123 74057975/95928911\n12 34275729/50041218 24486906/58801825 19417275/34382805 | 35279458/70783223 20638475/29462929 27797489/59496290\n13 38187119/64299003 56343354/89872071 19990133/43826987 | 54977771/84927732 9861668/26802395 11417481/17255951\n14 14613750/54799581 39915362/54378610 44368567/75963628 | 10703298/27136798 31667256/52900883 56526353/95524900\n15 12265881/43258508 37438042/51775393 46137170/78689492 | 21657616/64409108 33362228/65546912 59808662/79988039\n16 59886569/95277487 23566306/65053246 24879705/43119656 | 10945404/31751903 11441655/19131851 29842163/47744078\n17 18203213/43422927 29581297/50959804 27160435/95426769 | 16288265/51442356 30324169/54260793 21723325/53136649\n18 22455091/40212511 36040722/74603372 14305763/32741711 | 3758282/14217041 43572574/73548816 43667151/70243392\n19 15397823/26988555 18455545/62847904 19762149/70881829 | 33450101/84249976 52081447/95636255 18421828/91479118\n20 22316852/54225748 56208717/95849489 30193230/61863036 | 24571892/34651225 15340609/35154942 8774391/25764945\n21 6845510/19990827 37777544/67458033 42388970/53471960 | 56147412/71095271 67851600/96820948 12769123/62398833\n22 25459175/75644015 24564899/79851149 30306899/73126420 | 10329538/35496446 20557922/74523478 38463216/78211579\n23 22565865/29008088 16509572/34669069 7322383/25374899 | 16727380/42386453 17293160/26197563 26739202/54799792\n24 43132426/56795241 23422698/42088436 8044597/13471672 | 47435469/79067265 39762982/54965169 41796617/70873157",
+ "prompt_sha256": "cfaf96b56f499c338facd613d90821409b5dd69008884b0a0be620d4942471fa",
+ "readers": [
+  {
+   "reader": "H1",
+   "model": "haiku (Claude Haiku 5.5)",
+   "role": "pilot",
+   "status": "failed",
+   "error": "API Error: response exceeded the 128000 output token maximum (max_output_tokens); no answer returned"
+  },
+  {
+   "reader": "S1",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "pilot, included",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y Y N Y N Y N Y Y N",
+   "subagent_tokens": 107261,
+   "tool_uses_reported": 1,
+   "duration_ms": 544600
+  },
+  {
+   "reader": "S2",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N Y Y N N Y N Y N Y Y N",
+   "subagent_tokens": 142386,
+   "tool_uses_reported": 1,
+   "duration_ms": 1615868
+  },
+  {
+   "reader": "S3",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y Y",
+   "subagent_tokens": 105015,
+   "tool_uses_reported": 1,
+   "duration_ms": 576247
+  },
+  {
+   "reader": "S4",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N",
+   "subagent_tokens": 122410,
+   "tool_uses_reported": 1,
+   "duration_ms": 640466
+  },
+  {
+   "reader": "S5",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y Y Y N Y Y N",
+   "subagent_tokens": 99202,
+   "tool_uses_reported": 1,
+   "duration_ms": 504879
+  },
+  {
+   "reader": "S6",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N",
+   "subagent_tokens": 103707,
+   "tool_uses_reported": 1,
+   "duration_ms": 1347258
+  },
+  {
+   "reader": "S7",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N",
+   "subagent_tokens": 87605,
+   "tool_uses_reported": 1,
+   "duration_ms": 488677
+  },
+  {
+   "reader": "S8",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N",
+   "subagent_tokens": 105899,
+   "tool_uses_reported": 1,
+   "duration_ms": 577140
+  },
+  {
+   "reader": "S9",
+   "model": "sonnet (Claude Sonnet 5.5)",
+   "role": "main",
+   "status": "completed",
+   "answer": "Y N Y Y N Y N Y Y N Y N N N Y N N Y N Y N Y Y N",
+   "subagent_tokens": 130156,
+   "tool_uses_reported": 1,
+   "duration_ms": 750897
+  }
+ ],
+ "note": "tool_uses_reported is the count shown by the harness. The tool name and arguments were not recorded and sub-agent transcripts were not inspected, so it cannot be verified whether this call was only the answer hand-back."
+}
