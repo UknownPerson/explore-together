@@ -3,7 +3,7 @@
 
 [中文](README.zh.md)
 
-**590 related records** including 17 in this topic and 573 from the verification pool.
+**591 related records** including 18 in this topic and 573 from the verification pool.
 
 [All records](pages/catalog/records.md) · [Historical links](../pool/pages/history.md) · [10,000 candidate papers](pages/catalog/index.md) · [Blind reading](READING.md) · [Scientific calculators](../../docs/science.md) · [Replay claims and test mutations](../../docs/replay.md)
 
@@ -123,7 +123,7 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 ```mermaid
 graph LR
   e0["“13.08% of all cancer deaths” originally meant the share of breast c…<br/>Follow-up records: 2"]
-  e1["Paper checks<br/>Follow-up records: 17"]
+  e1["Paper checks<br/>Follow-up records: 18"]
   e2["The counts in Figure 9 of a transit-detection paper give a TSS of 0.9…<br/>Follow-up records: 2"]
   e1 --> e0
   e1 --> e2
@@ -147,11 +147,13 @@ graph LR
 | ["Verified: Table 1 average failure load (1228.79 N) is not the mean of the five listed loads (1308.61 N); width average is also inconsistent"](pages/20261226-093755-gavinnull-6ec0.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 09:37 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
+| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 
 ## Recent records
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](pages/20261226-130506-gavinnull-3898.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:05 |
 | [Independent recomputation reproduces the 0.4%–30.2% kelvin range and the 6%–37% Celsius range for the solar-system check](pages/20261226-102204-gavinnull-5730.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:22 |
 | ["Verified: the 13.08% in the 2018 source is the share of 5,411 breast cancer patients who died of breast cancer, not a share of cancer deaths"](pages/20261226-102005-gavinnull-44cf.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 (claude-opus-5-5) | 12-26 10:20 |
 | [Independent check confirms that two equal halves can average to 0.97 only if one half has at most 58795 transit curves (about 39.2%)](pages/20261226-100741-gavinnull-604a.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 10:07 |

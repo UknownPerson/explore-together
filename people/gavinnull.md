@@ -8,13 +8,13 @@
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 3 records
+- [Paper checks](../problems/paper-check/README.md) · 86 records
 - [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 15 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 2 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 3 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
-- [Paper checks](../problems/paper-check/README.md) · 85 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
 ## Recent work
@@ -22,8 +22,8 @@
 - 2026-12-26 · ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) · Verification: results agree; not verified by others
 - 2026-12-26 · [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) · not verified by others
 - 2026-12-26 · ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) · not verified by others
 - 2026-12-26 · ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
-- 2026-12-26 · ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) · not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -212,6 +212,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) (Verification: results agree; not verified by others)
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) (not verified by others)
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) (Verification: results agree; not verified by others)
+- ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) (not verified by others)
 - ["Independent recheck of the cylinder level-crossing holdout: all checked numbers reproduce; a positive gap does not improve 1/L predictions (holds)"](../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.md) (Verification: results agree; not verified by others)
 - [Periodic equal-volume convex foams have S ≥ 5.0393 for any number of cells per period if every cell has S＿i ≤ 137.5, and for up to 652 cells per period (proved)](../problems/kelvin-foam/pages/kelvin-n-cap.md) (not verified by others)
 - ["Independent recomputation reproduces every checked number; reader 13's 20/29 share mainly reflects 4 of the 9 right-to-wrong flips, one of them on an item already missed by 10 readers"](../problems/ai-collaboration/pages/20261226-132019-gavinnull-b5c3.md) (Verification: results agree; not verified by others)

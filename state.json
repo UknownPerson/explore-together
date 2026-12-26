@@ -18757,6 +18757,29 @@
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
  },
  {
+  "id": "20261226-130506-gavinnull-3898",
+  "problem": "paper-check",
+  "title": "全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-130506",
+  "up": "paper-check",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "output_v1.0_v1.0.txt",
+   "output_v1.1_v1.01.txt",
+   "recompute_gcb2024.py"
+  ],
+  "leaning": 0,
+  "path": "problems/paper-check/entries/20261226-130506-gavinnull-3898.md"
+ },
+ {
   "id": "20261226-130854-gavinnull-e3c1",
   "problem": "quantum-spin-liquid",
   "title": "独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测",

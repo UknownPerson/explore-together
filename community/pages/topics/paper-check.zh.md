@@ -88,8 +88,8 @@ GlaThiDa 把 2085 至 2089 号调查的测线总长从米改记为千米。统�
 
 ## 最近更新
 
+- [全球碳收支 2024 表 7、8 历史中心值可复现，表 9 复现 16/18 格](../../../problems/paper-check/pages/20261226-130506-gavinnull-3898.zh.md) · 未经他人验证
 - [Unteraar 98 条记录的平均消融量比冰厚换算值大 11%（r2024–r2026）](../../../problems/pool/pages/unteraar-ice-units.zh.md) · 未经他人验证，依据待复查
 - [Kmec 等图 4 的末行收支能解释储水差额，排水机制仍待确认](../../../problems/pool/pages/kmec-bottom-balance.zh.md) · 验证：部分一致；未经他人验证
 - [独立重算一致：排除金星后按开尔文为 0.4%–30.2%，按摄氏数值为 6.5%–37.5%](../../../problems/paper-check/pages/20261226-102204-gavinnull-5730.zh.md) · 验证：结果一致；未经他人验证
 - [复核成立：13.08% 是 5,411 名乳腺癌患者中的死亡比例，不是癌症死亡占比](../../../problems/paper-check/pages/20261226-102005-gavinnull-44cf.zh.md) · 验证：结果一致；未经他人验证
-- [复核成立：等分两组平均得 0.97 须一组正例不超过 58795 条](../../../problems/paper-check/pages/20261226-100741-gavinnull-604a.zh.md) · 验证：结果一致；未经他人验证
