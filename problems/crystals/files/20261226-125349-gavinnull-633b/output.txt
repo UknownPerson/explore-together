@@ -1,0 +1,83 @@
+# 1. Lean 4.37.1 (core only, commit 6be762c4573d467cf3159beda61a8e74cc269a36), x86_64 Linux, Intel Xeon Gold 6530, one thread
+$ lean -j1 --tstack=200000 LJWitness.lean
+'LJWitness.w1_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w1_pairs_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.labels220_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w2_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_centre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LJWitness.w3_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+
+# resource use (/usr/bin/time -v; shared machine, load average about 70 during the run)
+Command being timed: "lean -j1 --tstack=200000 LJWitness.lean"
+User time (seconds): 445.43
+Elapsed (wall clock) time (h:mm:ss or m:ss): 7:52.82
+Maximum resident set size (kbytes): 5615212
+
+# 2. negative controls: NegRun.lean = LJWitness.lean up to `#print axioms LJWitness.w1_pairs_direct`, then Neg.lean
+#    each of the three theorems must be rejected (the witness-1 axiom lines, identical to part 1, are omitted)
+$ lean -j1 --tstack=200000 NegRun.lean
+NegRun.lean:543:2: error: Tactic `decide` proved that the proposition
+  allPairs (fun x y => decide (680258476872 ≤ nrm (sub3 x y))) (List.map (pt kL1) (labels 15 5)) = true
+is false
+NegRun.lean:546:60: error: Tactic `decide` failed to reduce
+  @decide (halfS 15 5 kL1 D1 < -86226 / 10000) ((halfS 15 5 kL1 D1).instDecidableLt (-86226 / 10000))
+to `true` or `false`.
+
+Reduction got stuck at
+  match 0 - ((halfS 15 5 kL1 D1).num + 1) with
+  | Int.ofNat m => isTrue ⋯
+  | Int.negSucc i => isFalse ⋯
+NegRun.lean:552:2: error: Tactic `decide` failed to reduce
+  @decide
+    ((((1, 595801) :: List.drop 1 kL1).all fun e =>
+        decide (↑e.snd = ↑D1 * lam (mults 15 5) (972 / 1000) (21 / 1000) e.fst)) =
+      true)
+    (instDecidableEqBool
+      (((1, 595801) :: List.drop 1 kL1).all fun e =>
+        decide (↑e.snd = ↑D1 * lam (mults 15 5) (972 / 1000) (21 / 1000) e.fst))
+      true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match (1, 595801).snd, ((↑D1).mul (lam (mults 15 5) (972 / 1000) (21 / 1000) (1, 595801).fst)).num with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+exit=1
+
+# 3. independent exact recomputation
+$ python check.py LJWitness.lean
+witness 1: Q=15 d0=243/250 h=21/1000 shells=14 points=368
+  S/2 = -8.622577232131   S/2 < -8.617: True
+  min centre r^2 = 986049/1000000  (d0^2 = 59049/62500)
+  shell-pair lower bound on r^2 = 59049/62500  >= d0^2: True
+  direct minimum over all 67896 pairs: r^2 = 59049/62500
+  Lean table (D, k_q) equals D*lam_q from this script: True
+witness 2: Q=220 d0=981/1000 h=13/1000 shells=204 points=19380
+  S/2 = -8.617099928941   S/2 < -8.617: True
+  min centre r^2 = 247009/250000  (d0^2 = 962361/1000000)
+  shell-pair lower bound on r^2 = 962361/1000000  >= d0^2: True
+  Lean table (D, k_q) equals D*lam_q from this script: True
+witness 3: Q=220 d0=97/100 h=23/1000 shells=204 points=19380
+  S/2 = -8.756451134698   S/2 < -8.617: True
+  min centre r^2 = 986049/1000000  (d0^2 = 9409/10000)
+  shell-pair lower bound on r^2 = 9409/10000  >= d0^2: True
+  Lean table (D, k_q) equals D*lam_q from this script: True
