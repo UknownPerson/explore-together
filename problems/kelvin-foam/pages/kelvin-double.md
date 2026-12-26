@@ -27,7 +27,8 @@ Check junction compatibility and the volume constraint for each cell. A positive
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
-| [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](kelvin-odd-gap.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
+| [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](kelvin-odd-gap.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:25 |
+| ["Independent check: under Jeong's v2 geometric bounds the antiperiodic second variation of the 16-bubble Weaire–Phelan foam stays positive"](20261226-120839-gavinnull-66f3.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
 
 ## Participate
 

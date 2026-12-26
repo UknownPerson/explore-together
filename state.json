@@ -17781,7 +17781,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "extra.txt",
@@ -18121,7 +18121,7 @@
    "sources.py",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/turbulence-limit/entries/pipe-y5197-drift.md"
  },
  {
@@ -18148,6 +18148,30 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-120643-gavinnull-052a.md"
+ },
+ {
+  "id": "20261226-120839-gavinnull-66f3",
+  "problem": "kelvin-foam",
+  "title": "在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-120839",
+  "up": "kelvin-double",
+  "uses": [],
+  "about": "kelvin-odd-gap",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "analytic_checks.py",
+   "analytic_run.txt",
+   "fullspace_check.py",
+   "fullspace_runs.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/kelvin-foam/entries/20261226-120839-gavinnull-66f3.md"
  },
  {
   "id": "macro-reader-influence",
@@ -18317,6 +18341,34 @@
   ],
   "leaning": 0,
   "path": "problems/deep-mantle/entries/stoneley-depth.md"
+ },
+ {
+  "id": "20261226-123617-gavinnull-7919",
+  "problem": "turbulence-limit",
+  "title": "近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-123617",
+  "up": "pipe-y5197-drift",
+  "uses": [
+   "pipe-y5197-drift",
+   "20261226-084215-gavinnull-793e",
+   "20261226-075019-gavinnull-36cb"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 3,
+  "files": [
+   "tl_pfamily.log",
+   "tl_pfamily.py",
+   "tl_pfamily_supp.log",
+   "tl_pfamily_supp.py"
+  ],
+  "leaning": 0,
+  "path": "problems/turbulence-limit/entries/20261226-123617-gavinnull-7919.md"
  },
  {
   "id": "20261226-123952-uknownperson-7813",

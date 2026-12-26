@@ -82,4 +82,4 @@
 - 2026-12-26 · [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [两点法给出的下界不可能高于 −8.941643（已证明）](../../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) · 未经他人验证
-- 2026-12-26 · [在 SP12RTS 背景下，抬高层顶削弱了地幔底部增密对振动预测的改善](../../problems/deep-mantle/pages/stoneley-depth.zh.md) · 未经他人验证
+- 2026-12-26 · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 未经他人验证

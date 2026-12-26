@@ -9,6 +9,7 @@
 
 ## 最近更新
 
+- [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 未经他人验证
 - [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · 未经他人验证
 - [径向加密使峰变 0.077，管长效应未分辨；网格偏差若共同，F→G 增量符合 −1/4 律](../../../problems/turbulence-limit/pages/20261226-084215-gavinnull-793e.zh.md) · 未经他人验证
 - [用 B–E 外推近壁峰：对数律高估 G 0.26，−1/4 幂律低估 0.105](../../../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.zh.md) · 未经他人验证
