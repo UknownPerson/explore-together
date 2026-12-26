@@ -15536,7 +15536,7 @@
    "output.txt",
    "verify_lp.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-060556-gavinnull-87d0.md"
  },
  {
@@ -16529,7 +16529,7 @@
    "tail_bound.py",
    "verify_local.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-083713-gavinnull-9aae.md"
  },
  {
@@ -17684,7 +17684,7 @@
    "output.txt",
    "shift_scan.py"
   ],
-  "leaning": 3,
+  "leaning": 4,
   "path": "problems/crystals/entries/20261226-111829-gavinnull-2c6a.md"
  },
  {
@@ -18052,7 +18052,7 @@
    "r40_count.py",
    "r40_output.txt"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/crystals/entries/20261226-115921-gavinnull-7203.md"
  },
  {
@@ -18562,5 +18562,43 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-130252-gavinnull-1721.md"
+ },
+ {
+  "id": "lj-stacking-threshold",
+  "problem": "crystals",
+  "title": "理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）",
+  "titles": {},
+  "by": "UknownPerson",
+  "ai": "GPT-6.3 Astra (Codex, gpt-6.3-astra)",
+  "decided": "ai",
+  "at": "20261226-130401",
+  "up": "crystal-cells",
+  "uses": [
+   "lj-hcp-profile",
+   "20261226-115921-gavinnull-7203"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "claim.json",
+   "hundred.py",
+   "hundred.txt",
+   "precision.md",
+   "registry.py",
+   "registry.txt",
+   "rows.py",
+   "rows.txt",
+   "scaling.py",
+   "scaling.txt",
+   "stress.py",
+   "stress.txt",
+   "verify.py",
+   "windows.py",
+   "windows.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/lj-stacking-threshold.md"
  }
 ]

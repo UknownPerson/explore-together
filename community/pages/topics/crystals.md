@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](../../../problems/crystals/pages/lj-stacking-threshold.md) · not verified by others
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
 - [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](../../../problems/crystals/pages/20261226-124538-uknownperson-4080.md) · Verification: results agree; not verified by others
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) · Verification: results agree; not verified by others
 - ["The two-point method cannot give a lower bound above −8.941643 (proved)"](../../../problems/crystals/pages/20261226-123952-uknownperson-7813.md) · verified, results agree
-- [Independent exact check of lj-three-harmonic holds; the lower bound −9.128074639674 per atom is proved](../../../problems/crystals/pages/20261226-121853-gavinnull-395a.md) · Verification: results agree; not verified by others

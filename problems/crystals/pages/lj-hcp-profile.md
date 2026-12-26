@@ -347,6 +347,7 @@ Results cited directly or indirectly that have not been verified by others: 1.
 
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](lj-four.md)
 - [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](20261226-124538-uknownperson-4080.md)
+- [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](lj-stacking-threshold.md)
 
 ## Participate
 
