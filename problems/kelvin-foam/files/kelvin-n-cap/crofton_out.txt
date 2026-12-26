@@ -1,0 +1,6 @@
+cube                         S=6.000000 Lambda=12.0000 M=9.4248 D=+6.2832 | pi*Lam/M=4.0000  MC mean m=3.9994+-0.0014  min m=3  MC M=9.416
+regular tetrahedron          S=7.205622 Lambda=12.2379 M=11.6911 D=+10.5666 | pi*Lam/M=3.2885  MC mean m=3.2875+-0.0008  min m=3  MC M=11.712
+truncated octahedron         S=5.314740 Lambda=16.0362 M=8.3965 D=+0.0000 | pi*Lam/M=6.0000  MC mean m=5.9967+-0.0026  min m=3  MC M=8.400
+regular dodecahedron         S=5.311614 Lambda=15.2167 M=8.4236 D=+0.9123 | pi*Lam/M=5.6751  MC mean m=5.6699+-0.0024  min m=3  MC M=8.427
+triangular prism 1x1x50      S=19.421273 Lambda=55.9716 M=58.0497 D=+57.4861 | pi*Lam/M=3.0291  MC mean m=3.0293+-0.0004  min m=3  MC M=58.135
+13-face D>=0 (parent rec.)   S=5.293290 Lambda=16.0792 M=8.4235 D=+0.0089 | pi*Lam/M=5.9968  MC mean m=5.9980+-0.0026  min m=3  MC M=8.419
