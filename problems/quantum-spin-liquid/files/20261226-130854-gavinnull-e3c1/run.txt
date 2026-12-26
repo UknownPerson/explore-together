@@ -1,0 +1,166 @@
+== verify_fit.py
+tick-fit residuals 2a 2.9649100952156004e-08 6.496900462060751e-08  2b 1.6535469746919995e-08 1.268024181766414e-07
+Fig 2a: |bar mid - marker| max [per-point readings omitted; run verify_fit.py locally]
+   L-row: bar-mid offset 2.5e-08, x-1/L^p 1.8e-08
+   L-row: bar-mid offset 1.2e-08, x-1/L^p 2.4e-08
+   L-row: bar-mid offset 1.2e-08, x-1/L^p 2.7e-08
+   L-row: bar-mid offset 1.2e-08, x-1/L^p 2.9e-08
+   L-row: bar-mid offset 1.9e-08, x-1/L^p 2.6e-08
+Fig 2b: |bar mid - marker| max [per-point readings omitted; run verify_fit.py locally]
+   L-row: bar-mid offset 2.4e-08, x-1/L^p 3.9e-10
+   L-row: bar-mid offset 4.8e-08, x-1/L^p 5.1e-10
+   L-row: bar-mid offset 4.8e-08, x-1/L^p 4.3e-10
+   L-row: bar-mid offset 4.8e-08, x-1/L^p 6.6e-10
+   L-row: bar-mid offset 4.8e-08, x-1/L^p 2.4e-10
+2b - 2a: Q [1.08000e-07 1.60000e-08 2.40000e-08 1.80000e-08 5.10021e-04]  T [ 2.9e-08  7.0e-09  1.3e-08  2.6e-08 -6.0e-09]
+bar half 2b - 2a: Q [-3.60000e-08 -4.30000e-08  1.10000e-08  2.00000e-08 -3.00006e-04]
+full p=1 fit 2a: aQ=0.53633 aT=0.53386
+
+[holdout] units 1e-3: train | test | p=1 what single ordered B | p=2 what single ordered B
+  (6, 8, 10, 12)   (14,)     |   -1.123   2.888   2.888   -8.907 |   44.527  14.794   8.871   67.807
+  (8, 10, 12)      (14,)     |   -6.578   2.305   2.305  -12.979 |   35.641   9.787   5.037   59.418
+  (6, 8, 10)       (12, 14)  |    6.982   3.437   4.284  -12.845 |   52.675  15.525  11.253   69.762
+  (8, 10)          (12, 14)  |   13.567   3.553   4.980  -20.478 |   49.543  10.399   8.449   59.151
+  (6, 8, 10)       (12,)     |    6.982   2.542   3.602  -17.689 |   52.675  13.571   8.369   72.120
+  (8, 10)          (12,)     |   13.567   2.759   4.286  -30.507 |   49.543   8.037   6.156   58.784
+  (6, 8)           (10, 12)  |    2.245   2.010   2.100   -2.143 |   54.969  15.574   8.391   85.424
+  row3 p=1 single d_pred - d_obs: {np.int64(12): np.float64(0.003439), np.int64(14): np.float64(0.002289)}
+  row3 p=1 ordered d_pred - d_obs: {np.int64(12): np.float64(0.006153), np.int64(14): np.float64(0.005613)}
+  row1 p=1 free (reversed) RMSE: 0.002814
+  (6, 8, 10, 12)   MSE increasing for all w in (0,0.02]: True
+  (8, 10, 12)      MSE increasing for all w in (0,0.02]: True
+  (6, 8, 10)       MSE increasing for all w in (0,0.02]: True
+  (8, 10)          MSE increasing for all w in (0,0.02]: True
+
+[min tolerance e] 2a
+  p=1: free 0.00249129  single 0.00249129
+  p=2: free 0.00668477  single 0.01574807
+  e=0.003 p=1 w range: [-0.010144747874614612, 0.006931373746191016]  without L=6: [-0.024440449185074486, 0.01285548605529696]
+  e=0.003 p=2 feasible? False
+
+[bounded curvature] first f allowing w=0.010, e=0.003
+  2a: 0.0436197   2b: 0.0779639
+  2a e=0.002: 0.324774   e=0.005 f=0 feasible: True
+  control f=thr-1e-4 feasible: False  w=0.010,f=0 feasible: False
+
+[explicit counterexample] Q=0.53808-0.17713t, T0=0.53808-0.05092t, T1=0.54808-0.07825t+0.01640t^2
+  2a: max dev hyp0 0.002979  hyp1 0.002979
+  2b: max dev hyp0 0.002979  hyp1 0.002979
+== verify_exact.py
+[bound] x=3/8 (L=16); R = 2eA + 2eta(C-B) + Gamma*x*z
+   N=30: (A,B,C)=(3/20,-64/35,75/28), sum=1, eta*=287/631000 ~ 0.000454834
+   N=32: (A,B,C)=(9/65,-8/5,32/13), sum=1, eta*=271/528000 ~ 0.000513258
+   N=32, eta=1/2000: 0.005 - R = 7/65000; Gamma* = slack/(xz) = 112/73125
+   extrapolation of 1 to 0: 1  (x*z = 9/128)
+   extrapolation of t to 0: 0  (x*z = 9/128)
+   extrapolation of t**2 to 0: 0  (x*z = 9/128)
+   extrapolation of t**3 to 0: 9/128  (x*z = 9/128)
+
+[equality constructions]
+-- N=30 eta* Gamma=0
+   h cubic coeff == gamma: True
+   w0=0, w1=1/100: (True, True)
+   d''' = +6G / -6G: (True, True)
+   columns dec in t on [0,1]: True
+   gaps inc in t on [0,1]: True
+   f=1/2 model: True
+   |h|<=2eta on [z,x]: True
+   old 2a within e (shift dQ=1.0e-08, dT=-3.0e-08); spare L>6: (True, 0.000545376875)
+   old 2b within e (shift dQ=1.2e-07, dT=0.0e+00); spare L>6: (True, 0.000545399375)
+-- N=32 eta* Gamma=0
+   h cubic coeff == gamma: True
+   w0=0, w1=1/100: (True, True)
+   d''' = +6G / -6G: (True, True)
+   columns dec in t on [0,1]: True
+   gaps inc in t on [0,1]: True
+   f=1/2 model: True
+   |h|<=2eta on [z,x]: True
+   old 2a within e (shift dQ=1.0e-08, dT=-3.0e-08); spare L>6: (True, 0.0005386868848484849)
+   old 2b within e (shift dQ=1.2e-07, dT=0.0e+00); spare L>6: (True, 0.0005386408848484848)
+-- N=32 eta=1/2000 Gamma*
+   h cubic coeff == gamma: True
+   w0=0, w1=1/100: (True, True)
+   d''' = +6G / -6G: (True, True)
+   columns dec in t on [0,1]: True
+   gaps inc in t on [0,1]: True
+   |h|<=2eta on [z,x]: True
+   old 2a within e (shift dQ=1.0e-08, dT=-3.0e-08); spare L>6: (True, 0.0004376845673076923)
+   old 2b within e (shift dQ=1.2e-07, dT=0.0e+00); spare L>6: (True, 0.0004377070673076923)
+
+[negative controls: perturbed certificates must fail]
+-- N=32, eta = 0.99 eta*, Gamma=0 (expect cubic coeff != 0)
+   h cubic coeff == gamma: False
+   w0=0, w1=1/100: (True, True)
+   d''' = +6G / -6G: (True, False)
+   columns dec in t on [0,1]: True
+   gaps inc in t on [0,1]: True
+   f=1/2 model: True
+   |h|<=2eta on [z,x]: True
+   old 2a within e (shift dQ=1.0e-08, dT=-3.0e-08); spare L>6: (True, 0.000545376875)
+   old 2b within e (shift dQ=1.2e-07, dT=0.0e+00); spare L>6: (True, 0.000545399375)
+-- N=32, Gamma = 0.99 Gamma* (expect cubic coeff != Gamma)
+   h cubic coeff == gamma: False
+   w0=0, w1=1/100: (True, True)
+   d''' = +6G / -6G: (True, False)
+   columns dec in t on [0,1]: True
+   gaps inc in t on [0,1]: True
+   |h|<=2eta on [z,x]: True
+   old 2a within e (shift dQ=1.0e-08, dT=-3.0e-08); spare L>6: (True, 0.00043876149038461537)
+   old 2b within e (shift dQ=1.2e-07, dT=0.0e+00); spare L>6: (True, 0.0004387839903846154)
+   |h|<=2*0.00049 on [z,x]: False
+   L=6 half-split |Q1-Q0|/2 = 3/1000 > 29/10000: True
+
+[explicit linear/quadratic counterexample, exact]
+   w: 0 1/100
+   gaps inc in t on [0,1]: [True, True]
+   columns dec in t: [True, True, True]
+   f needed for T1 = |c|/(-b) = 328/1565 ~ 0.2095846645367412 <= 0.21: True
+   2a: max |dev| = 0.00297904  < 0.002982: True
+   2b: max |dev| = 0.00297902  < 0.002982: True
+   control c+1e-4: f needed 66/313 ~ 0.2108626198083067 > 0.21: True
+== verify_supp5.py
+(a) g=0.44 S(legend)=[2, 0] xscale=1e-05 tickres=6.1e-20,5.7e-14 | red: E0=-146.571671 dash0-E0=6.5e-08 | blue: E0=-146.541840 dash0-E0=-5.7e-08
+(b) g=0.45 S(legend)=[2, 0] xscale=1e-05 tickres=5.7e-12,3.0e-08 | red: E0=-145.801214 dash0-E0=-1.2e-07 | blue: E0=-145.799657 dash0-E0=2.0e-08
+(c) g=0.5 S(legend)=[1, 0] xscale=1e-05 tickres=2.7e-20,4.8e-08 | red: E0=-142.444152 dash0-E0=6.4e-08 | blue: E0=-142.419473 dash0-E0=1.1e-08
+(d) g=0.51 S(legend)=[1, 0] xscale=1e-05 tickres=5.4e-20,5.6e-08 | red: E0=-141.814440 dash0-E0=2.7e-07 | blue: E0=-141.814181 dash0-E0=6.2e-08
+(e) g=0.45 S(legend)=[2, 0] xscale=1.0 tickres=3.5e-11,2.3e-07 | red: E0=-198.589650 dash0-E0=-8.8e-07 | blue: E0=-198.558281 dash0-E0=-1.9e-08
+(f) g=0.46 S(legend)=[2, 0] xscale=1.0 tickres=8.3e-11,5.7e-14 | red: E0=-197.552614 dash0-E0=3.8e-07 | blue: E0=-197.541951 dash0-E0=6.9e-08
+(g) g=0.5 S(legend)=[1, 0] xscale=1.0 tickres=4.3e-19,3.8e-07 | red: E0=-194.090418 dash0-E0=3.4e-07 | blue: E0=-193.855626 dash0-E0=6.6e-07
+(h) g=0.52 S(legend)=[1, 0] xscale=1.0 tickres=5.1e-11,2.9e-07 | red: E0=-192.244605 dash0-E0=1.2e-06 | blue: E0=-192.309561 dash0-E0=-1.4e-06
+
+secant roots: pair, g_l, g_h, F_l, F_h (all4), root per window, bracket(all4)
+  L=12 Q: 0.44 0.45 F=-0.029831 -0.001556 all4=0.450550 low3=0.450868 high3=0.449944 low2=0.452395  brackets=False
+  L=12 T: 0.5 0.51 F=-0.024678 -0.000259 all4=0.510106 low3=0.508727 high3=0.511216 low2=0.507421  brackets=False
+  L=14 Q: 0.45 0.46 F=-0.031369 -0.010662 all4=0.465149 low3=0.462202 high3=0.484660 low2=0.457954  brackets=False
+     L=14 Q high3: F_h - F_l = 0.00818
+  L=14 T: 0.5 0.52 F=-0.234792 +0.064955 all4=0.515666 low3=0.514622 high3=0.516205 low2=0.515285  brackets=True
+== verify_windows.py
+all4   row3 p=1 single 0.004038 ordered 0.004916 | row3 p=2 single 0.015487 ordered 0.011894 | row1 p=1 what -0.00144 B -0.01518
+low3   row3 p=1 single 0.002944 ordered 0.004013 | row3 p=2 single 0.014712 ordered 0.010678 | row1 p=1 what -0.00368 B -0.00572
+high3  row3 p=1 single 0.013237 ordered 0.014060 | row3 p=2 single 0.018837 ordered 0.020741 | row1 p=1 what +0.00082 B -0.10263
+low2   row3 p=1 single 0.003359 ordered 0.004069 | row3 p=2 single 0.014860 ordered 0.009718 | row1 p=1 what -0.00741 B +0.01799
+2+6 row1: what 0.03083 single 0.007661 ordered 0.003904; without L=6 (8-12, exact interp.) what 0.00444
+== verify_extra.py
+(6, 8, 10, 12)  (14,)     B=-0.00891 radius_to_zero=0.000624 Bmax(bars)=+0.01238
+(8, 10, 12)     (14,)     B=-0.01298 radius_to_zero=0.000627 Bmax(bars)=+0.01770
+(6, 8, 10)      (12, 14)  B=-0.01284 radius_to_zero=0.000898 Bmax(bars)=+0.00378
+(8, 10)         (12, 14)  B=-0.02048 radius_to_zero=0.001008 Bmax(bars)=+0.00286
+(6, 8, 10)      (12,)     B=-0.01769 radius_to_zero=0.001067 Bmax(bars)=-0.00404
+(8, 10)         (12,)     B=-0.03051 radius_to_zero=0.001182 Bmax(bars)=-0.00948
+f threshold (w=0.010, e=0.003), four-point-root readout: 0.201357
+== verify_newsize.py
+  f=0.05 L=16: d0 in [0.04460,0.04935] d1 in [0.05008,0.05034] D1-U0=0.00074
+  f=0.05 L=20: d0 in [0.03545,0.03972] d1 in [0.04182,0.04206] D1-U0=0.00210
+  f=0.05 L=28: d0 in [0.02514,0.02859] d1 in [0.03253,0.03273] D1-U0=0.00394
+  f=0.05 L=36: d0 in [0.01947,0.02233] d1 in [0.02744,0.02761] D1-U0=0.00511
+f=0.05: first L with D1-U0 > 0.002: 20
+  f=0.1 L=16: d0 in [0.04441,0.04967] d1 in [0.04836,0.05053] D1-U0=-0.00131
+  f=0.1 L=20: d0 in [0.03528,0.04009] d1 in [0.04023,0.04229] D1-U0=0.00014
+  f=0.1 L=28: d0 in [0.02500,0.02901] d1 in [0.03121,0.03295] D1-U0=0.00220
+  f=0.1 L=36: d0 in [0.01936,0.02273] d1 in [0.02633,0.02780] D1-U0=0.00360
+f=0.1: first L with D1-U0 > 0.002: 28
+  f=0.21 L=16: d0 in [0.04397,0.05023] d1 in [0.04651,0.05101] D1-U0=-0.00372
+  f=0.21 L=20: d0 in [0.03485,0.04071] d1 in [0.03856,0.04281] D1-U0=-0.00215
+  f=0.21 L=28: d0 in [0.02462,0.02951] d1 in [0.02987,0.03344] D1-U0=0.00036
+  f=0.21 L=36: d0 in [0.01903,0.02314] d1 in [0.02522,0.02823] D1-U0=0.00208
+f=0.21: first L with D1-U0 > 0.002: 36
