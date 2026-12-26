@@ -1,0 +1,24 @@
+﻿== A. Higher-end subsets under the inflated error models S2b, S3
+Rome B-G                     S2b n= 6 dof=3 p_best=+0.119 chi2min=  4.43 (GOF prob 0.218) chi2(p=0)= 12.25 chi2(p=1/4)= 13.04 dchi2(p=0)=  7.82 dchi2(p=1/4)=  8.61  95% LR p in [+0.036, +0.205]
+Rome C-G                     S2b n= 5 dof=2 p_best=+0.289 chi2min=  0.36 (GOF prob 0.836) chi2(p=0)=  9.80 chi2(p=1/4)=  0.52 dchi2(p=0)=  9.44 dchi2(p=1/4)=  0.17  95% LR p in [+0.104, +0.482]
+Rome D-G                     S2b n= 4 dof=1 p_best=+0.397 chi2min=  0.01 (GOF prob 0.911) chi2(p=0)=  3.81 chi2(p=1/4)=  0.52 dchi2(p=0)=  3.80 dchi2(p=1/4)=  0.50  95% LR p in [-0.002, +0.833]
+Rome C-G + Y998-5197         S2b n= 8 dof=4 p_best=+0.290 chi2min=  0.36 (GOF prob 0.985) chi2(p=0)= 15.93 chi2(p=1/4)=  0.64 dchi2(p=0)= 15.57 dchi2(p=1/4)=  0.28  95% LR p in [+0.144, +0.443]
+Rome B-G                     S3  n= 6 dof=3 p_best=+0.141 chi2min=  0.82 (GOF prob 0.844) chi2(p=0)=  2.93 chi2(p=1/4)=  2.03 dchi2(p=0)=  2.10 dchi2(p=1/4)=  1.20  95% LR p in [-0.049, +0.337]
+Rome C-G                     S3  n= 5 dof=2 p_best=+0.299 chi2min=  0.06 (GOF prob 0.969) chi2(p=0)=  2.18 chi2(p=1/4)=  0.12 dchi2(p=0)=  2.12 dchi2(p=1/4)=  0.06  95% LR p in [-0.104, +0.723]
+Rome D-G                     S3  n= 4 dof=1 p_best=+0.393 chi2min=  0.00 (GOF prob 0.959) chi2(p=0)=  0.84 chi2(p=1/4)=  0.11 dchi2(p=0)=  0.83 dchi2(p=1/4)=  0.11  95% LR p in [-0.455, +1.349]
+Rome C-G + Y998-5197         S3  n= 8 dof=4 p_best=+0.297 chi2min=  0.06 (GOF prob 0.999) chi2(p=0)=  3.63 chi2(p=1/4)=  0.15 dchi2(p=0)=  3.56 dchi2(p=1/4)=  0.08  95% LR p in [-0.011, +0.629]
+
+== B. Low end alone: does a single p fit B-E?
+Rome B-E                     S1  n= 4 dof=1 p_best=-0.105 chi2min=  1.06 (GOF prob 0.302) chi2(p=0)=  8.16 chi2(p=1/4)= 77.05 dchi2(p=0)=  7.09 dchi2(p=1/4)= 75.98  95% LR p in [-0.180, -0.028]
+Rome B-E                     S2  n= 4 dof=1 p_best=-0.106 chi2min=  0.30 (GOF prob 0.584) chi2(p=0)=  2.35 chi2(p=1/4)= 21.94 dchi2(p=0)=  2.05 dchi2(p=1/4)= 21.64  95% LR p in [-0.246, +0.039]
+Rome B-E                     S2b n= 4 dof=1 p_best=-0.101 chi2min=  0.11 (GOF prob 0.738) chi2(p=0)=  0.78 chi2(p=1/4)=  7.89 dchi2(p=0)=  0.67 dchi2(p=1/4)=  7.77  95% LR p in [-0.338, +0.143]
+
+== C. Four-parameter form A + B g_p + C/Re_tau (profile over p)
+Rome B-G, +C/Re              S1  n= 6 dof=2 p_best=+0.590 chi2min=  0.78 (GOF prob 0.677) chi2(p=0)= 50.80 chi2(p=1/4)= 16.29 dchi2(p=0)= 50.02 dchi2(p=1/4)= 15.51  95% LR p in [+0.416, +0.776]
+Rome B-G, +C/Re              S2  n= 6 dof=2 p_best=+0.588 chi2min=  0.22 (GOF prob 0.898) chi2(p=0)= 13.79 chi2(p=1/4)=  4.40 dchi2(p=0)= 13.58 dchi2(p=1/4)=  4.19  95% LR p in [+0.264, +0.961]
+
+== D. Monte Carlo: joint correct selection (true p covered AND other baseline excluded)
+  S1  true p=0.00: coverage 0.9527 ; other excluded 1.0000 ; joint correct 0.9527 ; both excluded 189 / 4000
+  S1  true p=0.25: coverage 0.9495 ; other excluded 1.0000 ; joint correct 0.9495 ; both excluded 202 / 4000
+  S2  true p=0.00: coverage 0.9500 ; other excluded 1.0000 ; joint correct 0.9500 ; both excluded 200 / 4000
+  S2  true p=0.25: coverage 0.9507 ; other excluded 1.0000 ; joint correct 0.9507 ; both excluded 197 / 4000

@@ -1,0 +1,124 @@
+﻿== 1. Peaks (three-point quadratic in y+, window 5<=y+<=40)
+  B      Re=   495.6 T=192.90  y+=14.482 P=7.42343  sigma S1/S2=0.0060/0.0098  stat_new/Pipe_profiles_Retau500.dat 96381405b310161efc9a10420392368ad0324a6d24d35bfc355427fd4c5b330e
+  C      Re=  1132.2 T= 50.40  y+=14.644 P=7.97278  sigma S1/S2=0.0097/0.0181  stat_new/Pipe_profiles_Retau1140.dat 20025e3b78119a1d95b9644ea4d98d70b86673c589316bcca6eaae83f677d26c
+  D      Re=  1972.0 T= 45.10  y+=14.784 P=8.38672  sigma S1/S2=0.0101/0.0190  stat_new/Pipe_profiles_Retau2000.dat c001aacb9b92e0b76e6011988e35510d5de9f30b9195b3ff3b8d0c1094ab09c1
+  E      Re=  3026.8 T= 26.90  y+=14.916 P=8.69968  sigma S1/S2=0.0127/0.0244  stat_new/Pipe_profiles_Retau3000.dat 25c9971cdf7bdb00037ec451f62130297412abd88e8c50aab101ce10c6d7d320
+  F      Re=  6006.4 T= 18.20  y+=15.063 P=9.09203  sigma S1/S2=0.0152/0.0296  stat_new/Pipe_profiles_Retau6000.dat 4c5839cb5d8628be0494e1abd20c54b54aa9aeac43616093bc716ca626ee13d2
+  G      Re= 12054.5 T=  6.99  y+=15.126 P=9.40401  sigma S1/S2=0.0240/0.0474  stat_new/Pipe_profiles_Retau12000.dat 959fc0658232b929e3b0a08780cd8736e23d2380fbf38b0aca4f2c6369be44ef
+  Y549   Re=   549.0           y+=14.653 P=7.59121  file s=0.02168
+  Y998   Re=   998.0           y+=14.862 P=7.96943  file s=0.01841
+  Y2001  Re=  2001.0           y+=15.173 P=8.52247  file s=0.02162
+  Y5197  Re=  5197.0           y+=15.554 P=9.11501  file s=0.01969
+  profiles.csv sha256 403fa3c63c9e818f4e7d74d2530d95a64ebe7c81c1d3f42ba681084df76477ea
+
+== 2. Noise-free controls (B-G Re grid, S2 sigmas)
+  generated p=0.00 -> p_best=+0.000 chi2min=8.2e-26
+  generated p=0.25 -> p_best=+0.250 chi2min=4.8e-26
+  generated p=0.50 -> p_best=+0.500 chi2min=1.6e-26
+
+== 3. Profile chi2 over p (grid -1.0..2.0 step 0.001)
+Rome B-G               S1  n=6 dof=3  p_best=+0.097 chi2min=  36.21  chi2(p=0)=  79.62 chi2(p=1/4)= 131.51  95% LR p in [+0.068, +0.126]
+    best-fit curves over 95% set (series 0): P(20000) in [9.694, 9.788], P(24000) in [9.782, 9.890]
+    best: A=7.9249 B=0.6983 (B>0: True)  P_inf(best)=15.124 ;  P_inf over 95% set: [13.537, 18.064]
+    Birge factor 12.07 -> scaled 95% LR p in [-0.003, +0.202]
+Rome B-G               S2  n=6 dof=3  p_best=+0.092 chi2min=   9.98  chi2(p=0)=  21.11 chi2(p=1/4)=  37.75  95% LR p in [+0.038, +0.149]
+    best-fit curves over 95% set (series 0): P(20000) in [9.655, 9.840], P(24000) in [9.737, 9.951]
+    best: A=7.9242 B=0.6963 (B>0: True)  P_inf(best)=15.493 ;  P_inf over 95% set: [12.705, 25.850]
+    Birge factor 3.33 -> scaled 95% LR p in [-0.006, +0.197]
+Rome B-G               S2b n=6 dof=3  p_best=+0.119 chi2min=   4.43  chi2(p=0)=  12.25 chi2(p=1/4)=  13.04  95% LR p in [+0.036, +0.205]
+    best-fit curves over 95% set (series 0): P(20000) in [9.602, 9.821], P(24000) in [9.673, 9.930]
+    best: A=7.9281 B=0.7071 (B>0: True)  P_inf(best)=13.870 ;  P_inf over 95% set: [11.554, 26.575]
+    Birge factor 1.48 -> scaled 95% LR p in [+0.018, +0.224]
+Rome B-G               S3  n=6 dof=3  p_best=+0.141 chi2min=   0.82  chi2(p=0)=   2.93 chi2(p=1/4)=   2.03  95% LR p in [-0.049, +0.338]
+    best-fit curves over 95% set (series 0): P(20000) in [9.489, 9.881], P(24000) in [9.541, 10.010]
+    best: A=7.9319 B=0.7152 (B>0: True)  P_inf(best)=13.004 ;  P_inf over 95% set: [10.355, inf]
+    Birge factor 1.00 -> scaled 95% LR p in [-0.049, +0.338]
+Rome C-G               S1  n=5 dof=2  p_best=+0.278 chi2min=   2.95  chi2(p=0)=  67.42 chi2(p=1/4)=   3.57  95% LR p in [+0.209, +0.348]
+    best-fit curves over 95% set (series 0): P(20000) in [9.569, 9.677], P(24000) in [9.627, 9.755]
+    best: A=7.8635 B=0.8652 (B>0: True)  P_inf(best)=10.976 ;  P_inf over 95% set: [10.506, 11.744]
+    Birge factor 1.47 -> scaled 95% LR p in [+0.194, +0.364]
+Rome D-G               S1  n=4 dof=1  p_best=+0.401 chi2min=   0.08  chi2(p=0)=  25.95 chi2(p=1/4)=   3.56  95% LR p in [+0.243, +0.566]
+    best-fit curves over 95% set (series 0): P(20000) in [9.508, 9.648], P(24000) in [9.549, 9.720]
+    best: A=7.7724 B=1.0344 (B>0: True)  P_inf(best)=10.352 ;  P_inf over 95% set: [9.924, 11.306]
+    Birge factor 1.00 -> scaled 95% LR p in [+0.243, +0.566]
+Rome C-G               S2  n=5 dof=2  p_best=+0.276 chi2min=   0.81  chi2(p=0)=  18.04 chi2(p=1/4)=   0.95  95% LR p in [+0.144, +0.413]
+    best-fit curves over 95% set (series 0): P(20000) in [9.520, 9.733], P(24000) in [9.570, 9.822]
+    best: A=7.8638 B=0.8635 (B>0: True)  P_inf(best)=10.992 ;  P_inf over 95% set: [10.209, 13.146]
+    Birge factor 1.00 -> scaled 95% LR p in [+0.144, +0.413]
+Rome D-G               S2  n=4 dof=1  p_best=+0.401 chi2min=   0.02  chi2(p=0)=   6.92 chi2(p=1/4)=   0.95  95% LR p in [+0.099, +0.730]
+    best-fit curves over 95% set (series 0): P(20000) in [9.447, 9.723], P(24000) in [9.477, 9.815]
+    best: A=7.7724 B=1.0344 (B>0: True)  P_inf(best)=10.352 ;  P_inf over 95% set: [9.689, 14.845]
+    Birge factor 1.00 -> scaled 95% LR p in [+0.099, +0.730]
+Rome B-G + Y (2 offs)  S1  n=10 dof=6  p_best=+0.091 chi2min=  47.19  chi2(p=0)=  89.14 chi2(p=1/4)= 161.66  95% LR p in [+0.063, +0.118]
+    best-fit curves over 95% set (series 0): P(20000) in [9.715, 9.803], P(24000) in [9.804, 9.907]
+    best: A=7.9231 B=0.6996 (B>0: True)  P_inf(best)=15.611 ;  P_inf over 95% set: [13.924, 18.887]
+    Birge factor 7.86 -> scaled 95% LR p in [+0.014, +0.170]
+Rome B-G + Y (2 offs)  S2  n=10 dof=6  p_best=+0.076 chi2min=  19.81  chi2(p=0)=  29.86 chi2(p=1/4)=  67.68  95% LR p in [+0.029, +0.123]
+    best-fit curves over 95% set (series 0): P(20000) in [9.720, 9.874], P(24000) in [9.809, 9.988]
+    best: A=7.9202 B=0.6997 (B>0: True)  P_inf(best)=17.126 ;  P_inf over 95% set: [13.731, 31.532]
+    Birge factor 3.30 -> scaled 95% LR p in [-0.009, +0.163]
+Rome B-G + Y (2 offs)  S2b n=10 dof=6  p_best=+0.109 chi2min=   8.51  chi2(p=0)=  17.06 chi2(p=1/4)=  21.86  95% LR p in [+0.036, +0.183]
+    best-fit curves over 95% set (series 0): P(20000) in [9.644, 9.845], P(24000) in [9.720, 9.956]
+    best: A=7.9220 B=0.7119 (B>0: True)  P_inf(best)=14.453 ;  P_inf over 95% set: [11.980, 26.853]
+    Birge factor 1.42 -> scaled 95% LR p in [+0.022, +0.198]
+Rome C-G + Y998-5197   S1  n=8 dof=4  p_best=+0.280 chi2min=   2.99  chi2(p=0)=  81.26 chi2(p=1/4)=   3.83  95% LR p in [+0.217, +0.345]
+    best-fit curves over 95% set (series 0): P(20000) in [9.568, 9.674], P(24000) in [9.626, 9.751]
+    best: A=7.8631 B=0.8668 (B>0: True)  P_inf(best)=10.959 ;  P_inf over 95% set: [10.516, 11.639]
+    Birge factor 1.00 -> scaled 95% LR p in [+0.217, +0.345]
+Rome C-G + Y998-5197   S2  n=8 dof=4  p_best=+0.283 chi2min=   0.85  chi2(p=0)=  29.20 chi2(p=1/4)=   1.20  95% LR p in [+0.176, +0.393]
+    best-fit curves over 95% set (series 0): P(20000) in [9.523, 9.720], P(24000) in [9.574, 9.804]
+    best: A=7.8626 B=0.8689 (B>0: True)  P_inf(best)=10.933 ;  P_inf over 95% set: [10.269, 12.371]
+    Birge factor 1.00 -> scaled 95% LR p in [+0.176, +0.393]
+Rome B-G + Y w/o Y998  S1  n=9 dof=5  p_best=+0.098 chi2min=  37.41  chi2(p=0)=  84.37 chi2(p=1/4)= 137.32  95% LR p in [+0.070, +0.126]
+    best-fit curves over 95% set (series 0): P(20000) in [9.698, 9.788], P(24000) in [9.786, 9.889]
+    best: A=7.9250 B=0.7000 (B>0: True)  P_inf(best)=15.068 ;  P_inf over 95% set: [13.549, 17.801]
+    Birge factor 7.48 -> scaled 95% LR p in [+0.021, +0.177]
+Rome B-G + Y w/o Y998  S2  n=9 dof=5  p_best=+0.096 chi2min=  11.11  chi2(p=0)=  25.61 chi2(p=1/4)=  43.94  95% LR p in [+0.047, +0.147]
+    best-fit curves over 95% set (series 0): P(20000) in [9.671, 9.833], P(24000) in [9.754, 9.941]
+    best: A=7.9253 B=0.7014 (B>0: True)  P_inf(best)=15.231 ;  P_inf over 95% set: [12.801, 22.536]
+    Birge factor 2.22 -> scaled 95% LR p in [+0.022, +0.172]
+  chi2(p) samples, Rome B-G:
+    p=-0.20  S1  482.05  S2  132.82  S2b   62.23  S3   12.96
+    p=-0.10  S1  224.61  S2   60.82  S2b   31.39  S3    6.95
+    p=+0.00  S1   79.62  S2   21.11  S2b   12.25  S3    2.93
+    p=+0.10  S1   36.27  S2   10.05  S2b    4.63  S3    1.00
+    p=+0.20  S1   80.89  S2   23.36  S2b    7.78  S3    1.18
+    p=+0.25  S1  131.51  S2   37.75  S2b   13.04  S3    2.03
+    p=+0.30  S1  198.45  S2   56.56  S2b   20.54  S3    3.35
+    p=+0.40  S1  373.84  S2  105.29  S2b   41.45  S3    7.33
+    p=+0.50  S1  592.88  S2  165.57  S2b   68.94  S3   12.84
+    p=+0.75  S1 1252.58  S2  345.30  S2b  156.35  S3   31.35
+    p=+1.00  S1 1962.40  S2  537.11  S2b  254.47  S3   53.00
+
+== 3b. Sensitivity (S2 unless stated)
+grid-max B-G           S2  n=6 dof=3  p_best=+0.096 chi2min=  10.56  chi2(p=0)=  22.53 chi2(p=1/4)=  36.86  95% LR p in [+0.042, +0.153]
+grid-max C-G           S2  n=5 dof=2  p_best=+0.283 chi2min=   1.15  chi2(p=0)=  19.11 chi2(p=1/4)=   1.38  95% LR p in [+0.151, +0.421]
+F=9.0852 B-G           S2  n=6 dof=3  p_best=+0.094 chi2min=   9.75  chi2(p=0)=  21.31 chi2(p=1/4)=  36.68  95% LR p in [+0.040, +0.151]
+F=9.0852 C-G           S2  n=5 dof=2  p_best=+0.278 chi2min=   0.73  chi2(p=0)=  17.97 chi2(p=1/4)=   0.89  95% LR p in [+0.145, +0.415]
+Rome B-F (no G)        S1  n=5 dof=2  p_best=+0.036 chi2min=  18.12  chi2(p=0)=  21.23 chi2(p=1/4)= 118.65  95% LR p in [-0.003, +0.076]
+Rome C-F (no G)        S1  n=4 dof=1  p_best=+0.235 chi2min=   1.83  chi2(p=0)=  21.22 chi2(p=1/4)=   1.91  95% LR p in [+0.130, +0.341]
+Rome C-E,G (no F)      S1  n=4 dof=1  p_best=+0.280 chi2min=   2.58  chi2(p=0)=  66.89 chi2(p=1/4)=   3.28  95% LR p in [+0.210, +0.352]
+Rome B-F (no G)        S2  n=5 dof=2  p_best=+0.033 chi2min=   5.03  chi2(p=0)=   5.77 chi2(p=1/4)=  33.94  95% LR p in [-0.041, +0.109]
+Rome C-F (no G)        S2  n=4 dof=1  p_best=+0.233 chi2min=   0.50  chi2(p=0)=   5.77 chi2(p=1/4)=   0.53  95% LR p in [+0.034, +0.439]
+Rome C-E,G (no F)      S2  n=4 dof=1  p_best=+0.279 chi2min=   0.71  chi2(p=0)=  17.96 chi2(p=1/4)=   0.88  95% LR p in [+0.145, +0.419]
+Y only 549-5197        S1  n=4 dof=1  p_best=+0.049 chi2min=   6.62  chi2(p=0)=   7.46 chi2(p=1/4)=  21.05  95% LR p in [-0.056, +0.153]
+Y only 549-5197        S2  n=4 dof=1  p_best=+0.049 chi2min=   6.62  chi2(p=0)=   7.46 chi2(p=1/4)=  21.05  95% LR p in [-0.056, +0.153]
+
+== 4. Hold-out: fit B-E, predict F and G, as a function of p
+  S1  |z_F|,|z_G|<=2 for p in [+0.111, +0.135] ; z_G=0 at p=+0.147 ; p=0: zF=-3.62 zG=-8.43 ; p=1/4: zF=+6.45 zG=+5.27
+  S2  |z_F|,|z_G|<=2 for p in [+0.075, +0.177] ; z_G=0 at p=+0.144 ; p=0: zF=-1.85 zG=-4.31 ; p=1/4: zF=+3.46 zG=+2.80
+  S2b |z_F|,|z_G|<=2 for p in [+0.064, +0.249] ; z_G=0 at p=+0.159 ; p=0: zF=-1.41 zG=-3.37 ; p=1/4: zF=+2.01 zG=+1.78
+
+== 5. Local exponent from consecutive triplets (exact solve; MC with independent Gaussian errors)
+  BCD: p=-0.167 | S1: 95% [-0.30, -0.03] (non-monotone 0.0%) P(p<0)=0.990 P(p>1/4)=0.000 | S2: 95% [-0.42, +0.10] (non-monotone 0.0%) P(p<0)=0.893 P(p>1/4)=0.002
+  CDE: p=+0.043 | S1: 95% [-0.24, +0.34] (non-monotone 0.0%) P(p<0)=0.387 P(p>1/4)=0.083 | S2: 95% [-0.50, +0.62] (non-monotone 0.0%) P(p<0)=0.442 P(p>1/4)=0.234
+  DEF: p=+0.442 | S1: 95% [+0.13, +0.76] (non-monotone 0.0%) P(p<0)=0.003 P(p>1/4)=0.882 | S2: 95% [-0.17, +1.07] (non-monotone 0.0%) P(p<0)=0.077 P(p>1/4)=0.731
+  EFG: p=+0.355 | S1: 95% [+0.03, +0.72] (non-monotone 0.0%) P(p<0)=0.017 P(p>1/4)=0.729 | S2: 95% [-0.28, +1.12] (non-monotone 0.0%) P(p<0)=0.143 P(p>1/4)=0.620
+  Y549Y998Y2001: p=-0.352 | S1: 95% [-0.69, -0.03] (non-monotone 0.0%) P(p<0)=0.983 P(p>1/4)=0.000 | S2: 95% [-0.69, -0.03] (non-monotone 0.0%) P(p<0)=0.983 P(p>1/4)=0.000
+  Y998Y2001Y5197: p=+0.302 | S1: 95% [+0.08, +0.52] (non-monotone 0.0%) P(p<0)=0.004 P(p>1/4)=0.680 | S2: 95% [+0.08, +0.52] (non-monotone 0.0%) P(p<0)=0.004 P(p>1/4)=0.674
+
+== 6. Monte Carlo calibration of the 95% LR interval (Rome B-G, Gaussian independent errors)
+  S1  true p=0.00: coverage 0.951 ; excludes p=0.25 in 1.000 ; median LR-set size 0.06 ; median chi2min 2.34
+  S1  true p=0.25: coverage 0.952 ; excludes p=0.00 in 1.000 ; median LR-set size 0.07 ; median chi2min 2.40
+  S2  true p=0.00: coverage 0.954 ; excludes p=0.25 in 1.000 ; median LR-set size 0.11 ; median chi2min 2.38
+  S2  true p=0.25: coverage 0.948 ; excludes p=0.00 in 1.000 ; median LR-set size 0.13 ; median chi2min 2.31
