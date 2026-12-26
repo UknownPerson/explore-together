@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1170 458" width="1170" height="458">
+<title>Bowdoin Glacier, July 2014. Clock alignment and increment differences.</title>
+<desc>GPS curves match best at a two-hour offset, temperature at zero. Only the two-hour fits allow a reversal among the tested peak partitions.</desc>
+<rect width="1170" height="458" fill="white"/>
+<g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+<text x="25" y="34" text-anchor="start" font-size="22" font-weight="700" fill="#152c42">Bowdoin Glacier   /   2014 年 7 月</text>
+<path d="M807.00 27.00 L833.00 27.00" stroke="#bc3e21" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="820.00" cy="27.00" r="3.5" fill="#bc3e21"/>
+<text x="841" y="33" text-anchor="start" font-size="17" font-weight="700" fill="#bc3e21">GPS1</text>
+<path d="M927.00 27.00 L953.00 27.00" stroke="#005d9b" stroke-width="2" stroke-dasharray="none"/>
+<rect x="937.00" y="24.00" height="6" width="6" fill="#005d9b"/>
+<text x="961" y="33" text-anchor="start" font-size="17" font-weight="700" fill="#005d9b">GPS2</text>
+<path d="M1047.00 27.00 L1073.00 27.00" stroke="#067566" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1060.00 23.00 l4 7 h-8 Z" fill="#067566"/>
+<text x="1081" y="33" text-anchor="start" font-size="17" font-weight="700" fill="#067566">GPS3</text>
+<path d="M25.00 52.00 L1145.00 52.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="36" y="83" text-anchor="start" font-size="20" font-weight="700" fill="#152c42">A   冰速曲线配准</text>
+<text x="36" y="111" text-anchor="start" font-size="16" font-weight="400" fill="#4a6374">均方根误差（m/d）</text>
+<path d="M78.00 348.00 L370.00 348.00" stroke="#152c42" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="69" y="353.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.00</text>
+<path d="M78.00 305.40 L370.00 305.40" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="69" y="310.4" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.05</text>
+<path d="M78.00 262.80 L370.00 262.80" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="69" y="267.8" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.10</text>
+<path d="M78.00 220.20 L370.00 220.20" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="69" y="225.2" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.15</text>
+<path d="M78.00 177.60 L370.00 177.60" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="69" y="182.6" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.20</text>
+<path d="M78.00 135.00 L370.00 135.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="69" y="140.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.25</text>
+<text x="78.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-6</text>
+<text x="126.66666666666666" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-4</text>
+<text x="175.33333333333331" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-2</text>
+<text x="224.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">0</text>
+<text x="272.66666666666663" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">2</text>
+<text x="321.33333333333337" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">4</text>
+<text x="370.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">6</text>
+<text x="224.0" y="397" text-anchor="middle" font-size="16" font-weight="400" fill="#152c42">文件时刻 − 图上时刻（h）</text>
+<path d="M272.67 161.00 L272.67 346.00" stroke="#4a6374" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="272.66666666666663" y="153" text-anchor="middle" font-size="16" font-weight="700" fill="#152c42">+2 h</text>
+<polyline points="78.00,136.52 84.08,137.20 90.17,138.66 96.25,140.76 102.33,142.89 108.42,145.38 114.50,148.31 120.58,151.35 126.67,154.35 132.75,157.40 138.83,160.61 144.92,163.59 151.00,166.77 157.08,170.68 163.17,175.26 169.25,180.47 175.33,186.28 181.42,192.65 187.50,199.41 193.58,206.70 199.67,214.03 205.75,221.69 211.83,229.65 217.92,237.66 224.00,244.93 230.08,252.08 236.17,259.03 242.25,266.40 248.33,274.43 254.42,282.79 260.50,290.24 266.58,295.88 272.67,298.28 278.75,296.73 284.83,291.67 290.92,284.61 297.00,276.14 303.08,267.26 309.17,258.18 315.25,249.33 321.33,241.07 327.42,233.22 333.50,225.77 339.58,218.12 345.67,210.52 351.75,202.94 357.83,195.33 363.92,187.88 370.00,180.75" fill="none" stroke="#bc3e21" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="272.67" cy="298.28" r="3.5" fill="#bc3e21"/>
+<polyline points="78.00,209.55 84.08,211.30 90.17,213.23 96.25,215.34 102.33,217.34 108.42,219.33 114.50,221.57 120.58,224.27 126.67,227.31 132.75,230.54 138.83,233.74 144.92,236.86 151.00,240.09 157.08,243.01 163.17,246.02 169.25,249.22 175.33,252.40 181.42,255.79 187.50,259.26 193.58,262.66 199.67,265.70 205.75,269.11 211.83,272.18 217.92,274.70 224.00,276.49 230.08,278.26 236.17,281.34 242.25,285.70 248.33,290.53 254.42,295.79 260.50,300.54 266.58,304.04 272.67,305.89 278.75,305.03 284.83,301.98 290.92,297.06 297.00,291.15 303.08,285.28 309.17,279.80 315.25,274.69 321.33,269.98 327.42,265.68 333.50,261.62 339.58,257.55 345.67,253.57 351.75,249.65 357.83,245.59 363.92,241.57 370.00,237.63" fill="none" stroke="#005d9b" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="269.67" y="302.89" height="6" width="6" fill="#005d9b"/>
+<polyline points="78.00,221.94 84.08,223.74 90.17,225.72 96.25,228.25 102.33,231.00 108.42,233.68 114.50,236.18 120.58,238.98 126.67,241.76 132.75,244.19 138.83,246.07 144.92,247.12 151.00,249.01 157.08,250.64 163.17,252.29 169.25,254.22 175.33,256.59 181.42,259.76 187.50,262.81 193.58,265.29 199.67,266.94 205.75,269.48 211.83,272.01 217.92,274.18 224.00,275.34 230.08,276.43 236.17,278.79 242.25,282.45 248.33,286.56 254.42,290.32 260.50,293.64 266.58,296.39 272.67,297.65 278.75,296.97 284.83,294.70 290.92,290.70 297.00,286.55 303.08,282.51 309.17,278.53 315.25,274.92 321.33,271.91 327.42,268.98 333.50,266.54 339.58,264.06 345.67,261.67 351.75,259.11 357.83,256.51 363.92,253.90 370.00,251.32" fill="none" stroke="#067566" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M272.67 293.65 l4 7 h-8 Z" fill="#067566"/>
+<text x="414" y="83" text-anchor="start" font-size="20" font-weight="700" fill="#152c42">B   气温曲线配准</text>
+<text x="414" y="111" text-anchor="start" font-size="16" font-weight="400" fill="#4a6374">均方根误差（°C）</text>
+<path d="M456.00 348.00 L748.00 348.00" stroke="#152c42" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="447" y="353.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.0</text>
+<path d="M456.00 294.75 L748.00 294.75" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="447" y="299.75" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.5</text>
+<path d="M456.00 241.50 L748.00 241.50" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="447" y="246.5" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">1.0</text>
+<path d="M456.00 188.25 L748.00 188.25" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="447" y="193.25" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">1.5</text>
+<path d="M456.00 135.00 L748.00 135.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="447" y="140.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">2.0</text>
+<text x="456.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-6</text>
+<text x="504.6666666666667" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-4</text>
+<text x="553.3333333333334" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">-2</text>
+<text x="602.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">0</text>
+<text x="650.6666666666666" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">2</text>
+<text x="699.3333333333334" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">4</text>
+<text x="748.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">6</text>
+<text x="602.0" y="397" text-anchor="middle" font-size="16" font-weight="400" fill="#152c42">文件时刻 − 图上时刻（h）</text>
+<path d="M602.00 161.00 L602.00 346.00" stroke="#4a6374" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="602.0" y="153" text-anchor="middle" font-size="16" font-weight="700" fill="#152c42">0 h</text>
+<polyline points="456.00,155.42 462.08,161.55 468.17,167.77 474.25,174.08 480.33,180.45 486.42,186.80 492.50,193.14 498.58,199.43 504.67,205.72 510.75,212.07 516.83,218.52 522.92,225.08 529.00,231.81 535.08,238.81 541.17,246.09 547.25,253.74 553.33,261.78 559.42,270.18 565.50,278.93 571.58,288.11 577.67,297.59 583.75,307.10 589.83,316.14 595.92,323.67 602.00,327.53 608.08,325.59 614.17,319.05 620.25,310.37 626.33,300.94 632.42,291.41 638.50,282.05 644.58,272.98 650.67,264.26 656.75,255.92 662.83,247.94 668.92,240.29 675.00,232.95 681.08,225.89 687.17,219.06 693.25,212.44 699.33,205.99 705.42,199.71 711.50,193.58 717.58,187.60 723.67,181.78 729.75,176.08 735.83,170.53 741.92,165.15 748.00,159.93" fill="none" stroke="#693a90" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="602.00" cy="327.53" r="3.5" fill="#693a90"/>
+<text x="793" y="83" text-anchor="start" font-size="20" font-weight="700" fill="#152c42">C   两次增量之差</text>
+<text x="793" y="111" text-anchor="start" font-size="16" font-weight="400" fill="#4a6374">21 日增量 − 19 日增量（m/d）</text>
+<path d="M835.00 348.00 L1127.00 348.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="826" y="353.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">-0.8</text>
+<path d="M835.00 305.40 L1127.00 305.40" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="826" y="310.40000000000003" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">-0.6</text>
+<path d="M835.00 262.80 L1127.00 262.80" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="826" y="267.8" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">-0.4</text>
+<path d="M835.00 220.20 L1127.00 220.20" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="826" y="225.2" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">-0.2</text>
+<path d="M835.00 177.60 L1127.00 177.60" stroke="#152c42" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="826" y="182.6" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.0</text>
+<path d="M835.00 135.00 L1127.00 135.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="826" y="140.0" text-anchor="end" font-size="14" font-weight="400" fill="#4a6374">0.2</text>
+<text x="859.3333333333334" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">2</text>
+<path d="M849.33 268.59 L849.33 174.67" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="849.33" cy="268.59" r="3.5" fill="#bc3e21"/>
+<circle cx="849.33" cy="174.67" r="3.5" fill="#bc3e21"/>
+<path d="M859.33 234.70 L859.33 163.98" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="856.33" y="231.70" height="6" width="6" fill="#005d9b"/>
+<rect x="856.33" y="160.98" height="6" width="6" fill="#005d9b"/>
+<path d="M869.33 294.88 L869.33 138.27" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M869.33 290.88 l4 7 h-8 Z" fill="#067566"/>
+<path d="M869.33 134.27 l4 7 h-8 Z" fill="#067566"/>
+<text x="908.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">3</text>
+<path d="M898.00 282.67 L898.00 232.34" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="898.00" cy="282.67" r="3.5" fill="#bc3e21"/>
+<circle cx="898.00" cy="232.34" r="3.5" fill="#bc3e21"/>
+<path d="M908.00 240.45 L908.00 208.17" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="905.00" y="237.45" height="6" width="6" fill="#005d9b"/>
+<rect x="905.00" y="205.17" height="6" width="6" fill="#005d9b"/>
+<path d="M918.00 265.56 L918.00 210.06" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M918.00 261.56 l4 7 h-8 Z" fill="#067566"/>
+<path d="M918.00 206.06 l4 7 h-8 Z" fill="#067566"/>
+<text x="956.6666666666666" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">4</text>
+<path d="M946.67 305.20 L946.67 252.81" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="946.67" cy="305.20" r="3.5" fill="#bc3e21"/>
+<circle cx="946.67" cy="252.81" r="3.5" fill="#bc3e21"/>
+<path d="M956.67 252.10 L956.67 215.92" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="953.67" y="249.10" height="6" width="6" fill="#005d9b"/>
+<rect x="953.67" y="212.92" height="6" width="6" fill="#005d9b"/>
+<path d="M966.67 250.18 L966.67 214.07" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M966.67 246.18 l4 7 h-8 Z" fill="#067566"/>
+<path d="M966.67 210.07 l4 7 h-8 Z" fill="#067566"/>
+<text x="1005.3333333333334" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">6</text>
+<path d="M995.33 322.79 L995.33 297.38" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="995.33" cy="322.79" r="3.5" fill="#bc3e21"/>
+<circle cx="995.33" cy="297.38" r="3.5" fill="#bc3e21"/>
+<path d="M1005.33 263.35 L1005.33 243.31" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="1002.33" y="260.35" height="6" width="6" fill="#005d9b"/>
+<rect x="1002.33" y="240.31" height="6" width="6" fill="#005d9b"/>
+<path d="M1015.33 254.77 L1015.33 235.99" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M1015.33 250.77 l4 7 h-8 Z" fill="#067566"/>
+<path d="M1015.33 231.99 l4 7 h-8 Z" fill="#067566"/>
+<text x="1054.0" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">8</text>
+<path d="M1044.00 323.50 L1044.00 287.06" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1044.00" cy="323.50" r="3.5" fill="#bc3e21"/>
+<circle cx="1044.00" cy="287.06" r="3.5" fill="#bc3e21"/>
+<path d="M1054.00 264.09 L1054.00 247.12" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="1051.00" y="261.09" height="6" width="6" fill="#005d9b"/>
+<rect x="1051.00" y="244.12" height="6" width="6" fill="#005d9b"/>
+<path d="M1064.00 270.41 L1064.00 242.50" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M1064.00 266.41 l4 7 h-8 Z" fill="#067566"/>
+<path d="M1064.00 238.50 l4 7 h-8 Z" fill="#067566"/>
+<text x="1102.6666666666667" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#4a6374">12</text>
+<path d="M1092.67 318.39 L1092.67 269.27" stroke="#bc3e21" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="1092.67" cy="318.39" r="3.5" fill="#bc3e21"/>
+<circle cx="1092.67" cy="269.27" r="3.5" fill="#bc3e21"/>
+<path d="M1102.67 271.36 L1102.67 247.89" stroke="#005d9b" stroke-width="3" stroke-dasharray="none"/>
+<rect x="1099.67" y="268.36" height="6" width="6" fill="#005d9b"/>
+<rect x="1099.67" y="244.89" height="6" width="6" fill="#005d9b"/>
+<path d="M1112.67 280.70 L1112.67 257.39" stroke="#067566" stroke-width="3" stroke-dasharray="none"/>
+<path d="M1112.67 276.70 l4 7 h-8 Z" fill="#067566"/>
+<path d="M1112.67 253.39 l4 7 h-8 Z" fill="#067566"/>
+<text x="981.0" y="397" text-anchor="middle" font-size="16" font-weight="400" fill="#152c42">每侧窗宽（h）</text>
+<path d="M25.00 412.00 L1145.00 412.00" stroke="#d5dfe5" stroke-width="1" stroke-dasharray="none"/>
+<text x="25" y="440" text-anchor="start" font-size="16" font-weight="400" fill="#4a6374">A、B  同一曲线各时差共用样本，误差越小越接近论文图 6b。</text>
+<text x="607" y="440" text-anchor="start" font-size="16" font-weight="400" fill="#4a6374">C  每站有 83 种取样，竖线连接最小值和最大值。</text>
+</g></svg>
