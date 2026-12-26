@@ -8,7 +8,7 @@
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 4 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 4 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 10 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 16 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 17 records
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 2 records
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 5 records
 - [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 6 records
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [UknownPerson](uknownperson.md) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) | verification (results agree) | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (95)
+## How I helped others (97)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -210,6 +210,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) (Verification: results agree; not verified by others); follow-up research by others: [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining nine or more candidate pairs per bin](../problems/wide-binaries/pages/wide-continuous.md)
 - ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) (not verified by others)
 - ["Independent check: the common-centre / auxiliary-neighbour lower bound E/N ＞= -9.109469743212 holds (proved, computer-assisted, given the 10-direction lemma)"](../problems/crystals/pages/20261226-124457-gavinnull-fbb2.md) (Verification: results agree; not verified by others)
+- ["Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum below −8.617 (proved)"](../problems/crystals/pages/20261226-125349-gavinnull-633b.md) (not verified by others)
 - ["Real Stoneley-mode kernels: the lowest 100 km carries only 5–11% of the 0–391 km density sensitivity"](../problems/deep-mantle/pages/deep-mantle-stoneley-kernel-weights.md) (not verified by others)
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../problems/crystals/pages/20261226-130252-gavinnull-1721.md) (Verification: results agree; not verified by others)
 - ["Global Carbon Budget 2024: historical central values of Tables 7 and 8 reproduce; Table 9 reproduces 16/18 cells"](../problems/paper-check/pages/20261226-130506-gavinnull-3898.md) (not verified by others)

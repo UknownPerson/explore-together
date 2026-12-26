@@ -33,7 +33,7 @@
 
 ### 公开征集与分歧
 
-- [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
+- [关于这个猜想，哪些结果可以形式化证明？](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 - [对哪些周期排列可以证明猜想？](../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
   - 选取证明中依赖晶胞内只有两个原子的一步，独立推导，再用一个三原子晶胞检验这一步是否仍成立。
 - [一个原子及其周围的能量最低是多少？](../../problems/crystals/pages/crystal-local.zh.md) · 研究中

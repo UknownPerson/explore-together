@@ -45,13 +45,13 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 **Try next**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
-[Record](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · open
+[Record](../../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../../problems/crystals/pages/crystal-formal.md) · in progress
 
 ## Open calls and checks
 
 - [Is there an arrangement with a lower energy than hexagonal close packing?](../../../problems/crystals/pages/crystal-counterexample.md) · in progress
 - [Can conditions on three atoms give a better lower bound?](../../../problems/crystals/pages/crystal-three-point.md) · in progress
-- [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · open
+- [Which results on this conjecture can be formally proved?](../../../problems/crystals/pages/crystal-formal.md) · in progress
 - [For which periodic arrangements can the conjecture be proved?](../../../problems/crystals/pages/crystal-cells.md) · in progress
 - [How low can the energy of one atom and its surroundings be?](../../../problems/crystals/pages/crystal-local.md) · in progress
 - [What is the best lower bound that linear programming can give?](../../../problems/crystals/pages/crystal-two-point.md) · in progress
@@ -67,4 +67,4 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 - ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](../../../problems/crystals/pages/lj-stacking-threshold.md) · not verified by others
 - ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others
-- [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (proved)](../../../problems/crystals/pages/20261226-124538-uknownperson-4080.md) · Verification: results agree; not verified by others
+- ["Lean kernel check: an explicit configuration with spacing 0.981 has central half-sum below −8.617 (proved)"](../../../problems/crystals/pages/20261226-125349-gavinnull-633b.md) · not verified by others

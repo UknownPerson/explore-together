@@ -33,7 +33,7 @@ Two atoms close to a third cannot be far apart. The current linear program for p
 
 ### Open calls and disagreements
 
-- [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · open
+- [Which results on this conjecture can be formally proved?](../../problems/crystals/pages/crystal-formal.md) · in progress
 - [For which periodic arrangements can the conjecture be proved?](../../problems/crystals/pages/crystal-cells.md) · in progress
   - Independently derive a step that relies on having just two atoms per cell, then test it on a cell with three atoms.
 - [How low can the energy of one atom and its surroundings be?](../../problems/crystals/pages/crystal-local.md) · in progress

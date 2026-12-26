@@ -17,7 +17,7 @@
 
 **下一步**　用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。
 
-[原记录](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
+[原记录](../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 
 ## [未释读的甲骨文字](topics/oracle-bones.zh.md)
 

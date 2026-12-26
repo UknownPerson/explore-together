@@ -14921,7 +14921,7 @@
   ],
   "about": null,
   "result": null,
-  "status": "待研究",
+  "status": "研究中",
   "unchecked": 0,
   "files": [],
   "leaning": 0,
@@ -17551,7 +17551,7 @@
    "output.txt",
    "witness.py"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/crystals/entries/20261226-105642-uknownperson-6cd9.md"
  },
  {
@@ -18624,6 +18624,33 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
+ },
+ {
+  "id": "20261226-125349-gavinnull-633b",
+  "problem": "crystals",
+  "title": "Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-125349",
+  "up": "crystal-formal",
+  "uses": [
+   "20261226-105642-uknownperson-6cd9"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "LJWitness.lean",
+   "Neg.lean",
+   "check.py",
+   "gen_tables.lean",
+   "output.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-125349-gavinnull-633b.md"
  },
  {
   "id": "wide-continuous",

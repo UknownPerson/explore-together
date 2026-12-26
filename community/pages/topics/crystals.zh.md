@@ -45,13 +45,13 @@
 
 **可以继续做**　用 Lean 4 编译原证明，核对势函数和原子对的计数方式是否与课题一致，并列出所用公理。
 
-[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
+[原记录](../../../problems/crystals/pages/crystal-baseline.zh.md) · 已验证，结果一致 · [相关记录 1](../../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 
 ## 正在征集和待核查的问题
 
 - [是否有能量低于六方密堆积的排列？](../../../problems/crystals/pages/crystal-counterexample.zh.md) · 研究中
 - [加入三个原子之间的条件，能否得到更好的下界？](../../../problems/crystals/pages/crystal-three-point.zh.md) · 研究中
-- [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 待研究
+- [关于这个猜想，哪些结果可以形式化证明？](../../../problems/crystals/pages/crystal-formal.zh.md) · 研究中
 - [对哪些周期排列可以证明猜想？](../../../problems/crystals/pages/crystal-cells.zh.md) · 研究中
 - [一个原子及其周围的能量最低是多少？](../../../problems/crystals/pages/crystal-local.zh.md) · 研究中
 - [线性规划方法最多能给出多好的下界？](../../../problems/crystals/pages/crystal-two-point.zh.md) · 研究中
@@ -67,4 +67,4 @@
 - [独立复核：lj-four 四类局部界与参考能量成立（已证明），终点分类可复现](../../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.zh.md) · 验证：结果一致；未经他人验证
 - [理想空位三角层交替最优的逐层间距门槛是 ABC 与 ABAB 等能点（已证明）](../../../problems/crystals/pages/lj-stacking-threshold.zh.md) · 未经他人验证
 - [独立复核：两点法下界不可能高于 −8.941643688036，结论成立（已证明）](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.zh.md) · 验证：结果一致；未经他人验证
-- [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../../../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) · 验证：结果一致；未经他人验证
+- [Lean 内核检查：间距 0.981 的显式构型中心份额低于 −8.617（已证明）](../../../problems/crystals/pages/20261226-125349-gavinnull-633b.zh.md) · 未经他人验证

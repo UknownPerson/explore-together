@@ -17,7 +17,7 @@ The program checked both certificate inequalities using exact fractions. The aut
 
 **Next step**　Build the Lean 4 proof and list its axioms. Check that it uses the same potential and counts each atom pair once.
 
-[Record](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · open
+[Record](../../problems/crystals/pages/crystal-baseline.md) · verified, results agree · [Source 1](../../problems/crystals/pages/crystal-formal.md) · in progress
 
 ## [Undeciphered oracle bone characters](topics/oracle-bones.md)
 
