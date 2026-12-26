@@ -1,0 +1,54 @@
+step  main  shift  ratio%
+raw 1817594 517993 28.498828671309436
+A 1816363 517993 28.51814312447457
+P 579468 10077 1.7390088840108513
+Q 440634 8305 1.884784197315686
+F 285715 6535 2.2872442818892953
+H 137635 809 0.5877865368547245
+main duplicate pair ids: 0
+
+fixed-weight ratios with original 10 bins (prev-step main composition):
+A->P: 16.52205%  raw A: 28.51814%
+P->Q: 1.65777%  raw P: 1.73901%
+Q->F: 1.72393%  raw Q: 1.88478%
+F->H: 1.06239%  raw F: 2.28724%
+Q->F bins: Q_i [128312, 95477, 103826, 48121, 28782, 10702, 9171, 8183, 7613, 447]
+ F_i [35229, 57922, 90720, 43595, 26088, 9700, 8331, 7301, 6452, 377]
+ S_i [6, 7, 20, 42, 100, 159, 392, 1342, 4225, 242]
+equivalent shift count 7596.236242639222
+
+n F,U,S: 285715 154919 6535  nQ 440634  Q ratio 1.8847842%
+S closer (log sep) to a U than to any F: 953 of 6535 ; max margin dF-dU = 0.000137 dex
+
+Laplace-kernel weighting, Q->F:
+h=0.01  E=1075.3954 (coarse diff -1.34e-03)  ratio=1.727147%  change=-0.15764 pp
+h=0.02  E=1073.3179 (coarse diff -1.24e-03)  ratio=1.726675%  change=-0.15811 pp
+h=0.05  E=1062.2127 (coarse diff -2.78e-03)  ratio=1.724155%  change=-0.16063 pp
+h=0.1   E=1031.1213 (coarse diff -3.90e-03)  ratio=1.717099%  change=-0.16769 pp
+h=0.2   E=962.9108 (coarse diff -1.42e-03)  ratio=1.701619%  change=-0.18317 pp
+h=0.5   E=1316.8051 (coarse diff -3.72e-04)  ratio=1.781934%  change=-0.10285 pp
+h=1     E=2294.1618 (coarse diff -2.02e-04)  ratio=2.003740%  change=+0.11896 pp
+h=2     E=3050.8240 (coarse diff -9.33e-05)  ratio=2.175462%  change=+0.29068 pp
+
+crossing scan (E vs 1770 lost shift pairs): 1770
+h=0.5: E=1316.8052
+h=0.6: E=1548.0790
+h=0.69: E=1747.9462
+h=0.695: E=1758.5829
+h=0.7: E=1769.1635
+h=0.7004: E=1770.0075
+h=0.7008: E=1770.8511
+h=0.705: E=1779.6874
+h=0.71: E=1790.1539
+h=0.8: E=1968.2738
+h=5: E=3437.9398
+h=50: E=3542.1124
+
+other steps at h=0.05 (prev-step main composition):
+A->P: 16.91004%
+P->Q: 1.65921%
+Q->F: 1.72415%
+F->H: 1.09526%
+
+mergers: lower 508 not lower 4 [[], [100000], [200000], [100000, 200000]]
+atoms 447169 events 447169 per old bin [128318, 95484, 103846, 48163, 28882, 10861, 9563, 9525, 11838, 689]

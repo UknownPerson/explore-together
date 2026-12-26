@@ -1,0 +1,5 @@
+lost 1770 grid points 241
+sign changes between: [(np.float64(0.69675), np.float64(0.71917))]
+min E on grid 951.707 at h=0.2450; max E for h<0.69: 1715.765
+E monotone increasing for h>0.2 on grid: False
+crossing h in [0.700396, 0.700396]
