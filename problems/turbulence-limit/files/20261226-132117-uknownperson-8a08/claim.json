@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "statement": "用打印到小数点后十位的四个实测减预测误差计算，三点插值下 Q 与 L 的两点等权平均绝对误差之差为 −0.07374319055。",
+  "source": {
+    "url": "https://newton.dma.uniroma1.it/pipe/",
+    "version": "Sapienza 2024–2025 DNS，2026-12-26 获取，独立提峰与预测见同记录正文和附件",
+    "locator": "stat_new 的 B–F 文件第 42–44 行、G 文件第 43–45 行，第 1 和 4 列。正文留出表及 recheck.py 的 tests.quad_P、grid_P、table_F 中的 error。"
+  },
+  "assumptions": [
+    "F、G 等权。L 为自然对数式，Q 为负四分之一次幂式，均含截距。误差为实测峰高减预测，输入按十位小数读取，期望值以十进制精确运算。"
+  ],
+  "falsifier": "逐点绝对误差差值的等权平均若与给定结果不同，或交换两模型后不变号，则该算术核验失败。",
+  "limitations": [
+    "只检验由误差算 MAE 差，未由此验证 DNS、提峰、回归、历史时序、扰动界或高雷诺数极限。"
+  ],
+  "method": {
+    "name": "两点等权平均绝对误差差值",
+    "description": "输入两模型在两个工况的有符号误差，输出 Q 的平均绝对误差减 L 的平均绝对误差，负值指 Q 较小。",
+    "variables": {
+      "lf": {
+        "type": "rational",
+        "unit": "1",
+        "description": "L 在 F 的有符号误差"
+      },
+      "lg": {
+        "type": "rational",
+        "unit": "1",
+        "description": "L 在 G 的有符号误差"
+      },
+      "qf": {
+        "type": "rational",
+        "unit": "1",
+        "description": "Q 在 F 的有符号误差"
+      },
+      "qg": {
+        "type": "rational",
+        "unit": "1",
+        "description": "Q 在 G 的有符号误差"
+      }
+    },
+    "domain": "True",
+    "expression": "(abs(qf)+abs(qg)-abs(lf)-abs(lg))/2",
+    "output": {
+      "type": "rational",
+      "unit": "1"
+    }
+  },
+  "cases": [
+    {
+      "name": "三点主峰",
+      "kind": "example",
+      "inputs": {
+        "lf": "-0.0815220439",
+        "lg": "-0.2615852026",
+        "qf": "0.0906654219",
+        "qg": "0.1049554435"
+      },
+      "expected": "-0.07374319055"
+    },
+    {
+      "name": "全网格峰",
+      "kind": "example",
+      "inputs": {
+        "lf": "-0.0857858262",
+        "lg": "-0.2715128681",
+        "qf": "0.0864025629",
+        "qg": "0.0949575612"
+      },
+      "expected": "-0.0879692851"
+    },
+    {
+      "name": "仅换F汇总峰",
+      "kind": "example",
+      "inputs": {
+        "lf": "-0.0883166174",
+        "lg": "-0.2615852026",
+        "qf": "0.0838708484",
+        "qg": "0.1049554435"
+      },
+      "expected": "-0.08053776405"
+    },
+    {
+      "name": "正差",
+      "kind": "positive",
+      "inputs": {
+        "lf": 0,
+        "lg": 0,
+        "qf": -2,
+        "qg": 4
+      },
+      "expected": 3
+    },
+    {
+      "name": "负差",
+      "kind": "negative",
+      "inputs": {
+        "lf": 2,
+        "lg": -4,
+        "qf": 0,
+        "qg": 0
+      },
+      "expected": -3
+    },
+    {
+      "name": "等误差",
+      "kind": "boundary",
+      "inputs": {
+        "lf": -1,
+        "lg": 2,
+        "qf": 2,
+        "qg": 1
+      },
+      "expected": 0
+    },
+    {
+      "name": "相反方向抵消",
+      "kind": "example",
+      "inputs": {
+        "lf": 1,
+        "lg": -1,
+        "qf": -3,
+        "qg": 3
+      },
+      "expected": 2
+    }
+  ],
+  "mutations": [
+    {
+      "name": "误用有符号和",
+      "expression": "(qf+qg-lf-lg)/2"
+    },
+    {
+      "name": "只比较 G",
+      "expression": "abs(qg)-abs(lg)"
+    },
+    {
+      "name": "交换模型",
+      "expression": "(abs(lf)+abs(lg)-abs(qf)-abs(qg))/2"
+    },
+    {
+      "name": "先平均再取绝对值",
+      "expression": "(abs(qf+qg)-abs(lf+lg))/2"
+    }
+  ]
+}
