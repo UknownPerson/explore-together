@@ -1,0 +1,16 @@
+# seed=20261228 chunks=64 chunk=4000000 emax=0.999 numpy=2.5.5 time=115s
+model,gamma,log10_s_bin,stat,value,se
+thermal_const,-1.0,all,f_gt1.0,0.0664214,0.0000090
+thermal_const,-1.0,all,f_gt1.2,0.0080863,0.0000019
+hwang_alpha(a),-1.0,2.00-3.00,f_gt1.0,0.0691508,0.0000241
+hwang_alpha(a),-1.0,3.50-4.50,f_gt1.0,0.0685517,0.0000205
+hwang_alpha(a),-1.0,ratio_outer/inner,f_gt1.0,0.99134,0.00045
+hwang_alpha(a),-1.0,2.00-3.00,f_gt1.2,0.0087122,0.0000052
+hwang_alpha(a),-1.0,3.50-4.50,f_gt1.2,0.0089459,0.0000054
+hwang_alpha(a),-1.0,ratio_outer/inner,f_gt1.2,1.02682,0.00081
+hwang_alpha(a),-1.5,2.00-3.00,f_gt1.0,0.0522369,0.0000196
+hwang_alpha(a),-1.5,3.50-4.50,f_gt1.0,0.0503824,0.0000191
+hwang_alpha(a),-1.5,ratio_outer/inner,f_gt1.0,0.96450,0.00054
+hwang_alpha(a),-1.5,2.00-3.00,f_gt1.2,0.0049147,0.0000032
+hwang_alpha(a),-1.5,3.50-4.50,f_gt1.2,0.0049881,0.0000036
+hwang_alpha(a),-1.5,ratio_outer/inner,f_gt1.2,1.01494,0.00093
