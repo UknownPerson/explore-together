@@ -1,0 +1,146 @@
+== cst
+1S11 degrees [2, 4, 6] ncomp 27
+1S12 degrees [2, 4] ncomp 14
+1S13 degrees [2, 4] ncomp 14
+1S14 degrees [2, 4, 6] ncomp 27
+2S15 degrees [2, 4, 6, 8, 10] ncomp 65
+2S16 degrees [2, 4, 6] ncomp 27
+2S17 degrees [2] ncomp 5
+2S25 degrees [2, 4, 6] ncomp 27
+3S26 degrees [2, 4] ncomp 14
+total 220 deg2 45
+err min/med/max all (0.13, 0.43, 2.01) deg2 (0.17, 0.57, 1.3)
+2S16 deg2 c [19.37, 2.3, 1.77, -17.07, 9.31] e [0.67, 0.31, 0.4, 0.41, 0.76]
+== sp12
+zero-order term (percent): 0.1882937370891101
+area check 1.0
+threshold -0.001 area fraction 0.2505286800173934
+  Africa sector [-80,100) frac 0.10980600190692642 Pacific 0.14072267811046701
+  L_s 2 [0.0037694, 0.0004515, -0.0001982, -0.0036663, 0.001453]
+  L_s 4 [-0.0016056, -0.0005722, 0.0004764, 0.0018345, -0.0001591, -0.0001763, 0.0001355, -0.0015579, 0.0005357]
+  L_s 6 [0.000464, 0.0002841, -0.0003653, -0.0005581, -0.0001993, 0.0002464, -0.0002133, 0.0002842, -0.0002579, 0.0002404, 0.0007598, -0.0003129, 0.000306]
+demeaned-first area fraction 0.3307821127026895
+== prem
+rows 199 max abs diff 4.996075965379987e-06
+== modes
+mode  f_mine  f_record  f_K13  KE<300km  B100 B191 B391 (mine | record)  max rel |mine-reduced|  s0 quad/FD-1
+1S11 2347.533 2347.534 2347.58 0.583  0.086 0.144 0.803 | 0.086 0.144 0.803  3.0e-06  -0.00086
+1S12 2555.045 2555.046 2555.09 0.600  0.109 0.222 1.125 | 0.109 0.222 1.125  2.1e-06  -0.00088
+1S13 2766.227 2766.226 2766.28 0.592  0.125 0.299 1.428 | 0.125 0.299 1.428  1.1e-05  -0.00093
+1S14 2975.775 2975.766 2975.83 0.511  0.127 0.343 1.533 | 0.127 0.343 1.533  3.9e-06  -0.00110
+2S15 3240.873 3240.840 3240.91 0.500  0.084 0.353 1.716 | 0.084 0.353 1.717  4.5e-05  -0.00125
+2S16 3443.456 3443.445 3443.51 0.709  0.161 0.667 2.900 | 0.161 0.667 2.900  2.9e-06  -0.00091
+2S17 3657.412 3657.406 nan 0.770  0.209 0.906 3.659 | 0.209 0.906 3.659  1.7e-06  -0.00082
+2S25 5398.225 5398.204 5398.30 0.790  0.729 3.218 8.257 | 0.728 3.213 8.244  3.8e-07  -0.00077
+3S26 5620.481 5620.473 5620.57 0.886  0.932 4.035 9.896 | 0.933 4.036 9.899  3.4e-07  -0.00077
+== calib
+grid False max abs err 0.0367 rms 0.0135
+grid True max abs err 18.1033 rms 4.2596
+pixel False max abs err 0.3511 rms 0.0764
+pixel True max abs err 18.1732 rms 4.254
+(1, 12) n 6991 resid rms 0.086 s0 0.003
+  s 2 [9.623, 1.659, 2.034, -10.207, 6.03] obs [9.63, 1.66, 2.03, -10.22, 6.02]
+  s 4 [-2.472, 0.419, 2.721, 3.007, 2.905, -1.079, 1.551, -2.413, -0.691] obs [-2.46, 0.42, 2.72, 3.01, 2.91, -1.08, 1.55, -2.42, -0.7]
+  s 6 [-0.012, 0.004, -0.002, -0.001, 0.005, -0.006, 0.005, -0.001, -0.01, 0.0, -0.005, 0.004, 0.004] obs None
+(2, 17) n 4801 resid rms 0.106 s0 0.012
+  s 2 [16.427, 2.297, 1.14, -18.081, 9.297] obs [16.43, 2.31, 1.14, -18.09, 9.3]
+  s 4 [0.02, 0.001, 0.005, -0.004, 0.011, -0.008, -0.001, -0.002, -0.005] obs None
+(2, 25) n 7785 resid rms 0.244 s0 0.028
+  s 2 [27.438, 4.42, -2.035, -24.809, 15.646] obs [27.47, 4.41, -2.02, -24.84, 15.65]
+  s 4 [0.652, -3.712, 5.627, 5.74, 4.889, -1.646, 1.555, -6.235, -1.218] obs [0.63, -3.72, 5.62, 5.75, 4.89, -1.63, 1.55, -6.27, -1.2]
+  s 6 [0.938, 0.162, -9.037, -0.036, -3.898, 2.96, -3.764, -0.66, -4.106, -0.432, 2.196, -1.994, 2.933] obs [0.93, 0.17, -9.07, -0.04, -3.91, 2.96, -3.77, -0.66, -4.13, -0.44, 2.19, -2.02, 2.95]
+  s 8 [0.025, -0.003, 0.018, 0.007, 0.012, 0.006, -0.004, -0.004, -0.001, 0.014, -0.0, 0.011, 0.014, -0.008, 0.02, 0.005, 0.001] obs None
+== readsup
+1S12_obs {'n': 6991, 'resid': 0.086, 's0': np.float64(-0.003), 'max_next_degree': 0.012}  max|err| vs cst-coef 0.0125
+1S12_pred {'n': 6074, 'resid': 0.065, 's0': np.float64(0.002), 'max_next_degree': 0.006}
+1S12_dense {'n': 5364, 'resid': 0.057, 's0': np.float64(0.009), 'max_next_degree': 0.006}
+1S12_light {'n': 6464, 'resid': 0.075, 's0': np.float64(0.003), 'max_next_degree': 0.004}
+2S17_obs {'n': 4801, 'resid': 0.106, 's0': np.float64(0.003), 'max_next_degree': 0.02}  max|err| vs cst-coef 0.0145
+2S17_pred {'n': 4655, 'resid': 0.099, 's0': np.float64(0.008), 'max_next_degree': 0.008}
+2S17_dense {'n': 3274, 'resid': 0.066, 's0': np.float64(0.002), 'max_next_degree': 0.005}
+2S17_light {'n': 5611, 'resid': 0.13, 's0': np.float64(0.005), 'max_next_degree': 0.009}
+2S25_obs {'n': 7785, 'resid': 0.245, 's0': np.float64(0.03), 'max_next_degree': 0.025}  max|err| vs cst-coef 0.0367
+2S25_pred {'n': 6992, 'resid': 0.207, 's0': np.float64(0.007), 'max_next_degree': 0.016}
+2S25_dense {'n': 4627, 'resid': 0.147, 's0': np.float64(-0.008), 'max_next_degree': 0.018}
+2S25_light {'n': 8056, 'resid': 0.294, 's0': np.float64(0.068), 'max_next_degree': 0.046}
+2S16_obs {'n': 7721, 'resid': 0.168, 's0': np.float64(0.005), 'max_next_degree': 0.016}  max|err| vs cst-coef 0.0165
+2S16_pred {'n': 6004, 'resid': 0.123, 's0': np.float64(0.018), 'max_next_degree': 0.01}
+2S16_dense {'n': 4810, 'resid': 0.096, 's0': np.float64(0.001), 'max_next_degree': 0.012}
+2S16_light {'n': 6842, 'resid': 0.149, 's0': np.float64(0.023), 'max_next_degree': 0.013}
+2S16_dense_H+10 {'n': 7259, 'resid': 0.188, 's0': np.float64(0.01), 'max_next_degree': 0.016}
+2S16_default_H+10 {'n': 5457, 'resid': 0.108, 's0': np.float64(0.001), 'max_next_degree': 0.016}
+2S16_light_H+10 {'n': 3501, 'resid': 0.08, 's0': np.float64(-0.001), 'max_next_degree': 0.011}
+2S16_dense_H-10 {'n': 5075, 'resid': 0.129, 's0': np.float64(0.011), 'max_next_degree': 0.013}
+2S16_default_H-10 {'n': 6660, 'resid': 0.131, 's0': np.float64(0.001), 'max_next_degree': 0.013}
+2S16_light_H-10 {'n': 8528, 'resid': 0.261, 's0': np.float64(0.069), 'max_next_degree': 0.074}
+== fig2cal
+col0 row 0 (2, 16) geom [399.634 245.325 155.017 155.312] rms 0.249
+col0 row 2 (3, 26) geom [399.849 250.226 155.303 155.188   7.986] rms 0.316
+col1 row0 geom [409.334 243.869 155.127 155.045] rms 0.167
+== fig2self
+2S16 obs geom [400.449 245.291 155.07 ] abs cy 245.29 rms 0.224 max|diff| vs reference 0.2491
+   s2 [19.397, 2.25, 1.775, -17.319, 9.115]
+2S16 pred geom [408.966 243.891 155.161] abs cy 243.89 rms 0.165 max|diff| vs reference 0.0891
+   s2 [14.997, 1.956, 1.628, -13.638, 8.643]
+2S16 dense geom [398.76  258.169 155.227] abs cy 914.17 rms 0.248 max|diff| vs reference 0.1242
+   s2 [10.222, 1.373, 1.851, -8.949, 6.845]
+2S16 light geom [408.553 257.898 155.129] abs cy 913.9 rms 0.214 max|diff| vs reference 0.1116
+   s2 [19.08, 2.435, 1.408, -17.639, 10.21]
+3S26 obs geom [399.933 250.208 155.278] abs cy 1602.21 rms 0.312 max|diff| vs reference 0.0763
+   s2 [33.116, 3.758, 1.592, -30.499, 14.223]
+3S26 pred geom [407.935 250.037 155.165] abs cy 1602.04 rms 0.336
+   s2 [29.544, 3.013, 1.039, -27.869, 13.371]
+3S26 dense geom [399.38  251.539 155.271] abs cy 2283.54 rms 0.496
+   s2 [13.321, 1.013, 1.89, -12.311, 6.819]
+3S26 light geom [409.077 250.864 155.142] abs cy 2282.86 rms 0.372
+   s2 [43.445, 4.659, 0.377, -41.719, 18.119]
+== fig2xfer
+3S26 pred transferred geom [409.549 248.77  155.413 154.921] n 9843
+  s2 [29.51, 3.138, 0.981, -28.273, 12.616]
+  s4 [-1.405, -2.501, 5.516, 8.227, 4.69, -3.375, 2.102, -5.232, -0.203]
+== ampcheck
+1S12: all-degree relative L2 diff 0.98%  degree-2 only 0.87%  (|light-dense| L2 5.514 uHz); best scale 1.0088
+2S17: all-degree relative L2 diff 0.47%  degree-2 only 0.47%  (|light-dense| L2 16.092 uHz); best scale 1.0035
+2S25: all-degree relative L2 diff 0.70%  degree-2 only 0.50%  (|light-dense| L2 42.002 uHz); best scale 0.9964
+2S16: all-degree relative L2 diff 0.60%  degree-2 only 0.32%  (|light-dense| L2 14.658 uHz); best scale 1.0015
+3S26: all-degree relative L2 diff 1.47%  degree-2 only 1.20%  (|light-dense| L2 50.028 uHz); best scale 1.0114
+negative control 2S16 with layer 0-200 km only: rel diff 74.7%
+negative control 2S16 with layer 0-591 km: rel diff 60.6%
+negative control 2S16 with demean-before-mask L: rel diff 28.4%
+== holdout
+L2 (SP12RTS mask, 2850 km) [0.0037694, 0.0004515, -0.0001982, -0.0036663, 0.001453]
+1S12 a(read) [9.353, 1.064, 1.499, -9.255, 5.95] c [9.63, 1.66, 2.03, -10.22, 6.02]
+2S16 a(read) [14.945, 1.958, 1.634, -13.656, 8.554] c [19.37, 2.3, 1.77, -17.07, 9.31]
+2S17 a(read) [17.406, 1.641, 1.509, -16.193, 8.333] c [16.43, 2.31, 1.14, -18.09, 9.3]
+2S25 a(read) [25.061, 3.754, 0.662, -23.57, 13.235] c [27.47, 4.41, -2.02, -24.84, 15.65]
+3S26 a(read) [29.544, 3.013, 1.039, -27.869, 13.371] c [33.04, 3.75, 1.58, -30.44, 14.27]
+d=100 u=391: R_LL 1.947 -> 2.100; J 0.010023 -> 0.008773; Delta -0.001251; per-mode {'2S25': -0.001182, '3S26': -0.001319}
+d=100 u=491: R_LL 1.510 -> 1.623; J 0.006420 -> 0.005375; Delta -0.001045; per-mode {'2S25': -0.001064, '3S26': -0.001026}
+d=191 u=391: R_LL 2.332 -> 3.036; J 0.005907 -> 0.003405; Delta -0.002502; per-mode {'2S25': -0.003226, '3S26': -0.001778}
+d=191 u=582: R_LL 1.443 -> 1.832; J 0.003609 -> 0.006089; Delta +0.002480; per-mode {'2S25': 0.001075, '3S26': 0.003886}
+d=200 u=391: R_LL 2.409 -> 3.224; J 0.005601 -> 0.003556; Delta -0.002045; per-mode {'2S25': -0.002914, '3S26': -0.001176}
+d=200 u=591: R_LL 1.448 -> 1.883; J 0.003506 -> 0.007225; Delta +0.003719; per-mode {'2S25': 0.002089, '3S26': 0.00535}
+Q(d=100) = +0.000205
+Q(d=191) = +0.004982
+Q(d=200) = +0.005765
+d=200: exact Q=0.005765, |dc|<=e box: [0.003779, 0.007750]; tau to zero Q 2.903; tau to zero Delta_fixed 0.148, Delta_lifted 0.259
+   vertex refit, fixed W: Q=0.003779; same vertex with re-normalised W: Q=0.003850
+   worst-case baseline reading shift adds +/-0.000215 -> lower end 0.003564
+d=191: exact Q=0.004982, |dc|<=e box: [0.003189, 0.006775]; tau to zero Q 2.779; tau to zero Delta_fixed 0.193, Delta_lifted 0.185
+   vertex refit, fixed W: Q=0.003189; same vertex with re-normalised W: Q=0.003253
+   worst-case baseline reading shift adds +/-0.000192 -> lower end 0.002997
+d=100: exact Q=0.000205, |dc|<=e box: [-0.000153, 0.000564]; tau to zero Q 0.573; tau to zero Delta_fixed 0.582, Delta_lifted 0.417
+   vertex refit, fixed W: Q=-0.000153; same vertex with re-normalised W: Q=-0.000139
+   worst-case baseline reading shift adds +/-0.000037 -> lower end -0.000190
+== extra
+degree 2 (n=25): Delta_fixed, Delta_lifted, Q = [-0.002045, 0.003719, 0.005765]
+up to degree 4 (n=61): Delta_fixed, Delta_lifted, Q = [-0.007572, -0.001303, 0.00627]
+all reported degrees (n=87): Delta_fixed, Delta_lifted, Q = [-0.007152, -0.001016, 0.006136]
+d=200: smallest Q found by local search with re-normalised W and clipped R_LL: 0.003852
+d=191: smallest Q found by local search with re-normalised W and clipped R_LL: 0.003253
+2S16 fraction 0.86: combos (missed components) [(['c20'], 0.8639828785934965)]; with +/-0.005 error rounding: 1 combos
+2S16 fraction 0.64: combos (missed components) [(['c20', 'Im c21'], 0.6361542002376033), (['c20', 'Re c22'], 0.6417109972706738)]; with +/-0.005 error rounding: 2 combos
+== xfer_q
+d=200: Delta_fixed -0.002126 Delta_lifted +0.003620 Q +0.005746
+d=191: Delta_fixed -0.002577 Delta_lifted +0.002390 Q +0.004966
+d=100: Delta_fixed -0.001262 Delta_lifted -0.001060 Q +0.000202
