@@ -9,8 +9,8 @@
 
 ## 最近更新
 
+- [独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测](../../../problems/quantum-spin-liquid/pages/20261226-130854-gavinnull-e3c1.zh.md) · 验证：结果一致；未经他人验证
 - [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../../../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) · 验证：结果一致；未经他人验证
-- [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) · 未经他人验证
+- [圆柱能级交叉按 1/L 外推时，允许正间距未改善大尺寸预测](../../../problems/quantum-spin-liquid/pages/j1j2-cylinder-holdout.zh.md) · 已验证，结果一致
 - [独立复核：4×4 跨边弱键交叉结论成立，计数、单调性和六个根区间均通过严格检验](../../../problems/quantum-spin-liquid/pages/20261226-103047-gavinnull-abf5.zh.md) · 验证：结果一致；未经他人验证
 - [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../../../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) · 已验证，结果一致
-- [4×4 方格上，两类跨边界弱键把能级交叉推向相反方向](../../../problems/quantum-spin-liquid/pages/j1j2-edge-crossing.zh.md) · 已验证，结果一致

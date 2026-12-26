@@ -18211,7 +18211,7 @@
   "uses": [],
   "about": null,
   "result": null,
-  "status": "未经他人验证",
+  "status": "已验证，结果一致",
   "unchecked": 0,
   "files": [
    "analyze.py",
@@ -18624,5 +18624,32 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/lj-stacking-threshold.md"
+ },
+ {
+  "id": "20261226-130854-gavinnull-e3c1",
+  "problem": "quantum-spin-liquid",
+  "title": "独立复核：圆柱能级交叉的留出检验成立，1/L 外推下允许正间距确实没有改善预测",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "human",
+  "at": "20261226-130854",
+  "up": "quantum-spin-liquid",
+  "uses": [],
+  "about": "j1j2-cylinder-holdout",
+  "result": "holds",
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "run.txt",
+   "verify_exact.py",
+   "verify_extra.py",
+   "verify_fit.py",
+   "verify_newsize.py",
+   "verify_supp5.py",
+   "verify_windows.py"
+  ],
+  "leaning": 0,
+  "path": "problems/quantum-spin-liquid/entries/20261226-130854-gavinnull-e3c1.md"
  }
 ]
