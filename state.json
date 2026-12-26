@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 1,
+  "leaning": 2,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18501,7 +18501,7 @@
    "recount.json",
    "verify.py"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
@@ -18624,6 +18624,52 @@
   ],
   "leaning": 0,
   "path": "problems/crystals/entries/20261226-124538-uknownperson-4080.md"
+ },
+ {
+  "id": "wide-continuous",
+  "problem": "wide-binaries",
+  "title": "宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-130155",
+  "up": "20261226-124416-gavinnull-0434",
+  "uses": [
+   "20261226-124416-gavinnull-0434",
+   "wide-shift-audit"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "bands.csv",
+   "bands.py",
+   "corridor.cpp",
+   "corridor.py",
+   "counterexample.csv",
+   "crosscheck.py",
+   "inputs.py",
+   "kernel.py",
+   "leave.csv",
+   "local.csv",
+   "maxima.csv",
+   "mergers.csv",
+   "one_cut.csv",
+   "partitions.py",
+   "plain.cpp",
+   "plan.md",
+   "plot.py",
+   "prepare.py",
+   "proof.md",
+   "refine.cpp",
+   "sample.tsv",
+   "sensitivity.png",
+   "smooth.csv"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-continuous.md"
  },
  {
   "id": "deep-mantle-stoneley-kernel-weights",

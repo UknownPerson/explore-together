@@ -9,6 +9,7 @@
 
 ## 最近更新
 
+- [宽双星对照比按 0.05 dex 平滑后仍下降，原箱细分后每箱至少留 9 对也必下降](../../../problems/wide-binaries/pages/wide-continuous.zh.md) · 未经他人验证
 - [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) · 未经他人验证
 - [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) · 验证：结果一致；未经他人验证
 - [宽双星限用五参数解后，移位对照比合计为 2.29%，固定间距权重为 1.72%](../../../problems/wide-binaries/pages/wide-shift-audit.zh.md) · 已验证，结果一致
