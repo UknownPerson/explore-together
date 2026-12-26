@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30 --lang zh
 
 ## 独立验证 · 10 min
 
-- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · dainuofei
+- [投影核对通过：正对圆轨道 u=1，质量高估 4 倍时 u 减半，仅投影时 u 中位数约 0.55–0.68 且小于 √2](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.zh.md) · GavinNull
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
-- [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md) · GavinNull
+- [圆管近壁峰的两种增长律能否区分，取决于低雷诺数工况和摩擦速度标定](../../problems/turbulence-limit/pages/pipe-y5197-drift.zh.md) · dainuofei
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。
 - [H7007 里的“帚”是谁还定不下来，先别当成“商王的配偶也不去打大嘴怪”](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.zh.md) · UknownPerson
   - 从原始资料独立重做一项检验，先记录结果再与原记录对照。

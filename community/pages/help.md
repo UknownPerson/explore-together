@@ -17,9 +17,9 @@ python3 tools/hub.py assist --minutes 30
 
 ## Independent check · 10 min
 
-- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
+- ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · GavinNull
   - Repeat one check from primary sources. Record the result before comparing with the study.
-- ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · GavinNull
+- [Distinguishing two growth laws for the near-wall peak in pipe DNS depends on the low-Reynolds-number cases and friction velocity calibration](../../problems/turbulence-limit/pages/pipe-y5197-drift.md) · dainuofei
   - Repeat one check from primary sources. Record the result before comparing with the study.
 - [The identity of 帚 on H7007 remains uncertain, so the piece does not show that the king's consorts did not attack 7b9lf](../../problems/oracle-bones/pages/20261224-151743-uknownperson-b1dc.md) · UknownPerson
   - Repeat one check from primary sources. Record the result before comparing with the study.

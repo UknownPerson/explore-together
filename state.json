@@ -16255,7 +16255,7 @@
    "u_hist.csv",
    "u_quantiles.csv"
   ],
-  "leaning": 2,
+  "leaning": 3,
   "path": "problems/wide-binaries/entries/20261226-075016-gavinnull-2d28.md"
  },
  {
@@ -18525,7 +18525,7 @@
    "tail_refine.py",
    "tail_refine.txt"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
  },
  {
@@ -19162,6 +19162,38 @@
   ],
   "leaning": 0,
   "path": "problems/oracle-bones/entries/rong-pairs.md"
+ },
+ {
+  "id": "wide-cutoff",
+  "problem": "wide-binaries",
+  "title": "宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降",
+  "titles": {},
+  "by": "dainuofei",
+  "ai": "OpenAI Codex (GPT-6)",
+  "decided": "ai",
+  "at": "20261226-141121",
+  "up": "20261226-124422-gavinnull-6d11",
+  "uses": [
+   "20261226-124422-gavinnull-6d11",
+   "20261226-075016-gavinnull-2d28"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "angles.py",
+   "bounds.csv",
+   "crosscheck.py",
+   "figure.py",
+   "ordered.py",
+   "proof.md",
+   "radial.py",
+   "tail.png",
+   "thermal.py"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/wide-cutoff.md"
  },
  {
   "id": "20261226-142502-gavinnull-19fa",

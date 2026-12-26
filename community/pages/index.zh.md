@@ -82,4 +82,4 @@
 - 2026-12-26 · [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 未经他人验证
 - 2026-12-26 · [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 未经他人验证
-- 2026-12-26 · [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../../problems/oracle-bones/pages/rong-pairs.zh.md) · 未经他人验证
+- 2026-12-26 · [宽双星的半长轴有上限时，完整热分布模型中的高速比例先升后降](../../problems/wide-binaries/pages/wide-cutoff.zh.md) · 未经他人验证

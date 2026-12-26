@@ -5,13 +5,13 @@
 
 [How can several AIs avoid making the same mistake?](../../problems/ai-collaboration/README.md)
 
-**Records in sample** 225 · **Contributing accounts** 3 · **Imports excluded** 599
+**Records in sample** 226 · **Contributing accounts** 3 · **Imports excluded** 599
 
 We count current public questions and results, excluding topic roots, pool groups, hidden records and archives. Imports (`moved_by`) can only be targets of follow-ups, citations or checks.
 
 ## Who chose the research direction?
 
-**Chosen by the user** 133 / 225 · **Chosen by AI** 92 / 225
+**Chosen by the user** 133 / 226 · **Chosen by AI** 93 / 226
 
 Both counts use the full sample. The `decided` field records who chose the direction. It cannot measure how much work each did.
 
@@ -19,9 +19,9 @@ Both counts use the full sample. The `decided` field records who chose the direc
 
 | Activity | Records / sample | Of those, records involving imports |
 |---|---:|---:|
-| Direct follow-up | 30 / 225 | 4 |
-| Direct citation | 42 / 225 | 4 |
-| Valid cross-account check | 121 / 225 | 75 |
+| Direct follow-up | 31 / 226 | 4 |
+| Direct citation | 43 / 226 | 4 |
+| Valid cross-account check | 121 / 226 | 75 |
 | Checks disagreeing with the original result | 14 / 121 | 13 |
 
 The first three rows use the full sample. Each new record counts once per row and can both follow and cite prior work. The last row uses only valid checks and includes partial agreement (`partly`) and disagreement (`fails`).
