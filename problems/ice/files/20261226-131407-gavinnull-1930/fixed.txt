@@ -1,0 +1,106 @@
+frames 50; box lo [0.52, 0.15, 3.1535779419764953, 0.6486943333333333] hi [0.5897, 0.1577, 3.1668, 0.8821644839819999]
+sanity B:tip4p-n90: numpy -4396.596137 water.py -4396.596137
+sanity B:tip4p-2005-n90-ice: numpy -4792.237284 water.py -4792.237284
+sanity B:tip4p-ice-n123: numpy -7284.716497 water.py -7284.716497
+max |Chebyshev V - exact V| over sampled frames and d: 3.58e-09 kJ/mol per e^2
+
+# frames: label n core ice
+B:tip4p-n90 90 0 0
+B:tip4p-n90-ice 90 12 1
+B:tip4p-n123 123 0 0
+B:tip4p-n123-ice 123 12 1
+B:tip4p-n150 150 0 0
+B:tip4p-n150-ice 150 14 1
+B:tip4p-n175 175 1 0
+B:tip4p-n175-ice 175 32 1
+B:tip4p-n200 200 0 0
+B:tip4p-n200-ice 200 33 1
+B:tip4p-n293 293 0 0
+B:tip4p-n293-ice 293 80 1
+B:tip4p-2005-n90 90 0 0
+B:tip4p-2005-n90-ice 90 12 1
+B:tip4p-2005-n123 123 0 0
+B:tip4p-2005-n123-ice 123 10 1
+B:tip4p-2005-n150 150 0 0
+B:tip4p-2005-n150-ice 150 14 1
+B:tip4p-2005-n175 175 1 0
+B:tip4p-2005-n175-ice 175 32 1
+B:tip4p-2005-n200 200 0 0
+B:tip4p-2005-n200-ice 200 33 1
+B:tip4p-2005-n293 293 0 0
+B:tip4p-2005-n293-ice 293 80 1
+B:tip4p-ice-n90 90 0 0
+B:tip4p-ice-n90-ice 90 12 1
+B:tip4p-ice-n123 123 0 0
+B:tip4p-ice-n123-ice 123 10 1
+B:tip4p-ice-n150 150 0 0
+B:tip4p-ice-n150-ice 150 12 1
+B:tip4p-ice-n175 175 0 0
+B:tip4p-ice-n175-ice 175 22 1
+B:tip4p-ice-n200 200 0 0
+B:tip4p-ice-n200-ice 200 33 1
+B:tip4p-ice-n293 293 0 0
+B:tip4p-ice-n293-ice 293 80 1
+B:tip4p-n90-earlier 90 0 0
+C:tip4p-2005-n150-from-tip4p-ice 150 0 0
+C:tip4p-2005-n150-ice-from-tip4p-ice 150 12 1
+C:tip4p-2005-n175-from-tip4p-ice 175 0 0
+C:tip4p-2005-n175-ice-from-tip4p-ice 175 22 1
+C:tip4p-ice-n150-from-tip4p 150 0 0
+C:tip4p-ice-n150-ice-from-tip4p 150 13 1
+C:tip4p-ice-n175-from-tip4p 175 1 0
+C:tip4p-ice-n175-ice-from-tip4p 175 32 1
+C:tip4p-n150-from-tip4p-ice 150 1 0
+C:tip4p-n150-ice-from-tip4p-ice 150 12 1
+C:tip4p-n175-from-tip4p-ice 175 0 0
+C:tip4p-n175-ice-from-tip4p-ice 175 23 1
+C:tip4p-n200-from-tip4p-2005 200 0 0
+
+# G = min E(ice) - min E(no ice) at the three models, and box extremum (q in [0.52,0.5897])
+n=90 frames=7: tip4p +54.344 (B:tip4p-n90-ice|B:tip4p-n90); tip4p-2005 +64.020 (B:tip4p-2005-n90-ice|B:tip4p-2005-n90); tip4p-ice +72.310 (B:tip4p-ice-n90-ice|B:tip4p-ice-n90)
+   box min G = +53.38650 at q,d,sigma,eps = [0.52, 0.15, 3.1668, 0.648694]; corner range [+53.386, +73.569]
+n=123 frames=6: tip4p +21.255 (B:tip4p-n123-ice|B:tip4p-n123); tip4p-2005 +27.931 (B:tip4p-2005-n123-ice|B:tip4p-2005-n123); tip4p-ice +33.147 (B:tip4p-ice-n123-ice|B:tip4p-ice-n123)
+   box min G = +11.54877 at q,d,sigma,eps = [0.5897, 0.15, 3.153578, 0.648694]; corner range [+11.549, +41.474]
+n=150 frames=12: tip4p +16.702 (C:tip4p-n150-ice-from-tip4p-ice|C:tip4p-n150-from-tip4p-ice); tip4p-2005 +23.212 (C:tip4p-2005-n150-ice-from-tip4p-ice|C:tip4p-2005-n150-from-tip4p-ice); tip4p-ice +28.089 (B:tip4p-ice-n150-ice|B:tip4p-ice-n150)
+   box min G = +10.24685 at q,d,sigma,eps = [0.5897, 0.15, 3.1668, 0.648694]; corner range [+10.247, +33.480]
+n=175 frames=12: tip4p -42.500 (C:tip4p-n175-ice-from-tip4p-ice|C:tip4p-n175-from-tip4p-ice); tip4p-2005 -40.537 (C:tip4p-2005-n175-ice-from-tip4p-ice|C:tip4p-2005-n175-from-tip4p-ice); tip4p-ice -40.626 (B:tip4p-ice-n175-ice|B:tip4p-ice-n175)
+   box max G = -12.59056 at q,d,sigma,eps = [0.52, 0.1577, 3.1668, 0.882164]; corner range [-77.265, -12.591]
+n=200 frames=7: tip4p -51.645 (B:tip4p-n200-ice|C:tip4p-n200-from-tip4p-2005); tip4p-2005 -47.471 (B:tip4p-2005-n200-ice|B:tip4p-2005-n200); tip4p-ice -46.443 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+   box max G = -0.75434 at q,d,sigma,eps = [0.52, 0.1577, 3.1668, 0.882164]; corner range [-102.185, -0.754]
+n=293 frames=6: tip4p -280.895 (B:tip4p-n293-ice|B:tip4p-n293); tip4p-2005 -290.725 (B:tip4p-2005-n293-ice|B:tip4p-2005-n293); tip4p-ice -306.659 (B:tip4p-ice-n293-ice|B:tip4p-ice-n293)
+   box max G = -144.34862 at q,d,sigma,eps = [0.52, 0.1577, 3.1668, 0.882164]; corner range [-458.428, -144.349]
+
+# n=175, TIP4P d/sigma/eps, q from 0.52 to 0.5897
+q=0.52: G=-42.500 lowest ice C:tip4p-n175-ice-from-tip4p-ice lowest no-ice C:tip4p-n175-from-tip4p-ice
+q=0.5897: G=-77.265 lowest ice B:tip4p-n175-ice lowest no-ice C:tip4p-n175-from-tip4p-ice
+
+# single pairs
+150 TIP4P-search pair, TIP4P: +5.808  q->0.5897: -1.489
+150 class minimum of the 4 tip4p frames at q=0.5897: +10.954
+175 TIP4P-search pair in TIP4P/Ice with q->0.52: +0.932
+
+# lowering the lower q bound
+n=200 at q=0.52, d/sigma/eps upper: G=-0.75434 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+pair split at corner: repulsion -74.492779 dispersion +233.466038 electrostatic coefficient -590.708590 q^2
+corner root of G_200(q): q* = 0.518770646865041
+same root with exact V (no interpolation): q* = 0.5187706468668802
+q=0.51877065: max G_200 over d,sigma,eps = -1.921e-06 at [0.518771, 0.1577, 3.1668, 0.882164]
+q=0.51877064: max G_200 over d,sigma,eps = +4.207e-06 at [0.518771, 0.1577, 3.1668, 0.882164]
+widened box n=90: min G = +53.2546
+widened box n=123: min G = +11.5488
+widened box n=150: min G = +10.2469
+widened box n=175: max G = -12.1277
+widened box n=293: max G = -141.6688
+
+# q=0.518 with TIP4P/Ice d,sigma,eps
+n=175: G=-11.8381 (B:tip4p-ice-n175-ice|B:tip4p-ice-n175)
+n=200: G=+0.4720 (B:tip4p-ice-n200-ice|B:tip4p-ice-n200)
+n=293: G=-139.9921 (B:tip4p-ice-n293-ice|B:tip4p-ice-n293)
+
+# n=200 fixed G with TIP4P/Ice d,sigma,eps at the record's charges
+q=0.52: G=-0.75434
+q=0.518: G=+0.47197
+q=0.5138: G=+3.03184
+q=0.51379: G=+3.03791
+q=0.51378: G=+3.04398
+q=0.513: G=+3.51707

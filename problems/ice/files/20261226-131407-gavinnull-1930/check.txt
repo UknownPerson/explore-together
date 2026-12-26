@@ -1,0 +1,92 @@
+B:tip4p-n90: tip4p  n = 90  E = -4396.5961 kJ/mol  per molecule -48.8511  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-n90-ice: tip4p  n = 90  E = -4342.2518 kJ/mol  per molecule -48.2472  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+B:tip4p-n123: tip4p  n = 123  E = -6028.1520 kJ/mol  per molecule -49.0094  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-n123-ice: tip4p  n = 123  E = -6006.8968 kJ/mol  per molecule -48.8366  hydrogen bonds 230  Ih 11  Ic 2  largest group 12  ice core: yes
+B:tip4p-n150: tip4p  n = 150  E = -7393.2935 kJ/mol  per molecule -49.2886  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-n150-ice: tip4p  n = 150  E = -7387.4860 kJ/mol  per molecule -49.2499  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+B:tip4p-n175: tip4p  n = 175  E = -8666.7744 kJ/mol  per molecule -49.5244  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+B:tip4p-n175-ice: tip4p  n = 175  E = -8707.4206 kJ/mol  per molecule -49.7567  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+B:tip4p-n200: tip4p  n = 200  E = -9929.6158 kJ/mol  per molecule -49.6481  hydrogen bonds 378  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-n200-ice: tip4p  n = 200  E = -9981.7460 kJ/mol  per molecule -49.9087  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+B:tip4p-n293: tip4p  n = 293  E = -14593.0059 kJ/mol  per molecule -49.8055  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-n293-ice: tip4p  n = 293  E = -14873.9013 kJ/mol  per molecule -50.7642  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+B:tip4p-2005-n90: tip4p-2005  n = 90  E = -4856.2570 kJ/mol  per molecule -53.9584  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-2005-n90-ice: tip4p-2005  n = 90  E = -4792.2373 kJ/mol  per molecule -53.2471  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+B:tip4p-2005-n123: tip4p-2005  n = 123  E = -6660.4509 kJ/mol  per molecule -54.1500  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-2005-n123-ice: tip4p-2005  n = 123  E = -6632.5194 kJ/mol  per molecule -53.9229  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+B:tip4p-2005-n150: tip4p-2005  n = 150  E = -8165.8106 kJ/mol  per molecule -54.4387  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-2005-n150-ice: tip4p-2005  n = 150  E = -8155.6226 kJ/mol  per molecule -54.3708  hydrogen bonds 277  Ih 16  Ic 0  largest group 14  ice core: yes
+B:tip4p-2005-n175: tip4p-2005  n = 175  E = -9574.7023 kJ/mol  per molecule -54.7126  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+B:tip4p-2005-n175-ice: tip4p-2005  n = 175  E = -9612.2282 kJ/mol  per molecule -54.9270  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+B:tip4p-2005-n200: tip4p-2005  n = 200  E = -10972.4067 kJ/mol  per molecule -54.8620  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-2005-n200-ice: tip4p-2005  n = 200  E = -11019.8780 kJ/mol  per molecule -55.0994  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+B:tip4p-2005-n293: tip4p-2005  n = 293  E = -16128.9398 kJ/mol  per molecule -55.0476  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-2005-n293-ice: tip4p-2005  n = 293  E = -16419.6649 kJ/mol  per molecule -56.0398  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+B:tip4p-ice-n90: tip4p-ice  n = 90  E = -5310.5754 kJ/mol  per molecule -59.0064  hydrogen bonds 166  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n90-ice: tip4p-ice  n = 90  E = -5238.2649 kJ/mol  per molecule -58.2029  hydrogen bonds 161  Ih 12  Ic 0  largest group 12  ice core: yes
+B:tip4p-ice-n123: tip4p-ice  n = 123  E = -7284.7165 kJ/mol  per molecule -59.2253  hydrogen bonds 231  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n123-ice: tip4p-ice  n = 123  E = -7251.5695 kJ/mol  per molecule -58.9558  hydrogen bonds 230  Ih 10  Ic 2  largest group 10  ice core: yes
+B:tip4p-ice-n150: tip4p-ice  n = 150  E = -8949.6664 kJ/mol  per molecule -59.6644  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n150-ice: tip4p-ice  n = 150  E = -8921.5778 kJ/mol  per molecule -59.4772  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+B:tip4p-ice-n175: tip4p-ice  n = 175  E = -10478.2642 kJ/mol  per molecule -59.8758  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n175-ice: tip4p-ice  n = 175  E = -10518.8904 kJ/mol  per molecule -60.1079  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+B:tip4p-ice-n200: tip4p-ice  n = 200  E = -12001.2850 kJ/mol  per molecule -60.0064  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n200-ice: tip4p-ice  n = 200  E = -12047.7283 kJ/mol  per molecule -60.2386  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+B:tip4p-ice-n293: tip4p-ice  n = 293  E = -17643.8175 kJ/mol  per molecule -60.2178  hydrogen bonds 554  Ih 0  Ic 0  largest group 0  ice core: no
+B:tip4p-ice-n293-ice: tip4p-ice  n = 293  E = -17950.4770 kJ/mol  per molecule -61.2644  hydrogen bonds 554  Ih 81  Ic 0  largest group 80  ice core: yes
+B:tip4p-n90-earlier: tip4p  n = 90  E = -4387.5985 kJ/mol  per molecule -48.7511  hydrogen bonds 165  Ih 0  Ic 0  largest group 0  ice core: no
+C:tip4p-2005-n150-from-tip4p-ice: tip4p-2005  n = 150  E = -8183.6412 kJ/mol  per molecule -54.5576  hydrogen bonds 284  Ih 0  Ic 0  largest group 0  ice core: no
+C:tip4p-2005-n150-ice-from-tip4p-ice: tip4p-2005  n = 150  E = -8160.4288 kJ/mol  per molecule -54.4029  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+C:tip4p-2005-n175-from-tip4p-ice: tip4p-2005  n = 175  E = -9580.6330 kJ/mol  per molecule -54.7465  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+C:tip4p-2005-n175-ice-from-tip4p-ice: tip4p-2005  n = 175  E = -9621.1705 kJ/mol  per molecule -54.9781  hydrogen bonds 328  Ih 23  Ic 0  largest group 22  ice core: yes
+C:tip4p-ice-n150-from-tip4p: tip4p-ice  n = 150  E = -8929.4411 kJ/mol  per molecule -59.5296  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+C:tip4p-ice-n150-ice-from-tip4p: tip4p-ice  n = 150  E = -8916.1402 kJ/mol  per molecule -59.4409  hydrogen bonds 277  Ih 15  Ic 0  largest group 13  ice core: yes
+C:tip4p-ice-n175-from-tip4p: tip4p-ice  n = 175  E = -10471.4918 kJ/mol  per molecule -59.8371  hydrogen bonds 326  Ih 1  Ic 0  largest group 1  ice core: no
+C:tip4p-ice-n175-ice-from-tip4p: tip4p-ice  n = 175  E = -10508.2200 kJ/mol  per molecule -60.0470  hydrogen bonds 326  Ih 32  Ic 0  largest group 32  ice core: yes
+C:tip4p-n150-from-tip4p-ice: tip4p  n = 150  E = -7408.2222 kJ/mol  per molecule -49.3881  hydrogen bonds 284  Ih 1  Ic 0  largest group 1  ice core: no
+C:tip4p-n150-ice-from-tip4p-ice: tip4p  n = 150  E = -7391.5200 kJ/mol  per molecule -49.2768  hydrogen bonds 279  Ih 12  Ic 0  largest group 12  ice core: yes
+C:tip4p-n175-from-tip4p-ice: tip4p  n = 175  E = -8671.6084 kJ/mol  per molecule -49.5520  hydrogen bonds 329  Ih 0  Ic 0  largest group 0  ice core: no
+C:tip4p-n175-ice-from-tip4p-ice: tip4p  n = 175  E = -8714.1086 kJ/mol  per molecule -49.7949  hydrogen bonds 328  Ih 24  Ic 1  largest group 23  ice core: yes
+C:tip4p-n200-from-tip4p-2005: tip4p  n = 200  E = -9930.1010 kJ/mol  per molecule -49.6505  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.52  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.52  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.52  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.52  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.52  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.52  n = 200  E = -8845.6843 kJ/mol  per molecule -44.2284  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.52  n = 200  E = -8842.3427 kJ/mol  per molecule -44.2117  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.518  n = 200  E = -8763.9619 kJ/mol  per molecule -43.8198  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.518  n = 200  E = -8761.7041 kJ/mol  per molecule -43.8085  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.5138  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.5138  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.5138  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.5138  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.5138  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.5138  n = 200  E = -8594.1091 kJ/mol  per molecule -42.9705  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.5138  n = 200  E = -8594.1016 kJ/mol  per molecule -42.9705  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.51379  n = 200  E = -8593.7075 kJ/mol  per molecule -42.9685  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.51379  n = 200  E = -8593.7053 kJ/mol  per molecule -42.9685  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.51378  n = 200  E = -8593.3060 kJ/mol  per molecule -42.9665  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.51378  n = 200  E = -8593.3091 kJ/mol  per molecule -42.9665  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200: probe-q0.513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-n200-ice: probe-q0.513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-2005-n200: probe-q0.513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-2005-n200-ice: probe-q0.513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed B:tip4p-ice-n200: probe-q0.513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
+relaxed B:tip4p-ice-n200-ice: probe-q0.513  n = 200  E = -8562.0261 kJ/mol  per molecule -42.8101  hydrogen bonds 373  Ih 33  Ic 0  largest group 33  ice core: yes
+relaxed C:tip4p-n200-from-tip4p-2005: probe-q0.513  n = 200  E = -8562.4432 kJ/mol  per molecule -42.8122  hydrogen bonds 377  Ih 0  Ic 0  largest group 0  ice core: no
