@@ -1,0 +1,71 @@
+case file x_table x_header gridrow y_grid P_grid y_quad P_quad slope_loglog maxP_y>40
+B Retau500.dat 495.6 495.6 19 14.10708 7.419569 14.48202 7.423427 1.94807 4.32567
+C Retau1140.dat 1132.2 1132.2 19 14.25209 7.968773 14.64373 7.972776 1.97301 5.36206
+D Retau2000.dat 1972.0 1972.0 19 14.25785 8.379402 14.78409 8.386721 1.98300 5.92171
+E Retau3000.dat 3026.8 3027.3 19 14.55991 8.696569 14.91551 8.699682 1.98822 6.28362
+F Retau6000.dat 6006.4 6007.9 19 14.46031 9.082636 15.06256 9.092026 1.99253 6.79871
+G Retau12000.dat 12054.5 12054.6 20 14.37175 9.388695 15.12616 9.404006 1.99464 7.13375
+
+MAIN (3-pt quadratic, table x, equal weights, train B-E)
+L coef [3.02800369 0.70633723] train rms 0.01359549 pred F,G [9.17354788 9.6655912 ]
+Q coef [10.86388229 16.39664312] train rms 0.04411598 pred F,G [9.00136041 9.29905056]
+e=P-Phat  L: [-0.08152204 -0.2615852 ]  Q: [0.09066542 0.10495544]
+MAE L 0.171554  MAE Q 0.097810  S=MAE_Q-MAE_L -0.07374319
+per-point |eQ|-|eL|: [ 0.00914338 -0.15662976]
+
+SENSITIVITY  (|eQ|-|eL| at F, G ; S)
+grid max, train+test                          [ 0.000617 -0.176555] -0.087969
+frozen quad model, test on grid max           [-0.009635 -0.187253] -0.098444
+header x for all cases                        [ 0.009021 -0.156419] -0.073699
+header x only for F,G                         [ 0.008851 -0.156639] -0.073894
+profile peak minus flowprop peak: {'B': '+0.00000000', 'C': '-0.00495146', 'D': '-0.00000000', 'E': '-0.00000000', 'F': '+0.00679457', 'G': '+0.00000000'}
+flowprop Re_tau: {'B': 495.6, 'C': 1132.2, 'C-FY': 1133.0, 'C-L': 1132.3, 'C-LL': 1131.0, 'D': 1972.0, 'E': 3027.3, 'F': 6007.9, 'G': 12054.6}
+flowprop peak for F only                      [-0.004446 -0.15663 ] -0.080538
+flowprop peak for C and F                     [-0.005802 -0.157515] -0.081659
+flowprop peaks all six                        [-0.005802 -0.157515] -0.081659
+flowprop peaks + flowprop Re_tau              [-0.005917 -0.157303] -0.08161
+F single-point tie: P_F where |eQ_F|=|eL_F|: 9.087454147180729  shift -0.004571689040744786
+
+C VARIANTS (replace C in training)
+C-FY row 27 y_q 14.43094 P_q 7.896081 dP vs C -0.076695 max pred shift 0.0129553 S -0.05638 F,G [ 0.030155 -0.142916]
+C-L row 19 y_q 14.63409 P_q 7.984229 dP vs C +0.011454 max pred shift 0.0019208 S -0.076317 F,G [ 0.006027 -0.158661]
+C-LL row 19 y_q 14.61647 P_q 7.972518 dP vs C -0.000257 max pred shift 0.0001321 S -0.073932 F,G [ 0.008943 -0.156808]
+
+CONTROLS: noise-free data from each law on the six x
+gen L {'L': (np.float64(0.0), [0.0, 0.0]), 'Q': (np.float64(0.030872), [0.16912, 0.361215])}
+gen Q {'L': (np.float64(0.031038), [-0.165921, -0.357369]), 'Q': (np.float64(0.0), [0.0, 0.0])}
+
+SIX-POINT REFIT and far predictions
+rms L,Q 0.058732778434296015 0.046139097713846756 L-Q at 24k,50k,100k [0.28702668 0.51797284 0.77214366]
+
+MIN UNIFORM PERTURBATION TO TIE (LP over all 16 sign branches)
+all six    r_min=0.01103871346 branch=[-1 -1  1  1] dir=[ 1. -1. -1. -1.  1.  1.]
+B-E only   r_min=0.01575569378 branch=[-1 -1  1  1] dir=[ 1. -1. -1. -1.  0.  0.]
+F,G only   r_min=0.03687159527 branch=[-1 -1  1  1] dir=[0. 0. 0. 0. 1. 1.]
+F only     r_min=0.07374319054 branch=[-1 -1  1  1] dir=[0. 0. 0. 0. 1. 0.]
+G only     r_min=0.07374319054 branch=[-1 -1  1  1] dir=[0. 0. 0. 0. 0. 1.]
+
+SYNTHETIC PEAK ON ACTUAL GRIDS  f=8exp(-z^2/1.62)(1+0.15z), z=ln(y/15)
+analytic peak 16.901680869075626 8.071931734155141
+{'Pq': ('B', '+0.00365818'), 'yq': ('E', '+0.15185231'), 'Pg': ('B', '-0.00821008'), 'yg': ('B', '-0.66676230')}
+
+EXTRA
+B grid-peak file line 43
+C grid-peak file line 43
+D grid-peak file line 43
+E grid-peak file line 43
+F grid-peak file line 43
+G grid-peak file line 44
+C-FY grid-peak file line 35
+C-L grid-peak file line 27
+C-LL grid-peak file line 27
+C-FY with x=1133.0: S -0.056139 F,G [ 0.0304   -0.142678]
+frozen-gen L {'L': (np.float64(0.0), 1.7763568394002505e-15), 'Q': (np.float64(0.031152), 0.36448554726540294)}
+frozen-gen Q {'L': (np.float64(0.031031), 0.35729621013507185), 'Q': (np.float64(0.0), 0.0)}
+grid-max all six r_min 0.01316824 [-1 -1  1  1] [ 1. -1. -1. -1.  1.  1.]
+grid-max F only r_min (inf = no tie in any branch) inf
+grid-max F only: max S over dF in [-1,1] -0.00218346
+F,G header max |dpred| 0.00017637412978999123
+E,F,G header max |dpred| 0.00013355701724826474
+C-FY decimated phase 0 P_q 7.883972
+C-FY decimated phase 1 P_q 7.904404
