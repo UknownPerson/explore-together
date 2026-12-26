@@ -1,0 +1,4 @@
+s0 = 4.83597586204941
+expected failure for z=5.0393 q=47.6 T=139: certificate failed near 139.0
+expected failure for z=5.0393 q=50 T=137.5: certificate failed near 5.03680563381293
+expected failure for z=5.0396 q=47.6 T=137.5: certificate failed near 5.04026341868348
