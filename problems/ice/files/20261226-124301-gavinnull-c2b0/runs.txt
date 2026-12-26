@@ -1,0 +1,83 @@
+Each chain: one core, 900 s of basin hopping, then relaxation to a largest gradient component below 1e-5.
+Columns: batch, chain, start, n, kT (kJ/mol), ice core (no = rejected, yes = required), seed, energy after
+adjusting the start to n and relaxing, final energy (kJ/mol), steps, improving moves (surface/loop/turn/shake).
+
+Only the best structure of each lineage was kept from the original 44 chains. An energy is listed only when the
+coordinates of that structure are attached to this record or to the record named below; "-" marks a structure
+whose coordinates were not kept. The chains from other starting points (batch1 2-4, 8-10 and batch3 12-13) were
+rerun after review with the same settings and seeds, so that their endpoints can be attached; see the section
+"Reruns" at the end. Their endpoints differ from the original runs because each chain is limited by wall time.
+
+  b150.xyz               ice-baseline-tip4p-check/tip4p-n150-from-tip4p-ice.xyz (E -7408.2222)
+  b175.xyz               ice-baseline-tip4p-check/tip4p-n175-from-tip4p-ice.xyz (E -8671.6084)
+  i150.xyz               ice-baseline-tip4p-check/tip4p-n150-ice-from-tip4p-ice.xyz (E -7391.5200)
+  i175.xyz               ice-baseline-tip4p-check/tip4p-n175-ice-from-tip4p-ice.xyz (E -8714.1086)
+  i200.xyz               ice-baseline/tip4p-n200-ice.xyz (n = 200, E -9981.7460)
+  h-sII-large-150.xyz    hydrate.py sII 150 large 1
+  h-sI-small-150.xyz     hydrate.py sI 150 small 1
+  h-sII-large-175.xyz    hydrate.py sII 175 large 1
+  h-sI-small-175.xyz     hydrate.py sI 175 small 1
+  s150.xyz               best of batch1 chain0
+  s175.xyz               best of batch1 chain6
+  u150.xyz               best of batch2 chain11 (attached: tip4p-n150.xyz)
+  u175.xyz               best of batch2 chain2 (attached: tip4p-n175.xyz)
+  v175.xyz               best of batch1 chain7
+  j175.xyz               best of batch2 chain9
+
+batch1  0 b150.xyz             150 2.5 no   1  -7408.2222  -          15191 0/7/0/0
+batch1  1 b150.xyz             150   4 no   2  -7408.2222  -          14710 0/5/0/0
+batch1  2 b175.xyz             150   3 no   3  -           -          14260 3/29/1/0
+batch1  3 h-sII-large-150.xyz  150   3 no   4  -           -          13529 23/77/9/10
+batch1  4 h-sI-small-150.xyz   150   3 no   5  -           -          13554 21/53/7/4
+batch1  5 b150.xyz             150 2.5 no   6  -7408.2222  -          15498 0/4/0/0
+batch1  6 b175.xyz             175 2.5 no  11  -8671.6084  -          10944 0/14/1/0
+batch1  7 b175.xyz             175   4 no  12  -8671.6084  -          10600 1/5/1/0
+batch1  8 b150.xyz             175   3 no  13  -           -          10007 6/37/6/2
+batch1  9 h-sII-large-175.xyz  175   3 no  14  -           -          10594 23/56/2/8
+batch1 10 h-sI-small-175.xyz   175   3 no  15  -           -8609.1909  9948 21/72/9/7   (tip4p-n175-from-si-hydrate.xyz)
+batch1 11 b175.xyz             175 2.5 no  16  -8671.6084  -          10858 0/2/1/0
+batch2  0 s175.xyz             175 2.5 no  21  -           -          11188 0/4/0/0
+batch2  1 s175.xyz             175   3 no  22  -           -          10779 0/1/0/0
+batch2  2 s175.xyz             175 2.5 no  23  -           -8691.4661 11320 0/6/0/0     (tip4p-n175.xyz)
+batch2  3 s175.xyz             175   3 no  24  -           -          11076 0/2/0/0
+batch2  4 s175.xyz             175   2 no  25  -           -          11244 0/1/0/0
+batch2  5 s175.xyz             175 3.5 no  26  -           -          10931 0/1/0/0
+batch2  6 i175.xyz             175 2.5 yes 31  -8714.1086  -          10981 0/2/0/0
+batch2  7 i175.xyz             175   4 yes 32  -8714.1086  -          10928 0/1/0/0
+batch2  8 i175.xyz             175 2.5 yes 33  -8714.1086  -          10843 0/2/0/0
+batch2  9 i175.xyz             175   3 yes 34  -8714.1086  -          10879 0/3/0/0
+batch2 10 s150.xyz             150 2.5 no  41  -           -          14852 0/3/0/0
+batch2 11 s150.xyz             150   3 no  42  -           -7417.6652 14880 0/4/0/0     (tip4p-n150.xyz)
+batch2 12 s150.xyz             150 2.5 no  43  -           -          15062 0/3/0/0
+batch2 13 i150.xyz             150 2.5 yes 51  -7391.5200  -          14470 0/1/0/0
+batch2 14 i150.xyz             150   4 yes 52  -7391.5200  -          14232 0/2/0/0
+batch2 15 i150.xyz             150 2.5 yes 53  -7391.5200  -7392.5433 14536 1/1/0/0     (tip4p-n150-ice.xyz)
+batch3  0 u175.xyz             175 2.5 no  61  -8691.4661  -8691.4661 11301 0/0/0/0     (no new minimum)
+batch3  1 u175.xyz             175   3 no  62  -8691.4661  -8691.4661 11001 0/0/0/0     (no new minimum)
+batch3  2 u175.xyz             175 2.5 no  63  -8691.4661  -8691.4661 11433 0/0/0/0     (no new minimum)
+batch3  3 u175.xyz             175   3 no  64  -8691.4661  -8691.4661 11300 0/0/0/0     (no new minimum)
+batch3  4 u175.xyz             175 2.5 no  65  -8691.4661  -8691.4661 11439 0/0/0/0     (no new minimum)
+batch3  5 u175.xyz             175   3 no  66  -8691.4661  -8691.4661 11178 0/0/0/0     (no new minimum)
+batch3  6 v175.xyz             175 2.5 no  67  -           -          10757 0/9/0/0
+batch3  7 v175.xyz             175   3 no  68  -           -8689.1944 11161 0/10/1/0    (tip4p-n175-second.xyz)
+batch3  8 j175.xyz             175 2.5 yes 71  -           -          11490 0/1/0/0
+batch3  9 j175.xyz             175   3 yes 72  -           -          10881 0/3/0/0
+batch3 10 j175.xyz             175 2.5 yes 73  -           -8718.2839 10972 0/4/0/0     (tip4p-n175-ice.xyz)
+batch3 11 j175.xyz             175   3 yes 74  -           -          10954 0/4/0/0
+batch3 12 i200.xyz             175 2.5 yes 75  -           -          10719 3/16/1/3
+batch3 13 i200.xyz             175   3 yes 76  -           -          10448 2/26/1/2
+batch3 14 u150.xyz             150 2.5 no  81  -7417.6652  -7417.6652 15067 0/0/0/0     (no new minimum)
+batch3 15 u150.xyz             150   3 no  82  -7417.6652  -7417.6652 14918 0/0/0/0     (no new minimum)
+
+Reruns (after review, same program, settings and seeds, 900 s each, 7 chains in parallel on the same server).
+The hydrate fragments were regenerated with hydrate.py; their relaxed starting energies differ from those of the
+original fragments (not attached), so these three chains are not exact repeats. The other four starts
+are rebuilt deterministically from attached inputs and gave the same starting energy as the original runs. Extra columns: rejected steps because the ice core
+was lost (or appeared), ice core of the endpoint, attached file.
+rerun  b175.xyz             150   3 no   3  -           -7355.0679 13485 3/29/1/0  rej 0  core 0   tip4p-n150-from-n175.xyz
+rerun  h-sII-large-150.xyz  150   3 no   4  -           -7307.3517 12302 23/67/4/9 rej 0  core 0   tip4p-n150-from-sii-hydrate.xyz
+rerun  h-sI-small-150.xyz   150   3 no   5  -           -7312.0046 12526 24/43/7/5 rej 0  core 0   tip4p-n150-from-si-hydrate.xyz
+rerun  b150.xyz             175   3 no  13  -           -8622.5083  9567 6/36/6/2  rej 0  core 0   tip4p-n175-from-n150.xyz
+rerun  h-sII-large-175.xyz  175   3 no  14  -           -8568.1960  9156 15/55/5/3 rej 0  core 0   tip4p-n175-from-sii-hydrate.xyz
+rerun  i200.xyz             175 2.5 yes 75  -           -8686.1395 10066 3/15/1/3  rej 7  core 29  tip4p-n175-ice-from-n200-seed75.xyz
+rerun  i200.xyz             175   3 yes 76  -           -8701.0858 10071 2/26/1/2  rej 4  core 33  tip4p-n175-ice-from-n200-seed76.xyz

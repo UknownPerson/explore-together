@@ -1,0 +1,25 @@
+python3 problems/ice/tools/water.py check problems/ice/files/20261226-124301-gavinnull-c2b0/*.xyz
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-2005-n150.xyz: tip4p-2005  n = 150  E = -8193.5039 kJ/mol  per molecule -54.6234  hydrogen bonds 283  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-2005-n150-ice.xyz: tip4p-2005  n = 150  E = -8161.8181 kJ/mol  per molecule -54.4121  hydrogen bonds 280  Ih 12  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-2005-n175.xyz: tip4p-2005  n = 175  E = -9602.7044 kJ/mol  per molecule -54.8726  hydrogen bonds 330  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-2005-n175-ice.xyz: tip4p-2005  n = 175  E = -9625.6842 kJ/mol  per molecule -55.0039  hydrogen bonds 329  Ih 27  Ic 1  largest group 26  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-ice-n150.xyz: tip4p-ice  n = 150  E = -8960.1280 kJ/mol  per molecule -59.7342  hydrogen bonds 283  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-ice-n150-ice.xyz: tip4p-ice  n = 150  E = -8923.2398 kJ/mol  per molecule -59.4883  hydrogen bonds 280  Ih 12  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-ice-n175.xyz: tip4p-ice  n = 175  E = -10502.5371 kJ/mol  per molecule -60.0145  hydrogen bonds 330  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-ice-n175-ice.xyz: tip4p-ice  n = 175  E = -10523.7427 kJ/mol  per molecule -60.1357  hydrogen bonds 329  Ih 27  Ic 1  largest group 26  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150.xyz: tip4p  n = 150  E = -7417.6652 kJ/mol  per molecule -49.4511  hydrogen bonds 283  Ih 1  Ic 0  largest group 1  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-ice.xyz: tip4p  n = 150  E = -7392.5433 kJ/mol  per molecule -49.2836  hydrogen bonds 280  Ih 12  Ic 0  largest group 11  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175.xyz: tip4p  n = 175  E = -8691.4661 kJ/mol  per molecule -49.6655  hydrogen bonds 330  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-from-si-hydrate.xyz: tip4p  n = 175  E = -8609.1909 kJ/mol  per molecule -49.1954  hydrogen bonds 327  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice.xyz: tip4p  n = 175  E = -8718.2839 kJ/mol  per molecule -49.8188  hydrogen bonds 329  Ih 27  Ic 1  largest group 26  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-second.xyz: tip4p  n = 175  E = -8689.1944 kJ/mol  per molecule -49.6525  hydrogen bonds 331  Ih 0  Ic 0  largest group 0  ice core: no
+
+Reruns after review (endpoints of the chains from other starting points):
+python3 problems/ice/tools/water.py check problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-n175.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-sii-hydrate.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-si-hydrate.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-from-n150.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-from-sii-hydrate.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice-from-n200-seed75.xyz problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice-from-n200-seed76.xyz
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-n175.xyz: tip4p  n = 150  E = -7355.0679 kJ/mol  per molecule -49.0338  hydrogen bonds 281  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-sii-hydrate.xyz: tip4p  n = 150  E = -7307.3517 kJ/mol  per molecule -48.7157  hydrogen bonds 279  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n150-from-si-hydrate.xyz: tip4p  n = 150  E = -7312.0046 kJ/mol  per molecule -48.7467  hydrogen bonds 282  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-from-n150.xyz: tip4p  n = 175  E = -8622.5083 kJ/mol  per molecule -49.2715  hydrogen bonds 328  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-from-sii-hydrate.xyz: tip4p  n = 175  E = -8568.1960 kJ/mol  per molecule -48.9611  hydrogen bonds 325  Ih 0  Ic 0  largest group 0  ice core: no
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice-from-n200-seed75.xyz: tip4p  n = 175  E = -8686.1395 kJ/mol  per molecule -49.6351  hydrogen bonds 320  Ih 28  Ic 1  largest group 29  ice core: yes
+problems/ice/files/20261226-124301-gavinnull-c2b0/tip4p-n175-ice-from-n200-seed76.xyz: tip4p  n = 175  E = -8701.0858 kJ/mol  per molecule -49.7205  hydrogen bonds 323  Ih 33  Ic 0  largest group 33  ice core: yes
