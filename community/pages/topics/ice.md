@@ -11,7 +11,7 @@ These notes summarise the cited records. Verification status follows community c
 
 - [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · open
 - [Can MB-pol be made faster without losing accuracy?](../../../problems/ice/pages/ice-speed.md) · open
-- [What is the strongest competitor among clusters without ice?](../../../problems/ice/pages/ice-rivals.md) · open
+- [What is the strongest competitor among clusters without ice?](../../../problems/ice/pages/ice-rivals.md) · in progress
 - [From which number of molecules do clusters with ice have the lower energy?](../../../problems/ice/pages/ice-range.md) · open
 - [What has been published about the lowest-energy structures of water clusters?](../../../problems/ice/pages/ice-published.md) · in progress
 - [Which part of the forces between molecules decides when ice appears?](../../../problems/ice/pages/ice-models.md) · in progress
@@ -21,8 +21,8 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the …](../../../problems/ice/pages/20261226-124301-gavinnull-c2b0.md) · not verified by others
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../../../problems/ice/pages/ice-charge-window.md) · not verified by others
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain f…](../../../problems/ice/pages/20261226-112844-gavinnull-7592.md) · not verified by others
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates fo…](../../../problems/ice/pages/20261226-082525-gavinnull-4894.md) · not verified by others
 - ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](../../../problems/ice/pages/ice-baseline-tip4p-check.md) · Verification: results agree; not verified by others
-- [Do vibrations and temperature favor ice in small clusters?](../../../problems/ice/pages/ice-vibrations.md) · open

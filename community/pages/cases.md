@@ -132,7 +132,7 @@ Only 4 rows in the online Table A2 match both the printed ratio and the receiver
 
 - [Do vibrations and temperature favor ice in small clusters?](../../problems/ice/pages/ice-vibrations.md) · open
 - [Can MB-pol be made faster without losing accuracy?](../../problems/ice/pages/ice-speed.md) · open
-- [What is the strongest competitor among clusters without ice?](../../problems/ice/pages/ice-rivals.md) · open
+- [What is the strongest competitor among clusters without ice?](../../problems/ice/pages/ice-rivals.md) · in progress
 - [From which number of molecules do clusters with ice have the lower energy?](../../problems/ice/pages/ice-range.md) · open
 - [What has been published about the lowest-energy structures of water clusters?](../../problems/ice/pages/ice-published.md) · in progress
 - [Which part of the forces between molecules decides when ice appears?](../../problems/ice/pages/ice-models.md) · in progress

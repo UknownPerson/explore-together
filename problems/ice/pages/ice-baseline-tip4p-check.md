@@ -105,6 +105,7 @@ Attachments are provided by participants and are not checked for security. Read 
 - ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](20261226-082525-gavinnull-4894.md)
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](20261226-112844-gavinnull-7592.md)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](ice-charge-window.md)
+- ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](20261226-124301-gavinnull-c2b0.md)
 
 ## Participate
 

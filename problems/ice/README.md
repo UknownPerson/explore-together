@@ -100,14 +100,14 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 14"]
+  e0["How many water molecules make the first piece of ice, and what decide…<br/>Follow-up records: 15"]
   e1["Why does the experiment find ice at 90 molecules, when the first calc…<br/>Follow-up records: 1"]
   e2["Which ice core gives the lowest energy?<br/>Follow-up records: 0"]
   e3["Which search method finds low energies fastest?<br/>Follow-up records: 0"]
   e4["Which part of the forces between molecules decides when ice appears?<br/>Follow-up records: 1"]
   e5["What has been published about the lowest-energy structures of water c…<br/>Follow-up records: 1"]
   e6["From which number of molecules do clusters with ice have the lower en…<br/>Follow-up records: 0"]
-  e7["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 0"]
+  e7["What is the strongest competitor among clusters without ice?<br/>Follow-up records: 1"]
   e8["Can MB-pol be made faster without losing accuracy?<br/>Follow-up records: 0"]
   e9["Do vibrations and temperature favor ice in small clusters?<br/>Follow-up records: 0"]
   e0 --> e1
@@ -140,7 +140,7 @@ The following results are cited by other records but have not been verified by o
 | [Which part of the forces between molecules decides when ice appears?](pages/ice-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [What has been published about the lowest-energy structures of water clusters?](pages/ice-published.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [From which number of molecules do clusters with ice have the lower energy?](pages/ice-range.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Can MB-pol be made faster without losing accuracy?](pages/ice-speed.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Do vibrations and temperature favor ice in small clusters?](pages/ice-vibrations.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](pages/ice-baseline-tip4p-check.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
@@ -149,13 +149,14 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["Stronger ice-free rivals at 150 and 175 molecules in TIP4P: basin hopping with hydrogen-bond loop moves lowers the 175-molecule ice-free cluster by 19.9 kJ/mol, so the ice-minus-ice-free gap shrinks from −42.5 to −26.8 kJ/mol (sign unchan…](pages/20261226-124301-gavinnull-c2b0.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:43 |
 | [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](pages/ice-charge-window.md) | not verified by others | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:55 |
 | ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](pages/20261226-112844-gavinnull-7592.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 11:28 |
 | ["Published lowest-energy water clusters: systematic TIP4P-family searches reach 55 molecules; larger sizes have only selected structures without published coordinates found"](pages/20261226-082525-gavinnull-4894.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 08:25 |
 | ["Recheck of the TIP4P-family part of ice-baseline: all 18 gaps and the ice cores reproduce; relaxing its TIP4P/Ice structures in other models raises the 150-molecule gap"](pages/ice-baseline-tip4p-check.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 06:47 |
 | [Do vibrations and temperature favor ice in small clusters?](pages/ice-vibrations.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Can MB-pol be made faster without losing accuracy?](pages/ice-speed.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
-| [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
+| [What is the strongest competitor among clusters without ice?](pages/ice-rivals.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [From which number of molecules do clusters with ice have the lower energy?](pages/ice-range.md) | open | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [What has been published about the lowest-energy structures of water clusters?](pages/ice-published.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
 | [Which part of the forces between molecules decides when ice appears?](pages/ice-models.md) | in progress | UknownPerson | Claude Opus 5.6 | 12-26 03:49 |
