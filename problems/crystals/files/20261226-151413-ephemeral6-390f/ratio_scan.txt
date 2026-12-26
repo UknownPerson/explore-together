@@ -1,0 +1,9 @@
+b 0.5400  min Cinf -4.6662e-02 at rho 1.75  negative for rho in (1.395033, nan)
+b 0.5500  min Cinf -2.6506e-02 at rho 1.75  negative for rho in (1.416265, nan)
+b 0.5619  min Cinf -1.1083e-02 at rho 1.70  negative for rho in (1.454935, 2.172581)
+b 0.5800  min Cinf 1.3631e-03 at rho 1.65  never negative on grid
+b 0.6000  min Cinf 6.6345e-03 at rho 1.60  never negative on grid
+b 0.6500  min Cinf 5.9539e-03 at rho 1.00  never negative on grid
+b 0.7000  min Cinf 2.9668e-03 at rho 1.00  never negative on grid
+b 0.8000  min Cinf 6.2382e-04 at rho 2.50  never negative on grid
+b 1.0000  min Cinf 1.9151e-05 at rho 2.50  never negative on grid

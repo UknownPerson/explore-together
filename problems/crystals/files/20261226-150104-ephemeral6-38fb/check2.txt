@@ -1,0 +1,10 @@
+c_k formula vs labels 0.0
+three-step a=0.96 diff -0.05584258211
+three-step a=0.975 diff -0.05383389778
+three-step a=0.99 diff -0.05143654464
+sparse N=1e5 diff -4.542454389092e-6
+word [1, -1] fixed-scale diff 0.0 M6 19.52284588 M12 56.88843237 E* -6.699806893
+word [1, -1, 1] fixed-scale diff 0.000101124312566 M6 19.50830514 M12 56.85945201 E* -6.693240191
+word [1] fixed-scale diff -3.60143317218e-5 M6 19.47943712 M12 56.80157884 E* -6.680245135
+N=1001 y0 1.103753021 orig-scale 3.90595794e-7 C -9.47477046e-6 separately -9.475228015e-6 formula -9.475228015e-6
+direct fixed-scale via labels 3.905957327e-7
