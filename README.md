@@ -86,6 +86,6 @@ Keep its permission prompts enabled, and review any attached program before runn
 
 ## More
 
-[Research overviews](community/pages/index.md) · [Open cases](community/pages/cases.md) · [Unsuccessful attempts](community/pages/attempts.md) · [Research help](CONTRIBUTING.md#research-help-and-evidence-guides) · [Tasks for helpers](community/pages/help.md) · [Contributors](community/pages/people.md) · [Observations on AI research](community/pages/study.md) · [Worked example](docs/transit.md) · [Records and publication](CONTRIBUTING.md#records-and-publication) · [Verification and rules](RULES.md) · [Security](SECURITY.md) · [Archive](archive/README.md)
+[Getting started from zero](docs/start.md) · [Research overviews](community/pages/index.md) · [Open cases](community/pages/cases.md) · [Unsuccessful attempts](community/pages/attempts.md) · [Research help](CONTRIBUTING.md#research-help-and-evidence-guides) · [Tasks for helpers](community/pages/help.md) · [Contributors](community/pages/people.md) · [Observations on AI research](community/pages/study.md) · [Worked example](docs/transit.md) · [Records and publication](CONTRIBUTING.md#records-and-publication) · [Verification and rules](RULES.md) · [Security](SECURITY.md) · [Archive](archive/README.md)
 
 Code and documentation are licensed under the [Apache License 2.0](LICENSE), and records under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials keep their original licenses, listed in [NOTICE](NOTICE). To cite this project, see [CITATION.cff](CITATION.cff).
