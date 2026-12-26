@@ -1,0 +1,19 @@
+# full rigid-body relaxation of the 7 n=200 frames, TIP4P/Ice d, sigma, eps
+q=0.52: fixed G=-0.75434  relaxed G=-3.341655  (ice -8845.684348 core 33, no ice -8842.342693; within-class spread 4.0e-10; max grad 9.8e-06; cores after relax [0, 33])
+q=0.518: fixed G=+0.47197  relaxed G=-2.257721  (ice -8763.961863 core 33, no ice -8761.704142; within-class spread 2.5e-10; max grad 9.4e-06; cores after relax [0, 33])
+q=0.5138: fixed G=+3.03184  relaxed G=-0.007491  (ice -8594.109089 core 33, no ice -8594.101598; within-class spread 2.6e-10; max grad 9.5e-06; cores after relax [0, 33])
+q=0.51379: fixed G=+3.03791  relaxed G=-0.002175  (ice -8593.707520 core 33, no ice -8593.705345; within-class spread 2.4e-10; max grad 9.6e-06; cores after relax [0, 33])
+q=0.51378: fixed G=+3.04398  relaxed G=+0.003141  (ice -8593.305964 core 33, no ice -8593.309105; within-class spread 2.3e-10; max grad 9.3e-06; cores after relax [0, 33])
+q=0.513: fixed G=+3.51707  relaxed G=+0.417153  (ice -8562.026089 core 33, no ice -8562.443241; within-class spread 1.4e-10; max grad 9.7e-06; cores after relax [0, 33])
+
+# 50 + 2 frames (q=0.518 endpoints added, then fixed)
+box max G_200 = -3.3397 at [0.52, 0.1577, 3.1668, 0.882164]
+corner root q* = 0.5138017080
+fixed G at q=0.5138, TIP4P/Ice: +0.00091 (R:i|R:u)
+q >= 0.513802: max G_200 over box = -1.56e-04
+q >= 0.513801: max G_200 over box = +3.79e-04
+
+# uniform expansion of the O framework about its centroid, H follow their O; q=0.518, TIP4P/Ice d, sigma, eps
+x1.003: G=+0.1094  repulsion -71.863 dispersion +229.307 electrostatic -157.335  cores 33/0
+x1.004: G=-0.0181  repulsion -71.008 dispersion +227.940 electrostatic -156.950  cores 33/0
+x1.025: G=-3.2899  repulsion -55.390 dispersion +201.317 electrostatic -149.217  cores 33/0
