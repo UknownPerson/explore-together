@@ -1,0 +1,49 @@
+Sat 26 Dec 22:33:50 CST 2026
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [3137/3307] Replayed LJStability.Poly
+ℹ [3139/3307] Replayed LJStability.Cert
+info: LJStability/Cert.lean:43:0: 'LJ.Q_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3570/3599] Replayed LJStability.Radial
+⚠ [3571/3599] Replayed LJStability.Moments
+ℹ [3572/3599] Replayed LJStability.Stability
+info: LJStability/Stability.lean:234:0: 'LJ.lennardJones_energy_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3573/3599] Built LJ80.Seg (3.6s)
+✔ [3574/3599] Built LJ80.Data (4.3s)
+✔ [3575/3599] Built LJ80.Bound (3.3s)
+✔ [3576/3599] Built LJ80.Cuts (3.7s)
+✔ [3577/3599] Built LJ80.Control (22s)
+✔ [3578/3599] Built LJ80.BigQ (53s)
+✔ [3579/3599] Built LJ80.CheckQ6 (51s)
+✔ [3580/3599] Built LJ80.CheckQ8 (58s)
+✔ [3581/3599] Built LJ80.CheckQ10 (59s)
+✔ [3582/3599] Built LJ80.CheckQ9 (68s)
+✔ [3583/3599] Built LJ80.CheckQ7 (70s)
+✔ [3584/3599] Built LJ80.CheckQ5 (78s)
+✔ [3585/3599] Built LJ80.CheckQ11 (78s)
+✔ [3586/3599] Built LJ80.CheckQ4 (88s)
+✔ [3587/3599] Built LJ80.CheckQ3 (90s)
+✔ [3588/3599] Built LJ80.CheckP3 (145s)
+✔ [3589/3599] Built LJ80.CheckP0 (168s)
+✔ [3590/3599] Built LJ80.CheckP1 (169s)
+✔ [3591/3599] Built LJ80.CheckP2 (171s)
+✔ [3592/3599] Built LJ80.CheckQ1 (288s)
+✔ [3593/3599] Built LJ80.CheckQ2 (291s)
+✔ [3594/3599] Built LJ80.CheckQ0 (484s)
+✔ [3595/3599] Built LJ80.Cert (2.9s)
+ℹ [3596/3599] Built LJ80.Stability (4.6s)
+info: LJ80/Stability.lean:171:0: 'LJ80.lennardJones_energy_ge80' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3597/3599] Built LJ80.Audit (4.5s)
+info: LJ80/Audit.lean:16:0: 'lennard_jones_stability_80' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3598/3599] Built LJ80 (3.5s)
+Build completed successfully (3599 jobs).
+	Command being timed: "timeout 3000 taskset -c 96-111 lake build LJ80"
+	User time (seconds): 1847.93
+	System time (seconds): 390.28
+	Percent of CPU this job got: 438%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:30.86
+	Maximum resident set size (kbytes): 7543648
+	Exit status: 0
+EXIT 0
+Sat 26 Dec 22:42:21 CST 2026
+== sources: forbidden words
+none found
