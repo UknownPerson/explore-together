@@ -1,0 +1,8 @@
+== recount cuts_k8
+bins 2219 min F per bin 8 bins with F<9: 615
+equivalent shift count 8328.427788  ratio 1.890101%  (Q: 8305 -> 1.884784%)
+== recount cuts_k9
+bins 2087 min F per bin 9 bins with F<9: 0
+equivalent shift count 8264.162009  ratio 1.875516%  (Q: 8305 -> 1.884784%)
+== dptest
+dp brute-force mismatches: 0 of 200
