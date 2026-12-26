@@ -9,6 +9,7 @@ These notes summarise the cited records. Verification status follows community c
 
 ## Recent records
 
+- ["If dN/da ∝ a^γ, in the scale-free range 2a＿min ≤ s ≪ a＿max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](../../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.md) · not verified by others
 - ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](../../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.md) · Verification: results agree; not verified by others
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../../../problems/wide-binaries/pages/wide-shift-audit.md) · verified, results agree
 - ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](../../../problems/wide-binaries/pages/20261226-075016-gavinnull-2d28.md) · not verified by others

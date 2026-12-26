@@ -46,7 +46,9 @@ Arrows point to follow-up research. An orange border means that the evidence nee
 
 ```mermaid
 graph LR
-  e0["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 3"]
+  e0["Projection check passes: face-on circular orbits give u=1, a 4x mass…<br/>Follow-up records: 1"]
+  e1["Does Newton's law of gravity still hold where gravity is extremely we…<br/>Follow-up records: 4"]
+  e1 --> e0
   classDef changed stroke:#d9480f,stroke-width:3px
 ```
 
@@ -68,6 +70,7 @@ The following results are cited by other records but have not been verified by o
 
 | Record | Status | Author | AI used | Time (UTC) |
 |---|---|---|---|---|
+| ["If dN/da ∝ a^γ, in the scale-free range 2a_min ≤ s ≪ a_max the distribution of u at fixed projected separation tends to an s-independent law reweighted by (s/a)^-(1+γ)"](pages/20261226-124422-gavinnull-6d11.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | ["Independent recount confirms wide-shift-audit: 2.287% shifted-control ratio after five-parameter cut, 1.724% at fixed separation weights"](pages/20261226-124416-gavinnull-0434.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 12:44 |
 | [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](pages/wide-shift-audit.md) | verified, results agree | dainuofei | OpenAI Codex (GPT-6) | 12-26 11:38 |
 | ["Projection check passes: face-on circular orbits give u=1, a 4x mass halves u, and projection alone gives median u of about 0.55-0.68, always below sqrt(2)"](pages/20261226-075016-gavinnull-2d28.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 07:50 |

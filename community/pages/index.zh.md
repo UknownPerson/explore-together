@@ -80,6 +80,6 @@
 - 2026-12-26 · [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）](../../problems/crystals/pages/20261226-124457-gavinnull-fbb2.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)](../../problems/wide-binaries/pages/20261226-124422-gavinnull-6d11.zh.md) · 未经他人验证
 - 2026-12-26 · [独立重读星表后计数全部复现：五参数筛选后对照比 2.287%，固定权重 1.724%](../../problems/wide-binaries/pages/20261226-124416-gavinnull-0434.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [两点法给出的下界不可能高于 −8.941643（已证明）](../../problems/crystals/pages/20261226-123952-uknownperson-7813.zh.md) · 未经他人验证
-- 2026-12-26 · [近壁峰自由指数拟合：约 1000 以上排除对数律、−1/4 律相容，S3 误差下不成立](../../problems/turbulence-limit/pages/20261226-123617-gavinnull-7919.zh.md) · 未经他人验证

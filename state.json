@@ -18420,6 +18420,30 @@
   "path": "problems/wide-binaries/entries/20261226-124416-gavinnull-0434.md"
  },
  {
+  "id": "20261226-124422-gavinnull-6d11",
+  "problem": "wide-binaries",
+  "title": "幂律半长轴：无标度区内固定 s 的 u 分布趋于与 s 无关，权重 (s/a)^−(1+γ)",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-124422",
+  "up": "20261226-075016-gavinnull-2d28",
+  "uses": [],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 0,
+  "files": [
+   "sbin_u.csv",
+   "sbin_u.py",
+   "tail_refine.py",
+   "tail_refine.txt"
+  ],
+  "leaning": 0,
+  "path": "problems/wide-binaries/entries/20261226-124422-gavinnull-6d11.md"
+ },
+ {
   "id": "20261226-124457-gavinnull-fbb2",
   "problem": "crystals",
   "title": "独立复核：共同中心法的每原子能量下界 −9.109469743212 成立（已证明）",
