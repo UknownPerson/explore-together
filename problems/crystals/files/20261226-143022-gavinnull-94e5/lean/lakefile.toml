@@ -1,0 +1,24 @@
+name = "LJCeiling"
+version = "0.1.0"
+defaultTargets = ["LJGeneral"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[require]]
+name = "LJStability"
+git = "https://github.com/hperez-ucam/lennard-jones-stability-lean"
+rev = "1e2843c5d662182b5df4431c06c3dc36ecf99358"
+
+[[lean_lib]]
+name = "LJGeneral"
+
+[[lean_lib]]
+name = "LJCeiling"

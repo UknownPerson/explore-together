@@ -1,0 +1,13 @@
+dual-R5 as published (lam = c = 1): E = -8.84748357425305   (published -8.847483574253)
+dual-R5 rescaled (crystal-dual-rescale): lam = 1.00326016176  c = 1.00258776658698
+  E(S', R', tau')        = -8.87849606795275
+  -lam A6^2/(2 A12)      = -8.87849606795275
+  published ceiling      = -8.878496067952
+  max |Fhat' - (1 + lam(F(c k) - 1))| at 31 sample k: 7.12e-48
+dual-R6 rescaled (20261226-123952-uknownperson-7813): lam = 0.998646  c = 1.00046897130565
+  E(S', R', tau')        = -8.94164368803624
+  -lam A6^2/(2 A12)      = -8.94164368803624
+  published ceiling      = -8.941643688036
+  max |Fhat' - (1 + lam(F(c k) - 1))| at 31 sample k: 1.45e-47
+control dual-R6, lam = 0.998647: Fhat'(k0/c) = -6.70301e-8   (negative expected)
+        dual-R6, lam = 0.998646: Fhat'(k0/c) = 9.34325e-7   (positive expected)

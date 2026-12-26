@@ -1,0 +1,9 @@
+info: LJGeneral/Compose.lean:188:0: 'LJG.general_of_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJGeneral/Compose.lean:189:0: 'LJG.weak_duality_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJGeneral/Compose.lean:190:0: 'LJG.weak_duality_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJGeneral/Compose.lean:191:0: 'LJG.weak_duality_posdef' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LJCeiling/Analytic.lean:108:0: 'LJC.weak_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9064/9066] Built LJGeneral.PS (5.2s)
+info: LJGeneral/PS.lean:59:0: 'LJG.weak_duality_PS' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9065/9066] Built LJGeneral (8.1s)
+Build completed successfully (9066 jobs).
