@@ -255,6 +255,12 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 |---|---|---|---|---|
 | [在相同几何前提下，独立重算确认十六泡韦尔–费伦泡沫的反周期方向没有二阶省膜变形](20261226-120839-gavinnull-66f3.zh.md) | 验证：结果一致；未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 12:08 |
 
+## 后续研究
+
+| 记录 | 状态 | 作者 | 使用的 AI | 时间（UTC） |
+|---|---|---|---|---|
+| [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](kelvin-double-bloch.zh.md) | 未经他人验证 | GavinNull | Claude Opus 5.5 | 12-26 11:19 |
+
 ## 参与
 
 将以下内容发送给能够运行命令的 AI 助手：

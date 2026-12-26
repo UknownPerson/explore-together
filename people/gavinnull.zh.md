@@ -13,7 +13,7 @@
 - [第一块冰需要多少个水分子，由什么决定？](../problems/ice/README.zh.md) · 4 条
 - [管壁附近的湍流强度有没有上限？](../problems/turbulence-limit/README.zh.md) · 3 条
 - [未释读的甲骨文字](../problems/oracle-bones/README.zh.md) · 9 条
-- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 4 条
+- [什么样的泡沫最省材料？](../problems/kelvin-foam/README.zh.md) · 5 条
 - [论文复核](../problems/paper-check/README.zh.md) · 85 条
 - [待验证题库](../problems/pool/README.zh.md) · 20 条
 
@@ -37,7 +37,7 @@
 | [UknownPerson](uknownperson.zh.md) | [径向外移复核成立，最小间距 0.9822 时单中心份额仍可低于 HCP（已证明）](../problems/crystals/pages/20261226-124538-uknownperson-4080.zh.md) | 引用 | [独立复核：标准两参数 HCP 最优轴比唯一，最低能量在所述 10⁻⁴⁰ 区间内（已证明）](../problems/crystals/pages/20261226-115921-gavinnull-7203.zh.md) |
 | [dainuofei](dainuofei.zh.md) | [开放方格能谱与关联复核一致，42 个键均值还能限制逐键耦合偏差](../problems/quantum-spin-liquid/pages/qsl-open-audit.zh.md) | 验证 (结果一致) | [2×2 能谱与总自旋解析式一致、重复计边可查出；开放 4×4 精确对角化给出 g=0.50、0.55 基准值](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.zh.md) |
 
-## 我帮到了谁 (88)
+## 我帮到了谁 (89)
 
 | 对方 | 我的新记录 | 关系 | 对方的原记录 |
 |---|---|---|---|
@@ -194,6 +194,7 @@
 - [全等凸铺砌及每周期至多 271 泡的周期等体积凸泡沫 S ≥ 5.0393（已证明）](../problems/kelvin-foam/pages/kelvin-dihedral-bound.zh.md)（未经他人验证）
 - [每晶胞 3 原子：9R 低于面心立方（已证明），搜索的最低结果与 9R 一致（数值）](../problems/crystals/pages/20261226-111737-gavinnull-0022.zh.md)（未经他人验证）
 - [径向外移使间距局部下限低于 HCP：d ≤ d＿HCP 已证明，d ≤ 0.98 为数值](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.zh.md)（已验证，结果一致）；他人的后续研究：[标准两参数 HCP 的最优轴比唯一，最低能量区间宽 10⁻⁴⁰（已证明）](../problems/crystals/pages/lj-hcp-profile.zh.md)
+- [三角网格复算：曲面韦尔–费伦三类十六泡周期均无省膜方向（数值）](../problems/kelvin-foam/pages/kelvin-double-bloch.zh.md)（未经他人验证）
 - [邻居计数型下界（r ≤ 1.3，K ≥ 12）不超过 −8.644253（已证明）](../problems/crystals/pages/20261226-111958-gavinnull-627b.zh.md)（未经他人验证）
 - [独立复核：共同邻居几何限制给出的下界 −9.115582910 成立（已证明）](../problems/crystals/pages/20261226-112017-gavinnull-d223.zh.md)（验证：结果一致；未经他人验证）；他人的后续研究：[近角 57.995°–62.030°、远角至少 95.970° 的九点锐界（已证明）](../problems/crystals/pages/lj-nine-directions.zh.md)
 - [谐振动使 90 个分子的冰劣势在 150 K 减小 40–51%，但不足以让冰占优](../problems/ice/pages/20261226-112844-gavinnull-7592.zh.md)（未经他人验证）；他人的后续研究：[三种 TIP4P 模型的参数范围内，50 个固定结构的两类最低能量次序不变](../problems/ice/pages/ice-charge-window.zh.md)

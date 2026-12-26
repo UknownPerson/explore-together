@@ -25,7 +25,7 @@
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
-## How others responded to my work (5)
+## How others responded to my work (6)
 
 | Account | Their new record | Relation | My original record |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Distinct GitHub accounts stand in for participants, ignoring case. Each directly
 - [Of the 叀…用 pairs with one to four intervening units, 26 contain uncertain signs. Two counting rules yield different sets of 32 positions](../problems/oracle-bones/pages/zhuan-yong-counts.md) (not verified by others; evidence needs review)
 - [In H7007 the negative reading of 不 has parallels. H2835 does not require a name consisting of 帚 and 不](../problems/oracle-bones/pages/zhou-bu-rong.md) (verified, results agree)
 - [Mean ablation for 98 Unteraar observations in GLAMOS r2024–r2026 exceeds the estimate from published ice thickness changes by 11%](../problems/pool/pages/unteraar-ice-units.md) (not verified by others; evidence needs review)
-- [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (verified, results agree)
+- [No negative antiperiodic second variation for 16 Weaire-Phelan cells under stated geometric bounds](../problems/kelvin-foam/pages/kelvin-odd-gap.md) (verified, results agree); follow-up research by others: [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](../problems/kelvin-foam/pages/kelvin-double-bloch.md)
 - [The Gaia eDR3 shifted-to-candidate ratio after a five-parameter cut is 2.29% overall and 1.72% at fixed separation weights](../problems/wide-binaries/pages/wide-shift-audit.md) (verified, results agree)
 - [No energy below HCP in 12,000 four-atom cell searches (numerical), with proved local stability bounds for four packings](../problems/crystals/pages/lj-four.md) (not verified by others)
 - [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md) (not verified by others)

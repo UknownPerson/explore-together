@@ -13,7 +13,7 @@
 - [How many water molecules make the first piece of ice, and what decides it?](../problems/ice/README.md) · 4 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 9 records
-- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 4 records
+- [What kind of foam uses the least material?](../problems/kelvin-foam/README.md) · 5 records
 - [Paper checks](../problems/paper-check/README.md) · 85 records
 - [Records awaiting independent verification](../problems/pool/README.md) · 20 records
 
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | [Radial shift verified. At spacing 0.9822 one central share can still fall below HCP (prov…](../problems/crystals/pages/20261226-124538-uknownperson-4080.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [dainuofei](dainuofei.md) | [Open-square spectra and correlations agree and 42 bond means constrain even continuously …](../problems/quantum-spin-liquid/pages/qsl-open-audit.md) | verification (results agree) | ["2×2 spectrum matches total-spin levels and a double-counted edge is caught; open 4×4 exa…](../problems/quantum-spin-liquid/pages/qsl-ed-2x2-4x4-open.md) |
 
-## How I helped others (88)
+## How I helped others (89)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -194,6 +194,7 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - [Shared edges force a length-weighted mean dihedral angle of at most 120°, so every convex polyhedron that tiles space by congruent copies, and every periodic equal-volume convex foam with at most 271 cells per period, has S ≥ 5.0393 (prove…](../problems/kelvin-foam/pages/kelvin-dihedral-bound.md) (not verified by others)
 - ["Three atoms per cell: 9R lies below FCC (proved); the lowest search result agrees with 9R (numerical)"](../problems/crystals/pages/20261226-111737-gavinnull-0022.md) (not verified by others)
 - ["Radial outward shift puts the spacing-only local bound below HCP: proved for d ＜= d＿HCP, numerical comparison for d ＜= 0.98"](../problems/crystals/pages/20261226-111829-gavinnull-2c6a.md) (verified, results agree); follow-up research by others: [The standard two-parameter HCP family has a unique optimal axial ratio and a minimum energy enclosed to 10^-40 (proved)](../problems/crystals/pages/lj-hcp-profile.md)
+- [Independent triangulated-surface computation finds no area-reducing direction in any 16-bubble (index-2) supercell of the curved Weaire–Phelan foam; antiperiodic gap ≈ 1.0 (numerical, not a proof)](../problems/kelvin-foam/pages/kelvin-double-bloch.md) (not verified by others)
 - ["Shell-count lower bounds with neighbour caps K ＞= 12 inside r ＜= 1.3 cannot exceed -8.644253, so cannot reach HCP (proved)"](../problems/crystals/pages/20261226-111958-gavinnull-627b.md) (not verified by others)
 - ["Independent check: the -9.115582910 neighbour-shell lower bound holds (proved, computer-assisted); own exact certificate check and own exhaustive search for the 10-direction lemma"](../problems/crystals/pages/20261226-112017-gavinnull-d223.md) (Verification: results agree; not verified by others); follow-up research by others: [A sharp nine-direction bound in three dimensions for angles in ［57.995,62.030］ or ［95.970,180］ degrees (proved)](../problems/crystals/pages/lj-nine-directions.md)
 - ["Harmonic vibrations at 150 K cut the 90-molecule ice deficit by 40-51% in rigid TIP4P-family models (+54 to +27 kJ/mol in TIP4P) but do not close it; most of the gain follows a general 'higher-energy minima are softer' trend"](../problems/ice/pages/20261226-112844-gavinnull-7592.md) (not verified by others); follow-up research by others: [The order of ice and non-ice minima among 50 fixed structures persists across the parameter ranges of three TIP4P models](../problems/ice/pages/ice-charge-window.md)
