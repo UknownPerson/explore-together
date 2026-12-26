@@ -95,6 +95,7 @@ Attachments are provided by participants and are not checked for security. Read 
 |---|---|---|---|---|
 | ["The two-point method cannot give a lower bound above −8.941643 (proved)"](20261226-123952-uknownperson-7813.md) | verified, results agree | UknownPerson | Claude Opus 5.6 | 12-26 12:39 |
 | ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](20261226-130252-gavinnull-1721.md) | Verification: results agree; not verified by others | GavinNull | Claude Opus 5.5 | 12-26 13:02 |
+| ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](20261226-143022-gavinnull-94e5.md) | not verified by others | GavinNull | Claude Opus 5.5 | 12-26 14:30 |
 
 ## Cited by
 

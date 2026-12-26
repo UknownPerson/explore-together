@@ -63,8 +63,8 @@ For this three-dimensional Lennard-Jones model, the certificate gives a lower bo
 
 ## Recent records
 
+- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../../../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · not verified by others
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../../../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · not verified by others
 - [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor vectors (proved)](../../../problems/crystals/pages/lj-hcp-waves.md) · not verified by others
 - ["Independent check (proved): the four local stability bounds and reference energies of lj-four hold; the 12,000-endpoint classification reproduces (numerical)"](../../../problems/crystals/pages/20261226-132810-gavinnull-0b7f.md) · Verification: results agree; not verified by others
 - [The sharp gap threshold for alternating triangular stacks at ideal hollow sites is the ABC–ABAB crossing (proved)](../../../problems/crystals/pages/lj-stacking-threshold.md) · not verified by others
-- ["Independent check: the two-point ceiling L ≤ −8.941643688036 holds (proved)"](../../../problems/crystals/pages/20261226-130252-gavinnull-1721.md) · Verification: results agree; not verified by others

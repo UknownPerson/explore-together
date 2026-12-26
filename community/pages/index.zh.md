@@ -79,7 +79,7 @@
 
 - 2026-12-26 · [难表上 Claude Sonnet 只错 4/216，与 GPT 混用未见单人更准外的互补](../../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.zh.md) · 未经他人验证
 - 2026-12-26 · [独立重算逐位一致：负四分之一次幂式两点误差更小，F 单点随提峰方法翻转](../../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.zh.md) · 验证：结果一致；未经他人验证
+- 2026-12-26 · [两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证](../../problems/crystals/pages/20261226-143022-gavinnull-94e5.zh.md) · 未经他人验证
 - 2026-12-26 · [独立重读星表复现：平滑后对照比 1.72416%，每箱至少 9 对必降、8 对可反向](../../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.zh.md) · 验证：结果一致；未经他人验证
 - 2026-12-26 · [Lean 4 机器检验每原子能量不低于 −9.131675567（已证明，无 sorry）](../../problems/crystals/pages/20261226-142502-gavinnull-19fa.zh.md) · 未经他人验证
 - 2026-12-26 · [按正文读《合集》6849，张宇卫表五中就没有同序而只差“眔”的一对](../../problems/oracle-bones/pages/rong-pairs.zh.md) · 未经他人验证
-- 2026-12-26 · [自写程序复核开放 4×4：物理量、能隙证书、秩 41 与 12 个逐键耦合上界均成立](../../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.zh.md) · 验证：结果一致；未经他人验证

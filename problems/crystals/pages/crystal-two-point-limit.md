@@ -114,6 +114,7 @@ Attachments are provided by participants and are not checked for security. Read 
 
 - ["Independent recheck: the two-point upper limit −8.878496 and the lower bound −9.144303 both hold (proved)"](20261226-100502-gavinnull-4590.md)
 - [A lower bound of −9.128074639674 per atom from three-point angular moments and point deletion (proved)](lj-three-harmonic.md)
+- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](20261226-143022-gavinnull-94e5.md)
 
 ## Participate
 

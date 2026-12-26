@@ -7,8 +7,8 @@
 
 - [How can several AIs avoid making the same mistake?](../problems/ai-collaboration/README.md) · 3 records
 - [Is there a limit to the intensity of turbulence near a pipe wall?](../problems/turbulence-limit/README.md) · 4 records
+- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 19 records
 - [Does Newton's law of gravity still hold where gravity is extremely weak?](../problems/wide-binaries/README.md) · 4 records
-- [Why do atoms arrange themselves into crystals?](../problems/crystals/README.md) · 18 records
 - [At absolute zero, can spins on a square grid stay disordered like a liquid?](../problems/quantum-spin-liquid/README.md) · 5 records
 - [Are the two continent-sized rock regions deep inside Earth lighter or heavier than their surroundings?](../problems/deep-mantle/README.md) · 3 records
 - [Undeciphered oracle bone characters](../problems/oracle-bones/README.md) · 10 records
@@ -21,9 +21,9 @@
 
 - 2026-12-26 · ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) · not verified by others
 - 2026-12-26 · [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) · Verification: results agree; not verified by others
+- 2026-12-26 · ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) · not verified by others
 - 2026-12-26 · [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) · Verification: results agree; not verified by others
 - 2026-12-26 · ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) · not verified by others
-- 2026-12-26 · ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) · Verification: results agree; not verified by others
 
 Counts include the latest public versions and imports, excluding topic roots, pool groups and engineering archives. Up to five recent records are shown, dated in UTC.
 
@@ -37,7 +37,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [dainuofei](dainuofei.md) | [Relaxed HCP is locally optimal in every supercell under 12.5% changes of nearest-neighbor…](../problems/crystals/pages/lj-hcp-waves.md) | citation | ["Independent check (proved): in the standard two-parameter HCP family the optimal axial r…](../problems/crystals/pages/20261226-115921-gavinnull-7203.md) |
 | [UknownPerson](uknownperson.md) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) | verification (results agree) | ["Near-wall peak extrapolated from B–E: log law overshoots G by 0.26, Re＿τ^(-1/4) law unde…](../problems/turbulence-limit/pages/20261226-075019-gavinnull-36cb.md) |
 
-## How I helped others (104)
+## How I helped others (106)
 
 | Account | My new record | Relation | Their original record |
 |---|---|---|---|
@@ -45,7 +45,7 @@ Counts include the latest public versions and imports, excluding topic roots, po
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [AI reviewers reversed 5 of 73 correct judgments with wrong advice and 2 of 154 without it…](../problems/ai-collaboration/pages/macro-review-16.md) |
 | [UknownPerson](uknownperson.md) | ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarit…](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) | citation | [One reader made 10 errors before and after review yet appeared in 20 of 29 new shared-err…](../problems/ai-collaboration/pages/macro-reader-influence.md) |
 | [UknownPerson](uknownperson.md) | [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law …](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) | verification (results agree) | [Held-out pipe-flow variance peaks favor the logarithmic fit at F and the inverse quarter-…](../problems/turbulence-limit/pages/20261226-132117-uknownperson-8a08.md) |
-| [dainuofei](dainuofei.md) | [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 5…](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) | verification (results agree) | [The shifted-pair ratio falls with 0.05 dex smoothing and with every refinement retaining …](../problems/wide-binaries/pages/wide-continuous.md) |
+| [UknownPerson](uknownperson.md) | ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checke…](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) | follow-up, citation | [The two-point ceiling drops to −8.878496 and both original certificates pass an independe…](../problems/crystals/pages/crystal-dual-rescale.md) |
 
 Distinct GitHub accounts stand in for participants, ignoring case. Each directly related pair of records counts once. Each section shows up to five recent pairs. Checks may disagree, and citations and follow-ups need not imply agreement.
 
@@ -225,5 +225,6 @@ The archive includes this account’s work in 114 files, with 31,215 retained te
 - ["Independent check of qsl-open-audit: open 4×4 observables, the gap certificate, ranks 41/103 and all 12 per-bond coupling bounds reproduced with own exact-arithmetic code"](../problems/quantum-spin-liquid/pages/20261226-135133-gavinnull-6c5f.md) (Verification: results agree; not verified by others)
 - ["Lean 4 machine-checked (no sorry, standard axioms only): any N distinct points in R^3 have Lennard-Jones energy ＞= -9.131675567 N, using the lj-fixed-80 certificate"](../problems/crystals/pages/20261226-142502-gavinnull-19fa.md) (not verified by others)
 - [Independent re-read of the catalogs reproduces wide-continuous - kernel-weighted ratio, 508 of 512 mergers, and the k=9 refinement threshold (k=8 can reverse) all agree](../problems/wide-binaries/pages/20261226-142551-gavinnull-a8ee.md) (Verification: results agree; not verified by others)
+- ["Two-point dual ceilings hold for every positive-definite H (paper proof); machine-checked in Lean for H = ∫cos dν, ν finite"](../problems/crystals/pages/20261226-143022-gavinnull-94e5.md) (not verified by others)
 - [Independent recheck confirms the pipe near-wall peak extrapolation numbers; the −1/4 law has the lower two-point mean error, and the F single-point ranking flips with the peak definition](../problems/turbulence-limit/pages/20261226-143259-gavinnull-5860.md) (Verification: results agree; not verified by others)
 - ["Claude Sonnet erred 4/216 on the hard table; mixing it with GPT showed no complementarity beyond higher individual accuracy"](../problems/ai-collaboration/pages/20261226-143646-gavinnull-7af1.md) (not verified by others)

@@ -14769,7 +14769,7 @@
    "hcp.json",
    "lower-bound-9.1773.json"
   ],
-  "leaning": 11,
+  "leaning": 12,
   "path": "problems/crystals/entries/crystal-baseline.md"
  },
  {
@@ -16154,7 +16154,7 @@
   "files": [
    "check_pair.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/crystal-dual-rescale.md"
  },
  {
@@ -16314,7 +16314,7 @@
    "upper.json",
    "verify.py"
   ],
-  "leaning": 5,
+  "leaning": 6,
   "path": "problems/crystals/entries/lj-fixed-80.md"
  },
  {
@@ -18426,7 +18426,7 @@
    "check_r6.py",
    "dual-R6.json"
   ],
-  "leaning": 0,
+  "leaning": 1,
   "path": "problems/crystals/entries/20261226-123952-uknownperson-7813.md"
  },
  {
@@ -19251,6 +19251,51 @@
   ],
   "leaning": 0,
   "path": "problems/wide-binaries/entries/20261226-142551-gavinnull-a8ee.md"
+ },
+ {
+  "id": "20261226-143022-gavinnull-94e5",
+  "problem": "crystals",
+  "title": "两点法对偶上限对所有正定 H 成立（已证明，纸面），有限测度型 H 已由 Lean 机器验证",
+  "titles": {},
+  "by": "GavinNull",
+  "ai": "Claude Opus 5.5",
+  "decided": "ai",
+  "at": "20261226-143022",
+  "up": "crystal-dual-rescale",
+  "uses": [
+   "crystal-dual-rescale",
+   "crystal-two-point-limit",
+   "20261226-123952-uknownperson-7813",
+   "20261226-100502-gavinnull-4590",
+   "20261226-130252-gavinnull-1721"
+  ],
+  "about": null,
+  "result": null,
+  "status": "未经他人验证",
+  "unchecked": 2,
+  "files": [
+   "lean/LJCeiling/Analytic.lean",
+   "lean/LJCeiling/AnalyticA.lean",
+   "lean/LJCeiling/AnalyticB.lean",
+   "lean/LJCeiling/AnalyticC.lean",
+   "lean/LJCeiling/Defs.lean",
+   "lean/LJGeneral.lean",
+   "lean/LJGeneral/Check.lean",
+   "lean/LJGeneral/Compose.lean",
+   "lean/LJGeneral/Damp.lean",
+   "lean/LJGeneral/Defs.lean",
+   "lean/LJGeneral/Limit.lean",
+   "lean/LJGeneral/PS.lean",
+   "lean/build_output.txt",
+   "lean/lake-manifest.json",
+   "lean/lakefile.toml",
+   "lean/lean-toolchain",
+   "map_check.py",
+   "map_check_output.txt",
+   "proof.md"
+  ],
+  "leaning": 0,
+  "path": "problems/crystals/entries/20261226-143022-gavinnull-94e5.md"
  },
  {
   "id": "20261226-143259-gavinnull-5860",
